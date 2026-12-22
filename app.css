@@ -31,7 +31,8 @@ main p.quiet { font-size: 17px; }
 .sq i, .sq b { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
 .sq i { background-position: center; background-size: contain; background-repeat: no-repeat; }
 .sq.turned i { transform: rotate(180deg); }
-.sq.last b { border: 3px solid #666; }
+.sq.last { background: #ddd; }
+.sq.dark.last { background: #999; }
 .sq.sel b { border: 5px solid #000; }
 .sq.hint b { border: 5px dashed #000; }
 .sq.dot b { left: 38%; right: 38%; top: 38%; bottom: 38%; border: 0; border-radius: 50%; background: #000; }

@@ -38,9 +38,8 @@ var Play = (function () {
   function draw() {
     var d = g.data, p = Game.now(g), marks = {}, last = d.moves[d.moves.length - 1], m, two = Store.settings.two;
     if (last) { m = Rules.parse(last); marks[m.f] = marks[m.t] = 'last'; }
-    if (hint) { marks[hint.f] = marks[hint.t] = 'hint'; }
     Hand.show({
-      pos: p, legal: mine() && !asking ? g.legal : [], marks: marks,
+      pos: p, legal: mine() && !asking ? g.legal : [], marks: marks, arrow: hint && [hint.f, hint.t],
       black: d.kind === 'two' ? two === 'flip' && p.turn < 0 : d.side < 0,
       turned: d.kind === 'two' && two === 'turn',
       move: move, promote: promote

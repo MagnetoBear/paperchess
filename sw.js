@@ -3,7 +3,7 @@
    and an update fetches only the files that changed. */
 var FILES = {
   'index.html': ['89cda0997bbe', 1296],
-  'app.css': ['72f72e56873b', 3207],
+  'app.css': ['6f4b45f41944', 3235],
   'pieces/mpchess.js': ['f41582aa5591', 13065],
   'pieces/cburnett.js': ['cbbfd3d93b76', 8796],
   'pieces/merida.js': ['3e5c110af51f', 34840],
@@ -20,7 +20,7 @@ var FILES = {
   'js/review.js': ['535a5f1835b9', 6148],
   'js/coach.js': ['ce1c03336b96', 2224],
   'js/puzzles.js': ['b39cbd134305', 4734],
-  'js/play.js': ['14bc87c07566', 6284],
+  'js/play.js': ['329d0c7a4aca', 6259],
   'js/app.js': ['0bf70b5d6b79', 6906],
   'engine/maia.js': ['19a3c458d5df', 11965],
   'engine/maia-1100.bin': ['79209cd2e2ac', 2303136],
