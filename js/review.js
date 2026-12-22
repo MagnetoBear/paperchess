@@ -106,7 +106,7 @@ var Review = (function () {
       l.length >= 10 ? { text: 'In this game you played like about ' + Math.round(Elo.played(l) / 50) * 50 + '.' } : null,
       { text: 'Mistakes: ' + count(d, 7, 15) + '. Big mistakes: ' + count(d, 15, 101) + '.' },
       { text: Elo.line(d) },
-      { row: 'Go through the moves', go: function () { Screen.board(); walk(g, 1); } },
+      { row: 'Go through the moves', go: function () { Screen.board(); Screen.count(null, null); walk(g, 1); } },
       { row: 'Back to the board', go: function () { Play.open(d); } },
       { row: 'New game', go: function () { App.fresh(d.kind); } },
       { row: 'Home', go: App.home }
@@ -119,11 +119,11 @@ var Review = (function () {
   }
 
   function walk(g, n) {
-    var d = g.data, last = d.moves.length, m = Rules.parse(d.moves[n - 1]), l = loss(d, n), better = d.notes[n - 1][1], marks = {}, text, b = null, next = n + 1;
+    var d = g.data, last = d.moves.length, m = Rules.parse(d.moves[n - 1]), l = loss(d, n), better = d.notes[n - 1][1], marks = {}, text, b = null, was = g.line[n - 1].turn, next = n + 1;
     marks[m.f] = marks[m.t] = 'last';
     text = Math.ceil(n / 2) + (n & 1 ? '. ' : '\u2026 ') + sanAt(g, n - 1, d.moves[n - 1]);
     if (l >= 7 && better) {
-      text += l >= 15 ? ' is a big mistake.' : ' is a mistake.';
+      text += l < 15 ? ' was a mistake.' : ' was a big mistake.' + (own(d, n) ? ' ' + Coach.why(g, n, was > 0 ? 'Black' : 'White', 'It') : '');
       text += ' Better was ' + sanAt(g, n - 1, better) + '.';
       b = Rules.parse(better);
     } else { text += better === d.moves[n - 1] ? ', the best move.' : l < 3 ? ', a good move.' : ', a fair move.'; }
@@ -139,7 +139,7 @@ var Review = (function () {
   }
 
   return {
-    note: note, ahead: ahead, ended: ended, open: open, best: best, losses: losses, chance: chance,
+    note: note, ahead: ahead, ended: ended, open: open, best: best, loss: loss, losses: losses, chance: chance,
     complete: function (d) { return missing(d) < 0; }
   };
 })();

@@ -36,7 +36,7 @@ var Puzzles = (function () {
     resume();
   }
 
-  function resume() { Screen.board(); draw(); if (!now.over && now.at % 2 === 0) { reply(); } }
+  function resume() { Screen.board(); Screen.count(null, null); draw(); if (!now.over && now.at % 2 === 0) { reply(); } }
 
   function draw(choice) {
     var marks = {}, mine = !now.over && !choice && now.at % 2 === 1;

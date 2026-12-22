@@ -36,9 +36,9 @@ var Board = (function () {
   /* As wide as the page allows, with a little white around it. */
   function fit() {
     var w = document.documentElement.clientWidth, h = window.innerHeight, i, s;
-    size = Math.max(30, Math.floor((Math.min(w - 24, h - 122) - 4) / 8));
+    size = Math.max(30, Math.floor((Math.min(w - 24, h - 128) - 4) / 8));
     document.getElementById('play').style.width = size * 8 + 4 + 'px';
-    document.getElementById('play').style.paddingTop = Math.max(0, Math.floor((h - size * 8 - 122) / 3)) + 'px';
+    document.getElementById('play').style.paddingTop = Math.max(0, Math.floor((h - size * 8 - 132) / 3)) + 'px';
     box.style.height = size * 8 + 'px';
     for (i = 0; i < 64; i++) {
       s = squares[i].style;

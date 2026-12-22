@@ -188,5 +188,5 @@
     return s;
   }
 
-  root.Rules = { start: start, fromFen: fromFen, moves: moves, make: make, inCheck: inCheck, king: king, key: key, ending: ending, uci: uci, parse: parse, san: san, name: name };
+  root.Rules = { start: start, fromFen: fromFen, moves: moves, make: make, inCheck: inCheck, attacked: attacked, king: king, key: key, ending: ending, uci: uci, parse: parse, san: san, name: name };
 })(typeof window !== 'undefined' ? window : this);

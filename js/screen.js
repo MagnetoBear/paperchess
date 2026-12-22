@@ -3,6 +3,7 @@ var Screen = (function () {
   'use strict';
   var list = document.getElementById('list'), play = document.getElementById('play');
   var status = document.getElementById('status'), words = document.getElementById('words'), shownWords = '';
+  var taken = document.getElementById('taken'), shownTaken = '';
 
   function make(tag, cls, text) {
     var e = document.createElement(tag);
@@ -77,6 +78,22 @@ var Screen = (function () {
     items.forEach(function (i, n) { words.children[n].onclick = i[1]; });
   }
 
+  /* The pieces each side has taken, and how far ahead it is. mine and theirs: { colour, pieces, lead } */
+  function count(mine, theirs) {
+    var key = JSON.stringify([mine, theirs]);
+    if (key === shownTaken) { return; }
+    shownTaken = key;
+    taken.innerHTML = '';
+    [mine, theirs].forEach(function (t) {
+      var e = make('span');
+      if (t) {
+        t.pieces.slice().sort().forEach(function (p, n, all) { e.appendChild(make('i', t.colour + ' PNBRQK'.charAt(p) + (n && all[n - 1] !== p ? ' next' : ''))); });
+        if (t.lead > 0) { e.appendChild(make('b', '', '+' + t.lead)); }
+      }
+      taken.appendChild(e);
+    });
+  }
+
   /* Clears what earlier pictures left behind on the screen: all black, then drawn afresh. */
   function refresh() {
     var b = make('div');
@@ -87,5 +104,5 @@ var Screen = (function () {
   }
 
   window.addEventListener('resize', function () { if (!play.hidden) { Board.fit(); } });
-  return { page: page, board: board, say: say, row: row, refresh: refresh, onBoard: function () { return !play.hidden; } };
+  return { page: page, board: board, say: say, row: row, count: count, refresh: refresh, onBoard: function () { return !play.hidden; } };
 })();

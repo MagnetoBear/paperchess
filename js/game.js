@@ -5,7 +5,7 @@ var Game = (function () {
   /* data is what gets saved: { kind: 'bot' | 'coach' | 'two', level, side, moves, free, result, how }
      free: undo and hints are allowed, so the game does not count. result: 1 White won, -1 Black, 0 draw. */
   function open(data) {
-    var g = { data: data, line: [data.start ? Rules.fromFen(data.start) : Rules.start()], seen: {}, legal: [] };
+    var g = { data: data, line: [data.start ? Rules.fromFen(data.start) : Rules.start()], seen: {}, legal: [], taken: { '1': [], '-1': [] } };
     data.moves.forEach(function (s) { step(g, s); });
     look(g);
     return g;
@@ -13,10 +13,14 @@ var Game = (function () {
 
   function now(g) { return g.line[g.line.length - 1]; }
 
+  /* Every piece that was taken, listed under the side that took it. */
   function step(g, s) {
-    var p = now(g), k = Rules.key(p, p.ep < 0 ? [] : Rules.moves(p));
+    var p = now(g), k = Rules.key(p, p.ep < 0 ? [] : Rules.moves(p)), m, took;
     g.seen[k] = (g.seen[k] || 0) + 1;
-    g.line.push(Rules.make(p, Rules.parse(s)));
+    m = Rules.parse(s);
+    took = Math.abs(p.b[m.t]) || (Math.abs(p.b[m.f]) === 1 && m.t === p.ep ? 1 : 0);
+    if (took) { g.taken[p.turn].push(took); }
+    g.line.push(Rules.make(p, m));
   }
 
   function look(g) {
@@ -36,7 +40,7 @@ var Game = (function () {
     g.data.how = ''; g.data.result = null;
     if (g.data.notes) { g.data.notes.length = Math.min(g.data.notes.length, g.data.moves.length + 1); }
     var again = open(g.data);
-    g.line = again.line; g.seen = again.seen; g.legal = again.legal;
+    g.line = again.line; g.seen = again.seen; g.legal = again.legal; g.taken = again.taken;
   }
 
   function moveOf(g, from, to, promotion) {
