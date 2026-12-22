@@ -1,6 +1,7 @@
 
 g1h3|Amar Opening
 g1h3d7d5g2g3e7e5f2f4|Amar Opening, Paris Gambit
+g1h3d7d5g2g3e7e5f2f4c8h3f1h3e5f4e1g1f4g3h2g3|Amar Opening, Paris Gambit
 e2e3e7e5c2c4d7d6b1c3b8c6b2b3g8f6|Amsterdam Attack
 a2a3|Anderssen's Opening
 a2a3a7a5b2b4|Anderssen's Opening, Polish Gambit
@@ -12,6 +13,8 @@ f2f3e7e5e1f2|Barnes Opening, Hammerschlag
 h2h3|Clemenz Opening
 h2h3h7h5g2g4|Clemenz Opening, Spike Lee Gambit
 h2h3d7d5a2a3e7e5|Creepy Crawly Formation, Classical Defense
+a2a3e7e5b2b3d7d5c2c3g8f6d2d3b8c6e2e3f8d6f2f3e8g8g2g3|Formation, Hippopotamus Attack
+a2a3e7e5g2g3d7d5f1g2g8f6d2d3b8c6b1d2f8d6e2e3e8g8h2h3|Formation, Shy Attack
 h2h3e7e5a2a3|Global Opening
 g2g4|Grob Opening
 g2g4f7f5|Grob Opening, Alessi Gambit
@@ -25,6 +28,7 @@ g2g4d7d5f1g2c8g4c2c4d5d4g2b7b8d7b7a8d8a8|Grob Opening, Grob Gambit
 g2g4d7d5f1g2e7e5d2d4e5d4c2c3|Grob Opening, Grob Gambit
 g2g4d7d5f1g2c7c6c2c4d5c4b2b3|Grob Opening, Grob Gambit
 g2g4d7d5h2h3e7e5f1g2c7c6|Grob Opening, Keene Defense
+g2g4d7d5h2h3e7e5f1g2c7c6d2d4e5e4c2c4f8d6b1c3g8e7|Grob Opening, Keene Defense
 g2g4e7e5h2h3b8c6|Grob Opening, London Defense
 g2g4d7d5f1g2c8g4c2c4d5d4|Grob Opening, Romford Countergambit
 g2g4d7d5f1g2c7c6g4g5|Grob Opening, Spike Attack
@@ -79,11 +83,13 @@ b2b4b8c6|Polish Opening, Grigorian Variation
 b2b4g8h6|Polish Opening, Karniewski Variation
 b2b4g8f6c1b2g7g6|Polish Opening, King's Indian Variation
 b2b4g8f6c1b2g7g6e2e4|Polish Opening, King's Indian Variation
+b2b4g8f6c1b2g7g6c2c4f8g7e2e3d7d6g1f3e8g8d2d4|Polish Opening, King's Indian Variation
 b2b4d7d5c1b2c7c6a2a4|Polish Opening, Myers Variation
 b2b4c7c6|Polish Opening, Outflank Variation
 b2b4c7c6c1b2a7a5b4b5|Polish Opening, Outflank Variation
 b2b4e7e6c1b2g8f6b4b5b7b6|Polish Opening, Queen's Indian Variation
 b2b4e7e6c1b2g8f6b4b5a7a6|Polish Opening, Queenside Defense
+b2b4e7e6c1b2g8f6b4b5a7a6a2a4a6b5a4b5a8a1b2a1|Polish Opening, Rooks Swap Line
 b2b4e7e6c1b2g8f6b4b5d7d5e2e3|Polish Opening, Schiffler-Sokolsky Variation
 b2b4c7c6c1b2a7a5b4b5c6b5e2e4|Polish Opening, Schuehler Gambit
 b2b4b7b5|Polish Opening, Symmetrical Variation
@@ -106,6 +112,7 @@ b1c3e7e5b2b3d7d5e2e4d5e4d2d3|Van Geet Opening, Gladbacher Gambit
 b1c3d7d5e2e4d5e4f1c4|Van Geet Opening, Hector Gambit
 b1c3d7d6f2f4e7e5f4e5b8c6|Van Geet Opening, Hergert Gambit
 b1c3e7e5e2e3d7d5d1h5c8e6|Van Geet Opening, Hulsemann Gambit
+b1c3d7d5f2f4d5d4c3e4f7f5e4f2g8f6g1f3c7c5b2b4|Van Geet Opening, Jendrossek Gambit
 b1c3f7f5e2e4f5e4d2d3|Van Geet Opening, Kluever Gambit
 b1c3b7b5|Van Geet Opening, Laroche Gambit
 b1c3e7e5e2e3d7d5d1h5g8f6|Van Geet Opening, Liebig Gambit
@@ -217,6 +224,7 @@ g1f3g8f6g2g3g7g6f1g2f8g7e1g1e8g8d2d3d7d5|King's Indian Attack, Wahls Defense
 g1f3g8f6b2b4g7g6c1b2|Polish Opening, Zukertort System
 g1f3g8f6|Zukertort Opening
 g1f3g8f6b1c3b8c6|Zukertort Opening
+g1f3g8f6g2g3g7g6b2b3f8g7c1b2e8g8f1g2d7d6e1g1|Zukertort Opening, Double Fianchetto Attack
 g1f3g8f6e2e4|Zukertort Opening, Lemberger Gambit
 g1f3g8f6a2a4g7g6b2b4|Zukertort Opening, Myers Polish Attack
 g1f3g8f6b2b3|Zukertort Opening, Nimzo-Larsen Variation
@@ -238,18 +246,23 @@ g2g3d7d5g1f3g7g5|Hungarian Opening, Wiedenhagen-Beta Gambit
 g1f3d7d5g2g3|King's Indian Attack
 g1f3g8f6g2g3d7d5f1g2c7c6e1g1c8f5|King's Indian Attack, with Bf5
 g1f3g8f6g2g3d7d5f1g2c7c6e1g1c8f5d2d3h7h6|King's Indian Attack, with Bf5
+g1f3g8f6g2g3d7d5f1g2c7c6e1g1c8f5d2d3h7h6c2c4d5c4|King's Indian Attack, with Bf5
+g1f3g8f6g2g3d7d5f1g2c7c6e1g1c8f5d2d3e7e6b1d2|King's Indian Attack, with Bf5
+g1f3g8f6g2g3d7d5f1g2c7c6e1g1c8f5d2d3e7e6f3h4|King's Indian Attack, with Bf5
 g1f3g8f6g2g3d7d5f1g2e7e6|King's Indian Attack, with e6
 g1f3g8f6g2g3d7d5f1g2e7e6e1g1f8e7|King's Indian Attack, with e6
 g1f3d7d5g2g3g7g6|King's Indian Attack, Double Fianchetto
 g1f3d7d5g2g3c8g4|King's Indian Attack, Keres Variation
 g1f3d7d5g2g3c8g4f1g2b8d7|King's Indian Attack, Keres Variation
 g1f3d7d5g2g3c7c6f1g2c8g4e1g1b8d7|King's Indian Attack, Keres Variation
+g1f3d7d5g2g3c7c6f1g2c8g4e1g1b8d7d2d4g8f6c2c4e7e6c4d5e6d5b1c3f8d6|King's Indian Attack, Keres Variation
 g1f3d7d5g2g3e7e5|King's Indian Attack, Omega-Delta Gambit
 g1f3d7d5g2g3g7g6f1g2f8g7e1g1e7e5d2d3g8e7|King's Indian Attack, Pachman System
 g1f3d7d5g2g3c7c5|King's Indian Attack, Sicilian Variation
 g1f3g8f6g2g3d7d5f1g2c7c6e1g1c8g4|King's Indian Attack, Yugoslav Variation
 c2c4e7e6g1f3d7d5g2g3g8f6f1g2b7b6e1g1|King's Indian Attack, Yugoslav Variation
 g1f3d7d5g2g3c7c5f1g2b8c6|King's Indian Attack, French Variation
+e2e4e7e6d2d3d7d5b1d2g8f6g1f3c7c5g2g3b8c6f1g2f8e7e1g1e8g8f1e1|King's Indian Attack, Sicilian Variation
 g1f3d7d5g2g3c7c5f1g2|King's Indian Attack, Sicilian Variation
 g1f3d7d5g2g3c7c5f1g2g8f6e1g1e7e6d2d3|King's Indian Attack, Sicilian Variation
 g1f3d7d5g2g3c7c5f1g2b8c6d2d4|Zukertort Opening, Reversed Grünfeld
@@ -279,6 +292,7 @@ c2c4d7d5c4d5d8d5b1c3d5a5|English Opening, Anglo-Scandinavian Defense
 c2c4d7d5c4d5g8f6|English Opening, Anglo-Scandinavian Defense
 c2c4g7g6|English Opening, Great Snake Variation
 c2c4b7b5|English Opening, Jaenisch Gambit
+c2c4g7g6b1c3f8g7g2g3g8f6f1g2e8g8e2e4d7d6g1e2e7e5e1g1c7c6d2d3a7a6|English Opening, King's English Variation
 c2c4g7g5|English Opening, Myers Defense
 c2c4g7g5d2d4f8g7|English Opening, Myers Gambit
 c2c4f7f5b1c3g8f6e2e4f5e4g2g4|English Opening, Porcupine Variation
@@ -294,6 +308,8 @@ c2c4c7c6g1f3d7d5g2g3g8f6b2b3g7g6|Réti Opening, Anglo-Slav Variation
 c2c4c7c6g1f3d7d5g2g3g8f6f1g2|Réti Opening, Anglo-Slav Variation
 c2c4c7c6g1f3d7d5g2g3g8f6f1g2d5c4|Réti Opening, Anglo-Slav Variation
 c2c4c7c6g1f3d7d5g2g3g8f6f1g2c8f5|Réti Opening, Anglo-Slav Variation
+c2c4c7c6g1f3d7d5g2g3g8f6f1g2c8f5e1g1e7e6d2d3|Réti Opening, Anglo-Slav Variation
+g1f3g8f6g2g3d7d5f1g2c7c6e1g1c8f5d2d3h7h6c2c4e7e6|Réti Opening, Anglo-Slav Variation
 c2c4g8f6g2g3c7c6g1f3d7d5b2b3|Réti Opening, Anglo-Slav Variation
 g1f3d7d5b2b3g8f6c1b2g7g6c2c4c7c6|Réti Opening, Anglo-Slav Variation
 g1f3d7d5c2c4c7c6b2b3|Réti Opening, Anglo-Slav Variation
@@ -305,32 +321,44 @@ c2c4g8f6g1f3c7c6b2b3d7d5c1b2c8g4e2e3|Réti Opening, Anglo-Slav Variation
 c2c4g8f6g1f3c7c6b2b3d7d5c1b2c8g4d2d3|Réti Opening, Anglo-Slav Variation
 c2c4g8f6g2g3c7c6g1f3d7d5b2b3c8f5|Réti Opening, Anglo-Slav Variation
 c2c4g8f6g2g3c7c6g1f3d7d5b2b3c8f5f1g2|Réti Opening, Anglo-Slav Variation
+c2c4g8f6g2g3c7c6g1f3d7d5b2b3c8f5f1g2e7e6c1b2|Réti Opening, Anglo-Slav Variation
 c2c4g8f6g2g3c7c6g1f3d7d5b2b3c8f5c1b2|Réti Opening, Anglo-Slav Variation
 g1f3g8f6c2c4c7c6b2b3d7d5c1b2c8f5|Réti Opening, Anglo-Slav Variation
 g1f3g8f6c2c4c7c6b2b3d7d5c1b2c8f5e2e3|Réti Opening, Anglo-Slav Variation
 g1f3g8f6c2c4c7c6b2b3d7d5c1b2c8f5d2d3|Réti Opening, Anglo-Slav Variation
 c2c4g8f6g2g3c7c6g1f3d7d5b2b3c8g4|Réti Opening, Anglo-Slav Variation
 c2c4g8f6g2g3c7c6g1f3d7d5b2b3c8g4f1g2|Réti Opening, Anglo-Slav Variation
+c2c4g8f6g2g3c7c6g1f3d7d5b2b3c8g4f1g2e7e6c1b2|Réti Opening, Anglo-Slav Variation
 c2c4g8f6g2g3c7c6g1f3d7d5b2b3c8g4c1b2|Réti Opening, Anglo-Slav Variation
 c2c4g8f6g2g3c7c6g1f3d7d5b2b3d5c4|Réti Opening, Anglo-Slav Variation
 c2c4e7e6|English Opening, Agincourt Defense
 c2c4e7e6g1f3|English Opening, Agincourt Defense
 c2c4e7e6g1f3d7d5|English Opening, Agincourt Defense
 c2c4e7e6g1f3d7d5b2b3g8f6c1b2f8e7e2e3e8g8|English Opening, Agincourt Defense
+c2c4e7e6g1f3d7d5b2b3g8f6c1b2f8e7e2e3e8g8d2d4|English Opening, Agincourt Defense
 c2c4e7e6g1f3d7d5g2g3g8f6f1g2f8d6|English Opening, Agincourt Defense
 c2c4e7e6g1f3d7d5g2g3b7b6f1g2c8b7e1g1|English Opening, Agincourt Defense
 c2c4e7e6g1f3d7d5g2g3c7c5|English Opening, Agincourt Defense
 c2c4e7e6g1f3g8f6g2g3d7d5f1g2d5c4|English Opening, Agincourt Defense
 c2c4e7e6g1f3g8f6g2g3d7d5f1g2c7c6|English Opening, Agincourt Defense
 c2c4e7e6g1f3d7d5g2g3c7c6|English Opening, Agincourt Defense
+c2c4e7e6g1f3d7d5g2g3g8f6f1g2c7c5b2b3b8c6e1g1f8e7|English Opening, Agincourt Defense
 c2c4e7e6g1f3g8f6b2b3d7d5c1b2c7c5e2e3|English Opening, Agincourt Defense
 c2c4e7e6g1f3d7d5g2g3g8f6|English Opening, Neo-Catalan
 c2c4e7e6g1f3d7d5g2g3g8f6f1g2f8e7|English Opening, Neo-Catalan Declined
 c2c4g8f6g1f3e7e6g2g3a7a6f1g2b7b5|English Opening, Romanishin Gambit
+c2c4e7e6g1f3d7d5g2g3g8f6f1g2f8e7e1g1c7c5c4d5f6d5b1c3b8c6|English Opening, Agincourt Defense
 c2c4e7e6g1f3d7d5g2g3g8f6f1g2f8e7e1g1|English Opening, Agincourt Defense
+c2c4e7e6g1f3d7d5g2g3g8f6f1g2f8e7e1g1e8g8b2b3|English Opening, Agincourt Defense
+g1f3d7d5g2g3g8f6f1g2e7e6e1g1f8e7c2c4e8g8b2b3c7c5|English Opening, Agincourt Defense
+g1f3d7d5g2g3g8f6f1g2e7e6e1g1f8e7c2c4e8g8b2b3c7c5e2e3|English Opening, Agincourt Defense
+g1f3d7d5g2g3g8f6f1g2e7e6e1g1f8e7c2c4e8g8b2b3c7c5e2e3d5d4|English Opening, Agincourt Defense
+g1f3d7d5g2g3g8f6f1g2e7e6e1g1f8e7c2c4e8g8b2b3c7c5e2e3b8c6|English Opening, Agincourt Defense
 c2c4e7e6g1f3d7d5g2g3g8f6f1g2f8e7b2b3|English Opening, Agincourt Defense
 c2c4e7e6g1f3d7d5g2g3g8f6f1g2f8e7b2b3b7b6|English Opening, Agincourt Defense
 c2c4e7e6g1f3d7d5g2g3g8f6f1g2f8e7b2b3c7c5|English Opening, Agincourt Defense
+g1f3d7d5c2c4c7c6g2g3g8f6f1g2e7e6b2b3f8e7c1b2|Réti Opening, Anglo-Slav Variation
+g1f3d7d5c2c4e7e6g2g3g8f6f1g2f8e7e1g1e8g8b2b3c7c6c1b2|Réti Opening, Anglo-Slav Variation
 c2c4g8f6|English Opening, Anglo-Indian Defense
 c2c4g8f6b1c3g7g6g1f3f8g7e2e4|English Opening, Anglo-Indian Defense
 c2c4g8f6g1f3g7g6g2g3d7d5|English Opening, Anglo-Indian Defense
@@ -347,6 +375,7 @@ c2c4g8f6g1f3g7g6g2g3c7c6|English Opening, Anglo-Indian Defense
 c2c4g8f6b2b4|English Orangutan
 c2c4g8f6g1f3g7g6b2b4|English Orangutan
 c2c4g8f6b1c3d7d5|English Opening, Anglo-Grünfeld Defense
+c2c4g8f6b1c3d7d5c4d5f6d5g1f3g7g6g2g3f8g7f1g2e7e5|English Opening, Anglo-Grünfeld Defense
 c2c4g8f6b1c3d7d5c4d5f6d5g1f3|English Opening, Anglo-Indian Defense
 c2c4g8f6b1c3d7d5c4d5f6d5g1f3g7g6|English Opening, Anglo-Indian Defense
 c2c4g8f6b1c3d7d5c4d5f6d5g2g3g7g6f1g2d5b6|English Opening, Anglo-Indian Defense
@@ -386,35 +415,57 @@ c2c4e7e5b1c3g8f6g2g3c7c6|English Opening, King's English Variation
 c2c4e7e5b1c3g8f6g2g3f8c5f1g2c7c6|English Opening, King's English Variation
 c2c4e7e5b1c3g8f6g2g3g7g6|English Opening, King's English Variation
 c2c4e7e5b1c3b8c6g2g3g7g6a1b1g8h6f1g2f8g7|English Opening, Closed
+c2c4e7e5b1c3b8c6g2g3g7g6f1g2f8g7e2e3d7d6g1e2g8h6|English Opening, Closed
+c2c4e7e5b1c3b8c6g2g3g7g6f1g2f8g7e2e3d7d6g1e2c8e6|English Opening, King's English Variation
 c2c4e7e5b1c3b8c6g2g3g7g6f1g2f8g7d2d3|English Opening, King's English Variation
 c2c4e7e5b1c3b8c6g2g3g7g6f1g2f8g7a1b1|English Opening, King's English Variation
 c2c4e7e5b1c3b8c6|English Opening, King's English Variation
 c2c4e7e5g2g3g8f6f1g2b8c6b1c3f8b4c3d5|English Opening, King's English Variation
+c2c4e7e5g2g3g8f6f1g2b8c6b1c3f8b4e2e4d7d6g1e2|English Opening, King's English Variation
+c2c4e7e5g2g3g8f6f1g2b8c6b1c3f8b4e2e4d7d6g1e2c8g4|English Opening, King's English Variation
+c2c4e7e5b1c3g8f6g2g3f8b4e2e4e8g8g1e2b8c6f1g2|English Opening, King's English Variation
 c2c4e7e5b1c3b8c6g2g3g7g6f1g2f8g7|English Opening, King's English Variation
+c2c4e7e5b1c3b8c6g2g3g7g6f1g2f8g7d2d3d7d6e2e4|English Opening, King's English Variation
 c2c4e7e5b1c3b8c6g2g3g7g6f1g2f8g7d2d3d7d6|English Opening, King's English Variation
 c2c4e7e5b1c3b8c6g1f3|English Opening, King's English Variation
 c2c4e7e5b1c3g8f6g1f3b8c6e2e4|English Opening, Four Knights System
 c2c4e7e5b1c3g8f6g1f3b8c6|English Opening, King's English Variation
+c2c4e7e5b1c3g8f6g1f3b8c6d2d4e5d4f3d4f8b4c1g5h7h6g5h4b4c3b2c3c6e5|English Opening, King's English Variation
 c2c4e7e5b1c3g8f6g1f3b8c6d2d4e5e4|English Opening, King's English Variation
 c2c4e7e5b1c3g8f6g1f3b8c6d2d3|English Opening, King's English Variation
 c2c4e7e5b1c3g8f6g1f3b8c6a2a3|English Opening, King's English Variation
 c2c4e7e5b1c3g8f6g1f3b8c6e2e3|English Opening, King's English Variation
 c2c4e7e5b1c3g8f6g1f3b8c6e2e3f8b4d1c2b4c3|English Opening, King's English Variation
+c2c4e7e5b1c3g8f6g1f3b8c6e2e3f8b4d1c2e8g8c3d5f8e8c2f5|English Opening, King's English Variation
 c2c4e7e5b1c3g8f6g1f3b8c6g2g3|English Opening, King's English Variation
 c2c4e7e5b1c3g8f6g1f3b8c6g2g3f8b4|English Opening, King's English Variation
+c2c4e7e5b1c3g8f6g1f3b8c6g2g3f8b4f1g2b4c3d2c3d7d6e1g1e8g8|English Opening, King's English Variation
 c2c4e7e5g2g3g8f6f1g2d7d5c4d5f6d5g1f3b8c6|English Opening, King's English Variation
+c2c4e7e5g2g3g8f6f1g2d7d5c4d5f6d5g1f3b8c6d2d3|English Opening, King's English Variation
+c2c4e7e5g2g3g8f6f1g2d7d5c4d5f6d5g1f3b8c6d2d3f8e7e1g1e8g8|English Opening, King's English Variation
+c2c4e7e5b1c3g8f6g2g3f8b4f1g2e8g8g1f3f8e8e1g1e5e4f3d4b8c6|English Opening, King's English Variation
+c2c4e7e5b1c3g8f6g1f3b8c6g2g3f8c5d2d3d7d6f1g2|English Opening, King's English Variation
+c2c4e7e5b1c3g8f6g1f3b8c6g2g3f8c5d2d3d7d6f1g2e8g8e1g1|English Opening, King's English Variation
+c2c4e7e5b1c3g8f6g2g3b8c6f1g2d7d6d2d3f8e7g1f3e8g8|English Opening, King's English Variation
+c2c4e7e5b1c3g8f6g1f3b8c6g2g3f8c5d2d3d7d6f1g2a7a6|English Opening, King's English Variation
+c2c4e7e5b1c3g8f6g1f3b8c6g2g3f8c5d2d3d7d6f1g2h7h6|English Opening, King's English Variation
+c2c4e7e5b1c3g8f6g1f3b8c6g2g3d7d5c4d5f6d5f1g2f8c5|English Opening, King's English Variation
+c2c4e7e5b1c3g8f6g1f3b8c6g2g3d7d5c4d5f6d5f1g2d5b6|English Opening, King's English Variation
 c2c4c7c5|English Opening, Symmetrical Variation
 c2c4c7c5g1f3|English Opening, Symmetrical Variation
+c2c4e7e6g1f3g8f6b1c3c7c5g2g3b7b6f1g2c8b7e1g1f8e7|English Opening, Symmetrical Variation
 c2c4c7c5g1f3g8f6b2b4|English Opening, Symmetrical Variation
 c2c4c7c5b2b4|English Opening, Wing Gambit
 c2c4g8f6d2d4c7c5g1f3|English Opening, Symmetrical Variation
 d2d4g8f6c2c4c7c5g1f3c5d4f3d4e7e5d4b5d7d5|English Opening, Symmetrical Variation
 c2c4e7e6d2d4c7c5g1f3c5d4f3d4g8f6|English Opening, Symmetrical Variation
+c2c4e7e6g1f3g8f6b1c3c7c5d2d4b8c6g2g3c5d4f3d4d8b6|English Opening, Symmetrical Variation
 c2c4e7e6g1f3g8f6b1c3c7c5d2d4c5d4f3d4b8c6|English Opening, Symmetrical Variation
 c2c4c7c5g1f3g8f6b1c3b8c6g2g3d7d5d2d4c5d4|English Opening, Symmetrical Variation
 c2c4g8f6b1c3c7c5g2g3|English Opening, Symmetrical Variation
 c2c4c7c5b1c3|English Opening, Symmetrical Variation
 c2c4g8f6b1c3c7c5g2g3d7d5c4d5f6d5f1g2d5c7|English Opening, Symmetrical Variation
+c2c4c7c5g1f3g8f6b1c3d7d5c4d5f6d5g2g3b8c6f1g2d5c7|English Opening, Symmetrical Variation
 c2c4c7c5b1c3g8f6g1f3|English Opening, Symmetrical Variation
 c2c4c7c5b1c3g8f6g1f3e7e5|English Opening, Symmetrical Variation
 c2c4c7c5g1f3g8f6b1c3b8c6|English Opening, Symmetrical Variation
@@ -425,9 +476,20 @@ c2c4c7c5b1c3b8c6g2g3g7g6f1g2f8g7e2e3e7e5|English Opening, Symmetrical Variation
 c2c4c7c5b1c3b8c6g2g3|English Opening, Symmetrical Variation
 c2c4c7c5g2g3g7g6f1g2f8g7b1c3b8c6|English Opening, Symmetrical Variation
 c2c4c7c5b1c3b8c6g2g3g7g6f1g2f8g7g1f3e7e5|English Opening, Symmetrical Variation
+c2c4c7c5b1c3b8c6g2g3g7g6f1g2f8g7g1f3e7e5e1g1d7d6|English Opening, Symmetrical Variation
+c2c4c7c5b1c3b8c6g2g3g7g6f1g2f8g7g1f3e7e5e1g1g8e7|English Opening, Symmetrical Variation
+c2c4c7c5b1c3b8c6g2g3g7g6f1g2f8g7g1f3e7e5e1g1g8e7a2a3|English Opening, Symmetrical Variation
+c2c4c7c5b1c3b8c6g2g3g7g6f1g2f8g7g1f3e7e5e1g1g8e7d2d3|English Opening, Symmetrical Variation
+c2c4c7c5b1c3b8c6g2g3g7g6f1g2f8g7g1f3e7e5e1g1g8e7d2d3d7d6|English Opening, Symmetrical Variation
 c2c4c7c5b1c3b8c6g2g3g7g6f1g2f8g7g1f3|English Opening, Symmetrical Variation
+c2c4c7c5g1f3b8c6g2g3g7g6f1g2f8g7e1g1d7d6b1c3|English Opening, Symmetrical Variation
+c2c4c7c5g1f3b8c6g2g3g7g6f1g2f8g7e1g1e7e6b1c3|English Opening, Symmetrical Variation
+c2c4c7c5b1c3b8c6g2g3g7g6f1g2f8g7g1f3g8f6e1g1e8g8b2b3|English Opening, Symmetrical Variation
+c2c4g8f6g1f3g7g6g2g3f8g7f1g2e8g8e1g1c7c5b1c3b8c6d2d3|English Opening, Symmetrical Variation
 c2c4g8f6g1f3c7c5b1c3b8c6g2g3g7g6f1g2f8g7|English Opening, Symmetrical Variation
+c2c4g8f6g1f3c7c5b1c3b8c6g2g3g7g6f1g2f8g7e1g1e8g8d2d4|English Opening, Symmetrical Variation
 d2d4b8a6|Australian Defense
+d2d4e7e6c2c4c7c5d4d5e6d5c4d5d7d6b1c3g7g6e2e4f8g7g1f3g8e7|Benoni Defense, Franco-Sicilian Hybrid
 d2d4g7g5|Borg Defense, Borg Gambit
 d2d4g7g6g1f3f8g7e2e3c7c5f1d3d8a5|Colle System, Pterodactyl Variation
 d2d4g7g6g1f3f8g7e2e3c7c5f1d3c5d4f3d4d8a5|Colle System, Siroccopteryx Variation
@@ -467,6 +529,7 @@ d2d4g7g6h2h4g8f6h4h5|Modern Defense, Lizard Defense
 d2d4b8c6d4d5c6b8|Montevideo Defense
 d2d4b7b5|Polish Defense
 d2d4b7b5e2e4c8b7f1b5|Polish Defense, Spassky Gambit Accepted
+d2d4g7g6c2c4f8g7b1c3c7c5d4d5d7d6e2e4g7c3b2c3d8a5|Pterodactyl Defense, Central
 d2d4g7g6c2c4f8g7e2e4c7c5d4d5d8a5|Pterodactyl Defense, Central
 d2d4g7g6c2c4f8g7b1c3c7c5d4d5d8a5|Pterodactyl Defense, Fianchetto
 d2d4g7g6c2c4f8g7b1c3c7c5d4d5g7c3b2c3d8a5|Pterodactyl Defense, Fianchetto
@@ -543,6 +606,8 @@ d2d4g8f6c1g5f6e4g5f4g7g5|Trompowsky Attack, Borg Variation
 d2d4g8f6c1g5e7e6|Trompowsky Attack, Classical Defense
 d2d4g8f6c1g5e7e6e2e4|Trompowsky Attack, Classical Defense
 d2d4g8f6c1g5f6e4g5h4|Trompowsky Attack, Edge Variation
+d2d4g8f6c1g5f6e4g5h4c7c6b1d2d8a5c2c3e4d2d1d2d7d5e2e4|Trompowsky Attack, Edge Variation
+d2d4g8f6c1g5f6e4g5h4d7d5f2f3e4f6b1c3c8f5e2e4|Trompowsky Attack, Edge Variation
 d2d4g8f6c1g5c7c5d4d5d8b6b1c3|Trompowsky Attack, Poisoned Pawn Variation
 d2d4g8f6c1g5f6e4h2h4|Trompowsky Attack, Raptor Variation
 d2d4g8f6c1g5f6e4h2h4e4g5h4g5e7e5|Trompowsky Attack, Raptor Variation
@@ -563,7 +628,9 @@ d2d4g8f6g1f3e7e6c1g5c7c5e2e4|Torre Attack, Wagner Gambit
 d2d4g8f6g1f3e7e6e2e3|Yusupov-Rubinstein System
 d2d4g8f6g1f3b7b6c2c3e7e5|Indian Defense, Schnepper Gambit
 d2d4g8f6g1f3b7b6g2g3c8b7f1g2c7c5|Marienbad System
+d2d4g8f6g1f3b7b6g2g3c8b7f1g2c7c5c2c4c5d4d1d4|Marienbad System, Berg Variation
 d2d4g8f6g1f3b7b6|Pseudo Queen's Indian Defense
+d2d4g8f6g1f3b7b6e2e3c8b7f1d3e7e6b1d2c7c5b2b3f8e7|Pseudo Queen's Indian Defense
 d2d4g8f6g1f3g7g6|East Indian Defense
 d2d4g8f6g1f3g7g6e2e3f8g7f1d3d7d6|Indian Defense, Colle System
 d2d4g8f6g1f3g7g6c1f4|London System
@@ -572,8 +639,10 @@ d2d4g8f6g1f3g7g6c1f4f8g7e2e3d7d6|London System
 d2d4g8f6g1f3g7g6c1f4f8g7e2e3d7d6f1d3|London System, with Bd3
 d2d4g8f6g1f3g7g6c1f4f8g7e2e3d7d6f1e2|London System, with Be2
 d2d4g8f6g1f3g7g6c1f4f8g7e2e3d7d6f1e2e8g8|London System, with Be2
+d2d4g8f6g1f3g7g6c1f4f8g7e2e3d7d6h2h3c7c5f1e2|London System, with Be2
 d2d4g8f6g1f3g7g6b1c3d7d5c1f4|Queen's Pawn Game, Barry Attack
 d2d4g8f6g1f3g7g6b1c3d7d5c1f4f8g7|Queen's Pawn Game, Barry Attack
+d2d4g8f6g1f3g7g6b1c3d7d5c1f4f8g7e2e3e8g8f1e2|Queen's Pawn Game, Barry Attack
 d2d4g8f6g1f3g7g6b1c3d7d5c1f4f8g7d1d2|Queen's Pawn Game, Barry Attack
 d2d4g8f6g1f3g7g6c1g5f8g7b1d2d7d5e2e3e8g8|Queen's Pawn Game, Torre Attack
 d2d4g8f6g1f3g7g6c1g5|Torre Attack, Fianchetto Defense
@@ -615,6 +684,7 @@ d2d4g8f6c2c4c7c5d4d5e7e5|Benoni Defense, Czech Benoni Defense
 d2d4g8f6c2c4c7c5d4d5d7d6|Benoni Defense, Hromádka System
 d2d4g8f6c2c4c7c5d4d5e7e5b1c3d7d6e2e4g7g6|Benoni Defense, King's Indian System
 d2d4g8f6c2c4c7c5d4c5e7e6|Benoni Defense, Weenink Variation
+d2d4g8f6c2c4c7c5e2e3g7g6b1c3f8g7g1f3e8g8f1e2c5d4e3d4d7d5e1g1b8c6|Grünfeld Defense, Three Knights Variation
 d2d4g8f6c2c4c7c5d4d5f6e4|Vulture Defense
 d2d4g8f6c2c4c7c5d4d5b7b5|Benko Gambit
 d2d4g8f6c2c4c7c5d4d5b7b5c4b5a7a6|Benko Gambit Accepted
@@ -628,10 +698,36 @@ d2d4g8f6c2c4c7c5d4d5b7b5f2f3|Benko Gambit Declined, Pseudo-Sämisch
 d2d4g8f6c2c4c7c5d4d5b7b5b1d2|Benko Gambit Declined, Quiet Line
 d2d4g8f6c2c4c7c5d4d5b7b5a2a4|Benko Gambit Declined, Sosonko Variation
 d2d4g8f6c2c4c7c5d4d5b7b5g2g4|Benko Gambit, Mutkin Countergambit
+d2d4g8f6c2c4c7c5d4d5b7b5c4b5a7a6b1c3a6b5e2e4b5b4c3b5d7d6f1c4|Benko Gambit, Nescafe Frappe Attack
 d2d4g8f6c2c4c7c5d4d5b7b5c4b5a7a6b1c3|Benko Gambit, Zaitsev System
+d2d4g8f6c2c4c7c5d4d5b7b5c4b5a7a6b1c3a6b5e2e4b5b4c3b5|Benko Gambit, Zaitsev Variation
+d2d4g8f6c2c4c7c5d4d5b7b5c4b5a7a6b5a6g7g6b1c3c8a6f2f4|Benko Gambit Accepted, Central Storming Variation
 d2d4g8f6c2c4c7c5d4d5b7b5c4b5a7a6b5a6|Benko Gambit Accepted, Fully Accepted Variation
+d2d4g8f6c2c4c7c5d4d5b7b5c4b5a7a6b5a6c8a6b1c3d7d6g1f3g7g6g2g3|Benko Gambit, Fianchetto Variation
+d2d4g8f6c2c4c7c5d4d5b7b5c4b5a7a6b5a6c8a6b1c3d7d6g1f3g7g6f3d2|Benko Gambit, Nd2 Variation
+d2d4g8f6c2c4c7c5d4d5b7b5c4b5a7a6b5a6c8a6b1c3d7d6e2e4|Benko Gambit Accepted, Yugoslav
 d2d4g8f6c2c4c7c5d4d5e7e6|Benoni Defense, Modern Variation
 d2d4g8f6c2c4c7c5d4d5e7e6b1c3e6d5c4d5f8d6|Benoni Defense, Modern Variation
+d2d4g8f6c2c4e7e6g1f3c7c5d4d5e6d5c4d5d7d6b1c3g7g6|Benoni Defense
+d2d4g8f6c2c4e7e6g1f3c7c5d4d5e6d5c4d5d7d6b1c3g7g6g2g3|Benoni Defense, Fianchetto Variation
+d2d4g8f6c2c4e7e6g1f3c7c5d4d5e6d5c4d5d7d6b1c3g7g6f3d2|Benoni Defense, Knight's Tour Variation
+d2d4g8f6c2c4e7e6g1f3c7c5d4d5e6d5c4d5d7d6b1c3g7g6c1g5|Benoni Defense, Uhlmann Variation
+d2d4g8f6c2c4e7e6g2g3c7c5d4d5e6d5c4d5d7d6b1c3g7g6f1g2f8g7g1f3e8g8|Benoni Defense, Fianchetto Variation
+d2d4g8f6c2c4c7c5d4d5e7e6b1c3e6d5c4d5d7d6e2e4|Benoni Defense, King's Pawn Line
+d2d4g8f6c2c4c7c5d4d5e7e6b1c3e6d5c4d5d7d6e2e4g7g6f2f3f8g7|Benoni Defense, King's Pawn Line
+d2d4g8f6c2c4c7c5d4d5e7e6b1c3e6d5c4d5d7d6e2e4g7g6f2f3f8g7c1e3|Benoni Defense, King's Pawn Line
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8c1g5c7c5d4d5|Benoni Defense, King's Pawn Line
+d2d4g8f6c2c4c7c5d4d5e7e6b1c3e6d5c4d5d7d6e2e4g7g6f2f3f8g7c1g5|Benoni Defense, King's Pawn Line
+d2d4g8f6c2c4c7c5d4d5e7e6b1c3e6d5c4d5d7d6e2e4g7g6f2f3f8g7g1e2|Benoni Defense, King's Pawn Line
+d2d4g8f6c2c4c7c5d4d5e7e6b1c3e6d5c4d5d7d6e2e4g7g6f2f4f8g7e4e5|Benoni Defense, Mikenas Variation
+d2d4g8f6c2c4c7c5d4d5e7e6b1c3e6d5c4d5d7d6e2e4g7g6f2f4|Benoni Defense, Pawn Storm Variation
+d2d4g8f6c2c4c7c5d4d5e7e6b1c3e6d5c4d5d7d6e2e4g7g6f2f4f8g7f1b5|Benoni Defense, Taimanov Variation
+d2d4g8f6c2c4c7c5d4d5e7e6b1c3e6d5c4d5d7d6e2e4g7g6f2f4f8g7g1f3e8g8|Benoni Defense, Four Pawns Attack
+d2d4g8f6c2c4e7e6g1f3c7c5d4d5e6d5c4d5d7d6b1c3g7g6e2e4|Benoni Defense, Classical Variation
+d2d4g8f6c2c4e7e6g1f3c7c5d4d5e6d5c4d5d7d6b1c3g7g6e2e4f8g7h2h3|Benoni Defense, Classical Variation
+d2d4g8f6c2c4e7e6g1f3c7c5d4d5e6d5c4d5d7d6b1c3g7g6e2e4f8g7f1e2|Benoni Defense, Classical Variation
+d2d4g8f6c2c4e7e6g1f3c7c5d4d5e6d5c4d5d7d6b1c3g7g6e2e4f8g7c1g5|Benoni Defense, Classical Variation
+d2d4g8f6c2c4c7c5d4d5e7e6b1c3e6d5c4d5d7d6e2e4g7g6g1f3f8g7f1e2e8g8|Benoni Defense, Classical Variation
 d2d4f7f5|Dutch Defense
 d2d4f7f5d1d3|Dutch Defense, Alapin Variation
 d2d4f7f5g1f3g8f6c2c3|Dutch Defense, Barcza Variation
@@ -679,13 +775,29 @@ d2d4f7f5c2c4g8f6g2g3|Dutch Defense, Fianchetto Variation
 d2d4f7f5c2c4g8f6g2g3d7d6f1g2c7c6b1c3d8c7|Dutch Defense, Hort-Antoshin System
 d2d4f7f5c2c4g8f6g2g3g7g6|Dutch Defense, Leningrad Variation
 d2d4f7f5c2c4g8f6g2g3g7g6f1g2f8g7g1f3|Dutch Defense, Leningrad Variation
+d2d4f7f5g2g3g8f6f1g2g7g6g1f3f8g7e1g1e8g8c2c4d7d6b1c3c7c6|Dutch Defense, Leningrad Variation
+d2d4f7f5g2g3g8f6f1g2g7g6g1f3f8g7e1g1e8g8c2c4d7d6b1c3b8c6|Dutch Defense, Leningrad Variation
 d2d4f7f5c2c4g8f6g2g3e7e6f1g2|Dutch Defense, Classical Variation
 d2d4f7f5c2c4g8f6g2g3e7e6f1g2d7d5g1f3|Dutch Defense, Classical Variation
 d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8b4|Dutch Defense, Nimzo-Dutch Variation
 d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8b4c1d2b4e7|Dutch Defense, Nimzo-Dutch Variation
+d2d4f7f5c2c4e7e6g1f3g8f6g2g3c7c6f1g2d7d5e1g1f8d6|Dutch Defense, Stonewall Variation
 d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8e7|Dutch Defense, Classical Variation
 d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8e7g1h3|Dutch Defense, Classical Variation
+d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8e7g1f3e8g8e1g1f6e4|Dutch Defense, Alekhine Variation
 d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8e7g1f3e8g8|Dutch Defense, Classical Variation
+d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8e7g1f3e8g8e1g1d7d5b1c3|Dutch Defense, Stonewall Variation
+d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8e7g1f3e8g8e1g1d7d5|Dutch Defense, Stonewall Variation
+d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8e7g1f3e8g8e1g1d7d5b2b3|Dutch Defense, Stonewall Variation
+d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8e7g1f3e8g8e1g1d7d5b2b3c7c6c1a3|Dutch Defense, Stonewall Variation
+d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8e7g1f3e8g8e1g1d7d5b1c3c7c6|Dutch Defense, Stonewall Variation
+d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8e7g1f3e8g8e1g1d7d6|Dutch Defense, Classical Variation
+d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8e7g1f3e8g8e1g1d7d6b1c3a7a5|Dutch Defense, Classical Variation
+d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8e7g1f3e8g8e1g1d7d6b1c3f6e4|Dutch Defense, Classical Variation
+d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8e7g1f3e8g8e1g1d7d6b1c3d8e8|Dutch Defense, Classical Variation
+d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8e7g1f3e8g8e1g1d7d6b1c3d8e8f1e1|Dutch Defense, Classical Variation
+d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8e7g1f3e8g8e1g1d7d6b1c3d8e8d1c2|Dutch Defense, Classical Variation
+d2d4f7f5c2c4g8f6g2g3e7e6f1g2f8e7g1f3e8g8e1g1d7d6b1c3d8e8b2b3|Dutch Defense, Classical Variation
 e2e4f7f6|Barnes Defense
 e2e4g7g5|Borg Defense
 e2e4g7g5d2d4f8g7|Borg Defense, Borg Gambit
@@ -709,6 +821,9 @@ e2e4b8c6g1f3f7f5|Nimzowitsch Defense, Colorado Countergambit
 e2e4b8c6g1f3f7f5e4f5|Nimzowitsch Defense, Colorado Countergambit Accepted
 e2e4b8c6g1f3|Nimzowitsch Defense, Declined Variation
 e2e4b8c6g1f3g8f6e4e5f6g4|Nimzowitsch Defense, El Columpio Defense
+e2e4b8c6g1f3g8f6e4e5f6g4d2d4d7d6h2h3g4h6e5e6|Nimzowitsch Defense, El Columpio Defense
+e2e4b8c6g1f3g8f6e4e5f6g4d2d4d7d6h2h3g4h6e5d6|Nimzowitsch Defense, El Columpio Defense
+e2e4b8c6g1f3g8f6e4e5f6g4d2d4d7d6h2h3g4h6f1b5|Nimzowitsch Defense, El Columpio Defense
 e2e4b8c6g1f3e7e6|Nimzowitsch Defense, Franco-Nimzowitsch Variation
 e2e4b8c6b1c3e7e6|Nimzowitsch Defense, French Connection
 e2e4b8c6d2d4d7d5c1e3|Nimzowitsch Defense, Hornung Gambit
@@ -761,6 +876,7 @@ e2e4d7d6h2h4|Rat Defense, Petruccioli Attack
 e2e4d7d6g2g4|Rat Defense, Spike Attack
 e2e4a7a6|St. George Defense
 e2e4a7a6d2d4b7b5g1f3c8b7f1d3e7e6|St. George Defense, Polish Variation
+e2e4a7a6d2d4b7b5g1f3c8b7f1d3d7d6e1g1g7g6c2c3f8g7|St. George Defense, San Jorge Variation
 e2e4a7a6d2d4e7e5|St. George Defense, Zilbermints Gambit
 e2e4b8c6d2d4d7d5b1c3d5e4d4d5|Van Geet Opening, Berlin Gambit
 e2e4a7a5|Ware Defense
@@ -770,16 +886,19 @@ e2e4d7d5b2b3|Scandinavian Defense
 e2e4d7d5e4d5d8d5b1c3d5a5d2d4e7e5|Scandinavian Defense, Anderssen Counterattack
 e2e4d7d5e4d5d8d5b1c3d5a5d2d4e7e5g1f3c8g4|Scandinavian Defense, Anderssen Counterattack
 e2e4d7d5e4d5d8d5b1c3d5a5d2d4e7e5g1f3|Scandinavian Defense, Anderssen Counterattack
+e2e4d7d5e4d5d8d5b1c3d5a5d2d4e7e5d4e5b8c6g1f3f8b4c1d2|Scandinavian Defense, Anderssen Counterattack
 e2e4d7d5e4d5c7c6d5c6b8c6|Scandinavian Defense, Blackburne Gambit
 e2e4d7d5e4d5c7c6|Scandinavian Defense, Blackburne-Kloosterboer Gambit
 e2e4d7d5e4d5e7e5d5e6c8e6|Scandinavian Defense, Boehnke Gambit
 e2e4d7d5e4d5d8d5b1c3d5d6d2d4g8f6g1f3a7a6|Scandinavian Defense, Bronstein Variation
 e2e4d7d5e4d5d8d5b1c3d5a5d2d4g8f6g1f3c8f5|Scandinavian Defense, Classical Variation
+e2e4d7d5e4d5d8d5b1c3d5a5d2d4g8f6g1f3c8f5f3e5c7c6g2g4|Scandinavian Defense, Grünfeld Variation
 e2e4d7d5e4d5d8d5b1c3d5d6|Scandinavian Defense, Gubinsky-Melts Defense
 e2e4d7d5e4d5g8f6c2c4e7e6|Scandinavian Defense, Icelandic-Palme Gambit
 e2e4d7d5e4d5g8f6d2d4f6d5c2c4d5b4|Scandinavian Defense, Kiel Variation
 e2e4d7d5e4d5c7c6d5c6e7e5|Scandinavian Defense, Kloosterboer Gambit
 e2e4d7d5e4d5g8f6d2d4c7c6d5c6e7e5|Scandinavian Defense, Kádas Gambit
+e2e4d7d5e4d5d8d5b1c3d5a5d2d4g8f6g1f3c8g4h2h3|Scandinavian Defense, Lasker Variation
 e2e4d7d5e4d5d8d5b1c3d5a5|Scandinavian Defense, Main Line
 e2e4d7d5e4d5d8d5b1c3d5a5b2b4|Scandinavian Defense, Main Line
 e2e4d7d5e4d5d8d5b1c3d5a5d2d4g8f6|Scandinavian Defense, Main Line
@@ -795,11 +914,14 @@ e2e4d7d5e4d5g8f6d2d4c8g4f2f3g4f5c2c4|Scandinavian Defense, Portuguese Gambit
 e2e4d7d5e4d5g8f6d2d4c8g4g1f3|Scandinavian Defense, Portuguese Gambit
 e2e4d7d5e4d5g8f6d2d4c8g4f2f3g4f5g2g4|Scandinavian Defense, Portuguese Gambit
 e2e4d7d5e4d5g8f6d2d4c8g4f1b5c7c6|Scandinavian Defense, Portuguese Gambit
+e2e4d7d5e4d5g8f6d2d4c8g4f2f3g4f5f1b5b8d7c2c4|Scandinavian Defense, Portuguese Gambit
 e2e4d7d5e4d5g8f6d2d4c8g4f1b5b8d7b5e2|Scandinavian Defense, Portuguese Gambit
+e2e4d7d5e4d5g8f6d2d4c8g4f2f3g4f5f1b5b8d7b1c3|Scandinavian Defense, Portuguese Gambit
 e2e4d7d5e4d5g8f6d2d4c8g4f1e2|Scandinavian Defense, Portuguese Gambit
 e2e4d7d5e4d5g8f6d2d4f6d5g1f3g7g6|Scandinavian Defense, Richter Variation
 e2e4d7d5e4d5g8f6d2d4g7g6|Scandinavian Defense, Richter Variation
 e2e4d7d5e4d5d8d5b1c3d5d6d2d4c7c6|Scandinavian Defense, Schiller-Pytel Variation
+e2e4d7d5e4d5d8d5b1c3d5d6d2d4g8f6f1c4c7c6g1e2c8f5c1f4d6b4|Scandinavian Defense, Schiller-Pytel Variation
 e2e4d7d5e4d5d8d5b1c3d5d8|Scandinavian Defense, Valencian Variation
 e2e4d7d5e4d5d8d5b1c3d5d8d2d4g8f6g1f3c7c6|Scandinavian Defense, Valencian Variation
 e2e4d7d5e4d5d8d5b1c3d5d8d2d4g8f6g1f3c8g4|Scandinavian Defense, Valencian Variation
@@ -809,6 +931,9 @@ e2e4g8f6|Alekhine Defense
 e2e4g8f6e4e5f6g8|Alekhine Defense, Brooklyn Variation
 e2e4g8f6e4e5f6g8d2d4f7f5|Alekhine Defense, Brooklyn Variation
 e2e4g8f6e4e5f6d5b1a3|Alekhine Defense, Buckley Attack
+e2e4g8f6e4e5f6d5c2c4d5b6c4c5b6d5f1c4e7e6b1c3|Alekhine Defense, Hunt Variation
+e2e4g8f6e4e5f6d5c2c4d5b6c4c5b6d5b1c3d5c3d2c3d7d6c1g5|Alekhine Defense, Hunt Variation
+e2e4g8f6e4e5f6d5c2c4d5b6c4c5b6d5f1c4e7e6b1c3d7d6c3d5e6d5c4d5|Alekhine Defense, Hunt Variation
 e2e4g8f6e4e5f6d5f1c4d5b6c4b3c7c5d2d3|Alekhine Defense, Kmoch Variation
 e2e4g8f6f1c4|Alekhine Defense, Krejcik Variation
 e2e4g8f6f1c4f6e4c4f7|Alekhine Defense, Krejcik Variation
@@ -826,6 +951,7 @@ e2e4g8f6e4e5f6d5b1c3|Alekhine Defense, Sämisch Attack
 e2e4g8f6e4e5f6d5c2c4d5f4|Alekhine Defense, The Squirrel
 e2e4g8f6e4e5f6d5c2c4|Alekhine Defense, Two Pawns Attack
 e2e4g8f6e4e5f6d5c2c4d5b6c4c5|Alekhine Defense, Two Pawns Attack
+e2e4g8f6e4e5f6d5c2c4d5b6c4c5b6d5f1c4e7e6b1c3d7d6|Alekhine Defense, Two Pawns Attack
 e2e4g8f6e4e5f6d5c2c4d5b6a2a4|Alekhine Defense, Two Pawns Attack
 e2e4g8f6e4e5f6d5b2b3|Alekhine Defense, Welling Variation
 e2e4g8f6e4e5f6d5d2d4|Alekhine Defense
@@ -836,11 +962,14 @@ e2e4g8f6e4e5f6d5d2d4d7d6c2c4d5b6e5d6|Alekhine Defense, Exchange Variation
 e2e4g8f6e4e5f6d5d2d4d7d6c2c4d5b6f2f4|Alekhine Defense, Four Pawns Attack
 e2e4g8f6e4e5f6d5d2d4d7d6c2c4d5b6f2f4g7g5|Alekhine Defense, Four Pawns Attack
 e2e4g8f6e4e5f6d5d2d4d7d6c2c4d5b6f2f4g7g6|Alekhine Defense, Four Pawns Attack
+e2e4g8f6e4e5f6d5d2d4d7d6c2c4d5b6f2f4d6e5f4e5b8c6c1e3|Alekhine Defense, Four Pawns Attack
 e2e4g8f6e4e5f6d5d2d4d7d6c2c4d5b6f2f4c8f5|Alekhine Defense, Four Pawns Attack
 e2e4g8f6e4e5f6d5d2d4d7d6c2c4d5b6c4c5|Alekhine Defense, Hunt Variation
+e2e4g8f6e4e5f6d5d2d4d7d6c2c4d5b6g1f3c8g4f1e2|Alekhine Defense, Modern Variation
 e2e4g8f6e4e5f6d5d2d4b7b5|Alekhine Defense, O'Sullivan Gambit
 e2e4g8f6e4e5f6d5d2d4d7d6g1f3|Alekhine Defense, Modern Variation
 e2e4g8f6e4e5f6d5d2d4d7d6g1f3g7g6|Alekhine Defense, Modern Variation
+e2e4g8f6e4e5f6d5d2d4d7d6g1f3g7g6f1c4d5b6c4b3f8g7a2a4|Alekhine Defense, Modern Variation
 e2e4g8f6e4e5f6d5d2d4d7d6g1f3d6e5|Alekhine Defense, Modern Variation
 e2e4g8f6e4e5f6d5d2d4d7d6g1f3b8c6|Alekhine Defense, Modern Variation
 e2e4g8f6e4e5f6d5d2d4d7d6g1f3d5b6|Alekhine Defense, Modern Variation
@@ -848,6 +977,7 @@ e2e4g8f6e4e5f6d5d2d4d7d6g1f3c8g4c2c4|Alekhine Defense, Modern Variation
 e2e4g8f6e4e5f6d5d2d4d7d6g1f3c8g4f1e2c7c6|Alekhine Defense, Modern Variation
 e2e4g8f6e4e5f6d5d2d4d7d6g1f3c8g4|Alekhine Defense, Modern Variation
 e2e4g8f6e4e5f6d5d2d4d7d6g1f3c8g4h2h3|Alekhine Defense, Modern Variation
+e2e4g8f6e4e5f6d5d2d4d7d6g1f3c8g4c2c4d5b6d4d5|Alekhine Defense, Modern Variation
 e2e4g7g6|Modern Defense
 e2e4g7g6d2d4f8g7|Modern Defense
 e2e4g7g6d2d4f8g7b1c3c7c6f1c4d7d6d1e2|Modern Defense, Anti-Modern
@@ -871,6 +1001,7 @@ e2e4g7g6d2d4f8g7b1c3|Modern Defense, Standard Line
 e2e4g7g6d2d4f8g7f2f4|Modern Defense, Three Pawns Attack
 e2e4g7g6d2d4f8g7b1c3d7d6g1f3|Modern Defense, Two Knights Variation
 e2e4g7g6d2d4f8g7b1c3c7c6g1f3d7d6|Modern Defense, Two Knights Variation
+e2e4g7g6d2d4f8g7b1c3d7d6g1f3c7c6c1g5d8b6d1d2b6b2|Modern Defense, Two Knights Variation
 e2e4g7g6d2d4f8g7c1d2|Modern Defense, Westermann Gambit
 e2e4g7g6d2d4f8g7f1d3|Modern Defense, Wind Gambit
 e2e4g7g6d2d4f8g7f2f4c7c5g1f3d8a5|Pterodactyl Defense, Austrian
@@ -897,6 +1028,7 @@ e2e4d7d6d2d4e7e5|King's Pawn Game, Maróczy Defense
 e2e4d7d6d2d4g8f6b1c3b8d7|Lion Defense
 e2e4d7d6d2d4g8f6b1c3b8d7f2f4|Lion Defense, Anti-Philidor
 e2e4d7d6d2d4g8f6b1c3b8d7f2f4e7e5|Lion Defense, Anti-Philidor
+e2e4d7d6d2d4g8f6b1c3b8d7f2f4e7e5g1f3e5d4d1d4c7c6f1c4d6d5|Lion Defense, Anti-Philidor
 e2e4d7d6d2d4g8f6b1c3b8d7g2g4|Lion Defense, Bayonet Attack
 e2e4g7g6d2d4f8g7g1f3d7d6c2c3|Modern Defense, Geller's System
 e2e4d7d6d2d4g8f6b1c3g7g6|Pirc Defense
@@ -911,11 +1043,18 @@ e2e4d7d6d2d4g8f6b1c3g7g6g2g3|Pirc Defense, Sveshnikov System
 e2e4d7d6d2d4g8f6b1c3g7g6g1f3|Pirc Defense, Classical Variation
 e2e4d7d6d2d4g8f6b1c3g7g6g1f3f8g7|Pirc Defense, Classical Variation
 e2e4d7d6d2d4g8f6b1c3g7g6g1f3f8g7f1e2|Pirc Defense, Classical Variation
+e2e4d7d6d2d4g8f6b1c3g7g6g1f3f8g7f1e2e8g8e1g1b8c6|Pirc Defense, Classical Variation
+e2e4d7d6d2d4g8f6b1c3g7g6g1f3f8g7f1e2e8g8e1g1c7c6|Pirc Defense, Classical Variation
+e2e4d7d6d2d4g8f6b1c3g7g6g1f3f8g7f1e2e8g8e1g1c8g4|Pirc Defense, Classical Variation
 e2e4d7d6d2d4g8f6b1c3g7g6g1f3f8g7h2h3|Pirc Defense, Classical Variation
 e2e4d7d6d2d4g8f6b1c3g7g6f2f4|Pirc Defense, Austrian Attack
 e2e4d7d6d2d4g8f6b1c3g7g6f2f4f8g7g1f3e8g8|Pirc Defense, Austrian Attack
 e2e4d7d6d2d4g8f6b1c3g7g6f2f4f8g7g1f3c7c5|Pirc Defense, Austrian Attack
+e2e4d7d6d2d4g8f6b1c3g7g6f2f4f8g7g1f3e8g8c1e3|Pirc Defense, Austrian Attack
 e2e4d7d6d2d4g8f6b1c3g7g6f2f4f8g7f1c4|Pirc Defense, Austrian Attack
+e2e4d7d6d2d4g8f6b1c3g7g6f2f4f8g7g1f3e8g8e4e5|Pirc Defense, Austrian Attack
+e2e4d7d6d2d4g8f6b1c3g7g6f2f4f8g7g1f3e8g8e4e5f6d7h2h4|Pirc Defense, Austrian Attack
+e2e4d7d6d2d4g8f6b1c3g7g6f2f4f8g7g1f3e8g8f1d3|Pirc Defense, Austrian Attack
 e2e4c7c6|Caro-Kann Defense
 e2e4c7c6b1c3|Caro-Kann Defense
 e2e4c7c6b1c3d7d5|Caro-Kann Defense
@@ -927,6 +1066,7 @@ e2e4c7c6c2c4d7d5e4d5c6d5c4d5d8d5|Caro-Kann Defense, Accelerated Panov Attack
 e2e4c7c6c2c4d7d5c4d5c6d5d1b3|Caro-Kann Defense, Accelerated Panov Attack
 e2e4c7c6g1f3d7d5e4d5c6d5f3e5|Caro-Kann Defense, Apocalypse Attack
 e2e4c7c6d2d3|Caro-Kann Defense, Breyer Variation
+e2e4c7c6d2d3d7d5b1d2g7g6g1f3f8g7g2g3e7e5f1g2g8e7e1g1e8g8b2b4|Caro-Kann Defense, Breyer Variation
 e2e4c7c6g1f3d7d5d2d3d5e4f3g5|Caro-Kann Defense, Dinic Gambit
 e2e4c7c6g1f3d7d5d2d3|Caro-Kann Defense, Endgame Offer
 e2e4c7c6g1f3d7d5d2d3d5e4d3e4d8d1e1d1|Caro-Kann Defense, Endgame Variation
@@ -957,12 +1097,14 @@ e2e4c7c6d2d4d7d5e4e5c8f5b2b4|Caro-Kann Defense, Advance Variation
 e2e4c7c6d2d4d7d5e4e5c8f5g1f3|Caro-Kann Defense, Advance Variation
 e2e4c7c6d2d4d7d5e4e5c8f5h2h4|Caro-Kann Defense, Advance Variation
 e2e4c7c6d2d4d7d5e4e5c8f5b1c3|Caro-Kann Defense, Advance Variation
+e2e4c7c6d2d4d7d5e4e5c8f5b1c3e7e6g2g4f5g6g1e2c6c5h2h4|Caro-Kann Defense, Advance Variation
 e2e4c7c6d2d4d7d5e4e5c8f5b1c3d8b6|Caro-Kann Defense, Advance Variation
 e2e4c7c6d2d4d7d5e4e5c8f5c2c3e7e6f1e2|Caro-Kann Defense, Advance
 e2e4c7c6d2d4b8a6|Caro-Kann Defense, De Bruycker Defense
 e2e4c7c6d2d4b8a6b1c3a6c7|Caro-Kann Defense, De Bruycker Defense
 e2e4c7c6d2d4d7d5b1d2d8b6|Caro-Kann Defense, Edinburgh Variation
 e2e4c7c6d2d4d7d5f2f3|Caro-Kann Defense, Maróczy Variation
+e2e4c7c6d2d4d7d5f2f3d5e4f3e4e7e5g1f3e5d4f1c4|Caro-Kann Defense, Maróczy Variation
 e2e4c7c6d2d4g8f6|Caro-Kann Defense, Masi Variation
 e2e4c7c6d2d4f7f5|Caro-Kann Defense, Massachusetts Defense
 e2e4c7c6d2d4d7d5f1d3g8f6e4e5f6d7e5e6|Caro-Kann Defense, Mieses Attack
@@ -974,28 +1116,51 @@ e2e4c7c6d2d4d7d5e4d5c6d5|Caro-Kann Defense, Exchange Variation
 e2e4c7c6d2d4d7d5e4d5c6d5c1f4|Caro-Kann Defense, Exchange Variation
 e2e4c7c6d2d4d7d5e4d5c6d5g1f3b8c6|Caro-Kann Defense, Exchange Variation
 e2e4c7c6d2d4d7d5e4d5c6d5g2g4|Caro-Kann Defense, Exchange Variation
+e2e4c7c6d2d4d7d5e4d5c6d5f1d3b8c6c2c3g8f6c1f4|Caro-Kann Defense, Exchange Variation
 e2e4c7c6d2d4d7d5e4d5c6d5c2c4|Caro-Kann Defense, Panov Attack
 e2e4c7c6d2d4d7d5e4d5c6d5c2c4g8f6b1c3|Caro-Kann Defense, Panov Attack
 e2e4c7c6d2d4d7d5e4d5c6d5c2c4g8f6c4c5|Caro-Kann Defense, Panov Attack
 e2e4c7c6d2d4d7d5e4d5c6d5c2c4g8f6b1c3b8c6|Caro-Kann Defense, Panov Attack
+e2e4c7c6d2d4d7d5e4d5c6d5c2c4g8f6b1c3b8c6c1g5e7e6|Caro-Kann Defense, Panov Attack
+e2e4c7c6d2d4d7d5e4d5c6d5c2c4g8f6b1c3b8c6c1g5d8a5|Caro-Kann Defense, Panov Attack
+e2e4c7c6d2d4d7d5e4d5c6d5c2c4g8f6b1c3b8c6g1f3c8g4|Caro-Kann Defense, Panov Attack
+e2e4c7c6d2d4d7d5e4d5c6d5c2c4g8f6b1c3b8c6c1g5d8b6|Caro-Kann Defense, Panov Attack
+e2e4c7c6d2d4d7d5e4d5c6d5c2c4g8f6b1c3b8c6c1g5d5c4d4d5c6a5|Caro-Kann Defense, Panov-Botvinnik
 e2e4c7c6d2d4d7d5e4d5c6d5c2c4g8f6b1c3e7e6|Caro-Kann Defense, Panov Attack
+e2e4c7c6d2d4d7d5e4d5c6d5c2c4b8c6b1c3g8f6g1f3e7e6c4d5e6d5f1b5c8g4|Caro-Kann Defense, Panov Attack
+e2e4c7c6d2d4d7d5e4d5c6d5c2c4g8f6b1c3b8c6g1f3e7e6c4c5|Caro-Kann Defense, Panov Attack
 e2e4c7c6d2d4d7d5e4d5c6d5c2c4g8f6b1c3g7g6|Caro-Kann Defense, Panov Attack
+e2e4c7c6d2d4d7d5e4d5c6d5c2c4g8f6b1c3g7g6c4d5f8g7|Caro-Kann Defense, Panov Attack
+e2e4c7c6d2d4d7d5e4d5c6d5c2c4g8f6b1c3e7e6g1f3f8b4|Caro-Kann Defense, Panov Attack
 e2e4c7c6d2d4d7d5b1c3|Caro-Kann Defense
 e2e4c7c6d2d4d7d5b1c3d5e4|Caro-Kann Defense
 e2e4c7c6d2d4d7d5b1c3d5e4c3e4g8f6f1d3|Caro-Kann Defense, Alekhine Gambit
+e2e4c7c6d2d4d7d5b1c3d5e4c3e4g8f6e4g5h7h6g5f7|Caro-Kann Defense, Alien Gambit
 e2e4c7c6d2d4d7d5b1c3g8f6|Caro-Kann Defense, Campomanes Attack
+e2e4c7c6d2d4d7d5b1c3d5e4c3e4g8f6e4f6e7f6f1c4|Caro-Kann Defense, Forgacs Variation
 e2e4c7c6d2d4d7d5b1c3b7b5|Caro-Kann Defense, Gurgenidze Counterattack
 e2e4c7c6d2d4d7d5b1c3g7g6|Caro-Kann Defense, Gurgenidze System
 e2e4c7c6d2d4d7d5b1d2d5e4d2e4|Caro-Kann Defense, Main Line
 e2e4c7c6d2d4d7d5b1c3d5e4f2f3|Caro-Kann Defense, Rasa-Studier Gambit
 e2e4c7c6d2d4d7d5b1c3d5e4c3e4g8f6e4f6e7f6|Caro-Kann Defense, Tartakower Variation
+e2e4c7c6d2d4d7d5b1c3d5e4c3e4g8f6e4f6e7f6c2c3f8d6f1d3e8g8d1c2h7h6|Caro-Kann Defense, Tartakower Variation
 e2e4c7c6d2d4d7d5b1c3d5e4f1c4|Caro-Kann Defense, von Hennig Gambit
 e2e4c7c6d2d4d7d5b1c3d5e4c3e4g8f6e4f6g7f6|Caro-Kann Defense, Bronstein-Larsen Variation
 e2e4c7c6d2d4d7d5b1d2d5e4d2e4h7h6|Caro-Kann Defense, Finnish Variation
 e2e4c7c6d2d4d7d5b1d2d5e4d2e4b8d7|Caro-Kann Defense, Karpov Variation
 e2e4c7c6d2d4d7d5b1d2d5e4d2e4b8d7e4g5|Caro-Kann Defense, Karpov Variation
 e2e4c7c6d2d4d7d5b1d2d5e4d2e4b8d7e4g5d7f6|Caro-Kann Defense, Karpov Variation
+e2e4c7c6d2d4d7d5b1c3d5e4c3e4b8d7g1f3g8f6e4g3|Caro-Kann Defense, Karpov Variation
+e2e4c7c6d2d4d7d5b1d2d5e4d2e4b8d7f1c4g8f6e4g5e7e6d1e2d7b6|Caro-Kann Defense, Karpov Variation
+e2e4c7c6d2d4d7d5b1d2d5e4d2e4b8d7f1c4g8f6e4g5e7e6d1e2d7b6c4b3|Caro-Kann Defense, Karpov Variation
+e2e4c7c6d2d4d7d5b1d2d5e4d2e4b8d7f1c4g8f6e4f6d7f6|Caro-Kann Defense, Karpov Variation
 e2e4c7c6d2d4d7d5b1d2d5e4d2e4c8f5|Caro-Kann Defense, Classical Variation
+e2e4c7c6d2d4d7d5b1d2d5e4d2e4c8f5e4g3f5g6g1h3|Caro-Kann Defense, Classical Variation
+e2e4c7c6d2d4d7d5b1d2d5e4d2e4c8f5e4g3f5g6h2h4|Caro-Kann Defense, Classical Variation
+e2e4c7c6d2d4d7d5b1d2d5e4d2e4c8f5e4g3f5g6f2f4|Caro-Kann Defense, Classical Variation
+e2e4c7c6d2d4d7d5b1d2d5e4d2e4c8f5e4g5f5g6g1f3h7h6g5e6|Caro-Kann Defense, Martian Gambit
+e2e4c7c6d2d4d7d5b1d2d5e4d2e4c8f5e4g3f5g6h2h4h7h6g1f3b8d7|Caro-Kann Defense, Classical Variation
+e2e4c7c6d2d4d7d5b1d2d5e4d2e4c8f5e4g3f5g6h2h4h7h6g1f3b8d7h4h5|Caro-Kann Defense, Classical Variation
 e2e4c7c5|Sicilian Defense
 e2e4c7c5d1g4|Sicilian Defense, Amazon Attack
 e2e4c7c5d2d3b8c6c2c3d7d6f2f4|Sicilian Defense, Big Clamp Formation
@@ -1020,6 +1185,8 @@ e2e4c7c5b2b4c5b4c1b2|Sicilian Defense, Wing Gambit
 e2e4c7c5b2b4c5b4a2a3b4a3|Sicilian Defense, Wing Gambit
 e2e4c7c5b2b4c5b4a2a3d7d5e4d5d8d5c1b2|Sicilian Defense, Wing Gambit
 e2e4c7c5b2b4c5b4a2a3|Sicilian Defense, Wing Gambit
+e2e4c7c5b2b4c5b4a2a3d7d5e4d5d8d5g1f3e7e5c2c4d5e6f1d3|Sicilian Defense, Wing Gambit
+e2e4c7c5b2b4c5b4a2a3d7d5e4d5d8d5g1f3e7e5c1b2b8c6c2c4d5e6|Sicilian Defense, Wing Gambit
 e2e4c7c5b2b4c5b4c2c4|Sicilian Defense, Wing Gambit
 e2e4c7c5f2f4d7d5g1f3d5e4|Bird Opening, Dutch Variation
 e2e4c7c5d2d4c5d4d1d4b8c6d4d1g8f6f1c4|Sicilian Defense, Coles Sicilian Gambit
@@ -1029,6 +1196,7 @@ e2e4c7c5f2f4b8c6g1f3e7e6|Sicilian Defense, McDonnell Attack
 e2e4c7c5f2f4b8c6g1f3e7e6d2d3|Sicilian Defense, McDonnell Attack
 e2e4c7c5f2f4b8c6g1f3g7g6f1b5f8g7|Sicilian Defense, McDonnell Attack
 e2e4c7c5f2f4b8c6g1f3g7g6f1b5f8g7c2c3g8f6|Sicilian Defense, McDonnell Attack
+e2e4c7c5f2f4b8c6g1f3g7g6f1b5f8g7b5c6b7c6e1g1d7d6d2d3g8f6|Sicilian Defense, McDonnell Attack
 e2e4c7c5f2f4d7d5e4d5g8f6|Sicilian Defense, McDonnell Attack
 e2e4c7c5f2f4d7d5b1c3|Sicilian Defense, McDonnell Attack
 e2e4c7c5d2d4c5d4g1f3|Sicilian Defense, Morphy Gambit
@@ -1036,11 +1204,25 @@ e2e4c7c5d2d4c5d4g1f3e7e5c2c3|Sicilian Defense, Morphy Gambit
 e2e4c7c5d2d4|Sicilian Defense, Smith-Morra Gambit
 e2e4c7c5d2d4c5d4c2c3|Sicilian Defense, Smith-Morra Gambit
 e2e4c7c5d2d4c5d4c2c3d4c3|Sicilian Defense, Smith-Morra Gambit Accepted
+e2e4c7c5d2d4c5d4c2c3d4c3b1c3d7d6g1f3e7e6f1c4g8f6e1g1a7a6|Sicilian Defense, Smith-Morra Gambit Accepted
+e2e4c7c5d2d4c5d4c2c3d4c3b1c3b8c6g1f3d7d6f1c4a7a6e1g1g8f6|Sicilian Defense, Smith-Morra Gambit Accepted
 e2e4c7c5d2d4c5d4c2c3d4c3g1f3|Sicilian Defense, Smith-Morra Gambit Accepted
 e2e4c7c5d2d4c5d4c2c3d4c3b1c3g7g6|Sicilian Defense, Smith-Morra Gambit Accepted
 e2e4c7c5d2d4c5d4c2c3d4c3b1c3b8c6g1f3g7g6|Sicilian Defense, Smith-Morra Gambit Accepted
+e2e4c7c5d2d4c5d4c2c3d4c3b1c3b8c6g1f3d7d6f1c4g7g6|Sicilian Defense, Smith-Morra Gambit Accepted
 e2e4c7c5d2d4c5d4c2c3d4c3b1c3d7d6g1f3g7g6|Sicilian Defense, Smith-Morra Gambit Accepted
+e2e4c7c5d2d4c5d4c2c3d4c3b1c3e7e6g1f3d7d6f1c4a7a6e1g1f8e7d1e2g8f6|Sicilian Defense, Smith-Morra Gambit Accepted
 e2e4c7c5d2d4c5d4c2c3d4c3b1c3e7e6g1f3a7a6|Sicilian Defense, Smith-Morra Gambit Accepted
+e2e4c7c5d2d4c5d4c2c3d4c3b1c3b8c6g1f3e7e6f1c4d8c7d1e2a7a6e1g1f8d6|Sicilian Defense, Smith-Morra Gambit Accepted
+e2e4c7c5d2d4c5d4c2c3d4c3b1c3b8c6g1f3e7e6f1c4f8c5|Sicilian Defense, Smith-Morra Gambit Accepted
+e2e4c7c5d2d4c5d4c2c3d4c3b1c3b8c6g1f3e7e6f1c4a7a6e1g1b7b5c4b3f8c5|Sicilian Defense, Smith-Morra Gambit Accepted
+e2e4c7c5d2d4c5d4c2c3d4c3b1c3b8c6g1f3e7e6f1c4a7a6|Sicilian Defense, Smith-Morra Gambit Accepted
+e2e4c7c5d2d4c5d4c2c3d4c3b1c3b8c6g1f3e7e6f1c4f8b4|Sicilian Defense, Smith-Morra Gambit Accepted
+e2e4c7c5d2d4c5d4c2c3d4c3b1c3b8c6g1f3d7d6f1c4e7e6|Sicilian Defense, Smith-Morra Gambit Accepted
+e2e4c7c5d2d4c5d4c2c3d4c3b1c3b8c6g1f3e7e6f1c4d8c7|Sicilian Defense, Smith-Morra Gambit Accepted
+e2e4c7c5d2d4c5d4c2c3d4c3b1c3b8c6g1f3e7e6f1c4d8c7d1e2g8f6e1g1f6g4|Sicilian Defense, Smith-Morra Gambit Accepted
+e2e4c7c5d2d4c5d4c2c3d4c3b1c3b8c6f1c4e7e6g1f3d7d6e1g1a7a6d1e2b7b5|Sicilian Defense, Smith-Morra Gambit Accepted
+e2e4c7c5d2d4c5d4c2c3d4c3b1c3e7e6f1c4a7a6g1f3g8e7|Sicilian Defense, Smith-Morra Gambit Accepted
 e2e4c7c5d2d4c5d4c2c3g8f6|Sicilian Defense, Smith-Morra Gambit Declined
 e2e4c7c5d2d4c5d4c2c3e7e5|Sicilian Defense, Smith-Morra Gambit Declined
 e2e4c7c5d2d4c5d4c2c3d4d3c3c4|Sicilian Defense, Smith-Morra Gambit Declined
@@ -1052,9 +1234,14 @@ e2e4c7c5c2c3d7d5e4d5g8f6|Sicilian Defense, Alapin Variation
 e2e4c7c5c2c3d7d5e4d5d8d5|Sicilian Defense, Alapin Variation
 e2e4c7c5c2c3d7d5e4d5d8d5d2d4g7g6g1f3|Sicilian Defense, Alapin Variation
 e2e4c7c5c2c3d7d5e4d5d8d5d2d4b8c6g1f3|Sicilian Defense, Alapin Variation
+e2e4c7c5c2c3d7d5e4d5d8d5d2d4c5d4c3d4b8c6g1f3c8g4|Sicilian Defense, Alapin Variation
+e2e4c7c5c2c3d7d5e4d5d8d5d2d4b8c6g1f3c5d4c3d4e7e5b1c3f8b4f1e2|Sicilian Defense, Alapin Variation
 e2e4c7c5c2c3d7d5e4d5d8d5d2d4g8f6g1f3c8g4|Sicilian Defense, Alapin Variation
 e2e4c7c5c2c3g8f6e4e5f6d5d2d4c5d4|Sicilian Defense, Alapin Variation
+e2e4c7c5c2c3g8f6e4e5f6d5g1f3b8c6f1c4d5b6c4b3|Sicilian Defense, Alapin Variation
+e2e4c7c5c2c3g8f6e4e5f6d5g1f3b8c6f1c4d5b6c4b3c5c4b3c2d8c7d1e2g7g5|Sicilian Defense, Alapin Variation
 e2e4c7c5g1f3e7e6c2c3d7d5e4d5d8d5d2d4g8f6|Sicilian Defense, Delayed Alapin Variation
+e2e4c7c5g1f3e7e6c2c3d7d5e4d5e6d5f1b5b8c6e1g1f8d6d2d4|Sicilian Defense, Delayed Alapin Variation
 e2e4c7c5c2c3g8f6e4e5f6d5g1f3b8c6b1a3|Sicilian Defense, Heidenfeld Variation
 e2e4c7c5b1c3|Sicilian Defense, Closed
 e2e4c7c5b1c3e7e6|Sicilian Defense, Closed
@@ -1069,13 +1256,21 @@ e2e4c7c5b1c3e7e6g2g3d7d5|Sicilian Defense, Closed
 e2e4c7c5b1c3b8c6d2d3g7g6g2g4|Sicilian Defense, Closed
 e2e4c7c5b1c3b8c6|Sicilian Defense, Closed
 e2e4c7c5b1c3b8c6f2f4|Sicilian Defense, Grand Prix Attack
+e2e4c7c5b1c3b8c6f2f4g7g6g1f3f8g7f1c4e7e6f4f5|Sicilian Defense, Grand Prix Attack
 e2e4c7c5b1c3b8c6g2g3g7g6|Sicilian Defense, Closed
 e2e4c7c5b1c3b8c6g2g3g7g6f1g2f8g7|Sicilian Defense, Closed
 e2e4c7c5b1c3b8c6g2g3|Sicilian Defense, Closed
+e2e4c7c5b1c3b8c6g2g3g7g6f1g2f8g7d2d3e7e6c1e3c6d4c3e2|Sicilian Defense, Closed
 e2e4c7c5b1c3b8c6g2g3g7g6f1g2f8g7d2d3d7d6|Sicilian Defense, Closed
+e2e4c7c5b1c3b8c6g2g3g7g6f1g2f8g7d2d3d7d6f2f4|Sicilian Defense, Closed
+e2e4c7c5b1c3b8c6g2g3g7g6f1g2f8g7d2d3d7d6f2f4e7e5g1h3g8e7|Sicilian Defense, Closed
+e2e4c7c5b1c3b8c6g2g3g7g6f1g2f8g7d2d3d7d6g1e2e7e5|Sicilian Defense, Closed
+e2e4c7c5b1c3b8c6g2g3g7g6f1g2f8g7d2d3d7d6f2f4e7e5|Sicilian Defense, Closed
+e2e4c7c5b1c3b8c6g2g3g7g6f1g2f8g7d2d3d7d6c1e3|Sicilian Defense, Closed
 e2e4c7c5g1f3g7g6d2d4f8g7b1c3d8a5|Modern Defense, Pterodactyl Variation
 e2e4c7c5g1f3g7g6d2d4f8g7b1c3d8a5c1e3|Pterodactyl Defense, Sicilian
 e2e4c7c5g1f3g7g6d2d4f8g7b1c3d8a5d4d5|Pterodactyl Defense, Sicilian
+e2e4c7c5g1f3g7g6d2d4f8g7d4c5d8a5b1c3g7c3b2c3|Pterodactyl Defense, Sicilian
 e2e4c7c5g1f3g7g6d2d4f8g7d4c5d8a5b1c3|Pterodactyl Defense, Sicilian
 e2e4c7c5g1f3g7g6d2d4f8g7b1c3d8a5c1d2|Pterodactyl Defense, Sicilian
 e2e4c7c5g1f3g7g6c2c3f8g7d2d4d8a5|Pterodactyl Defense, Western
@@ -1089,6 +1284,7 @@ e2e4c7c5g1f3g7g6d2d4f7f5|Sicilian Defense, Frederico Variation
 e2e4c7c5g1f3g7g6|Sicilian Defense, Hyperaccelerated Dragon
 e2e4c7c5g1f3g7g6d2d4|Sicilian Defense, Hyperaccelerated Dragon
 e2e4c7c5g1f3g7g6d2d4f8g7|Sicilian Defense, Hyperaccelerated Pterodactyl
+e2e4c7c5g1f3g7g6d2d4f8g7d4c5d8a5b1c3g7c3b2c3a5c3|Sicilian Defense, Hyperaccelerated Pterodactyl
 e2e4c7c5g1f3e7e5|Sicilian Defense, Jalalabad Variation
 e2e4c7c5g1f3b7b6|Sicilian Defense, Katalimov Variation
 e2e4c7c5g1f3d8a5|Sicilian Defense, Mongoose Variation
@@ -1118,7 +1314,9 @@ e2e4c7c5g1f3g8f6|Sicilian Defense, Nimzowitsch Variation
 e2e4c7c5g1f3g8f6e4e5|Sicilian Defense, Nimzowitsch Variation
 e2e4c7c5g1f3g8f6b1c3|Sicilian Defense, Nimzowitsch Variation
 e2e4c7c5g1f3g8f6e4e5f6d5b1c3d5c3|Sicilian Defense, Nimzowitsch Variation
+e2e4c7c5g1f3g8f6e4e5f6d5b1c3e7e6c3d5e6d5d2d4b8c6|Sicilian Defense, Nimzowitsch Variation
 e2e4c7c5g1f3b8c6b1c3e7e5|Sicilian Defense, Closed
+e2e4c7c5g1f3b8c6b1c3e7e5f1c4f8e7d2d3d7d6f3d2e7g5|Sicilian Defense, Closed
 e2e4c7c5g1f3b8c6b1c3e7e5f1c4f8e7d2d3g8f6|Sicilian Defense, Closed
 e2e4c7c5g1f3b8c6b1c3e7e5f1c4f8e7d2d3d7d6|Sicilian Defense, Closed
 e2e4c7c5g1f3b8c6f1b5|Sicilian Defense, Nyezhmetdinov-Rossolimo Attack
@@ -1127,6 +1325,10 @@ e2e4c7c5g1f3b8c6f1b5c6a5b2b4|Sicilian Defense, Nyezhmetdinov-Rossolimo Attack
 e2e4c7c5g1f3b8c6|Sicilian Defense, Old Sicilian
 e2e4c7c5g1f3b8c6b2b4|Sicilian Defense, Portsmouth Gambit
 e2e4c7c5g1f3b8c6f1b5g7g6|Sicilian Defense, Nyezhmetdinov-Rossolimo Attack
+e2e4c7c5g1f3b8c6f1b5g7g6e1g1f8g7c2c3e7e5d2d4|Sicilian Defense, Nyezhmetdinov-Rossolimo Attack
+e2e4c7c5g1f3b8c6f1b5g7g6e1g1f8g7c2c3g8f6d2d4|Sicilian Defense, Nyezhmetdinov-Rossolimo Attack
+e2e4c7c5g1f3b8c6f1b5g7g6e1g1f8g7c2c3g8f6d1a4|Sicilian Defense, Nyezhmetdinov-Rossolimo Attack
+e2e4c7c5g1f3b8c6f1b5g7g6e1g1f8g7f1e1e7e5b2b4|Sicilian Defense, Nyezhmetdinov-Rossolimo Attack
 e2e4c7c5g1f3b8c6d2d4c5d4f3d4g7g6|Sicilian Defense, Accelerated Dragon
 e2e4c7c5g1f3b8c6d2d4c5d4f3d4d8c7|Sicilian Defense, Flohr Variation
 e2e4c7c5g1f3b8c6d2d4e7e6|Sicilian Defense, Franco-Sicilian Variation
@@ -1139,11 +1341,22 @@ e2e4c7c5g1f3b8c6d2d4|Sicilian Defense, Open
 e2e4c7c5g1f3b8c6d2d4c5d4|Sicilian Defense, Open
 e2e4c7c5g1f3b8c6d2d4c5d4f3d4|Sicilian Defense, Open
 e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3e7e5|Sicilian Defense, Lasker-Pelikan Variation
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3e7e5d4b5d7d6c1g5a7a6b5a3c8e6|Sicilian Defense, Lasker-Pelikan Variation
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3e7e5d4c6|Sicilian Defense, Lasker-Pelikan Variation
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3e7e5d4f3|Sicilian Defense, Lasker-Pelikan Variation
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3e7e5d4b3|Sicilian Defense, Lasker-Pelikan Variation
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3e7e5d4b5d7d6c1g5a7a6b5a3b7b5|Sicilian Defense, Lasker-Pelikan Variation
 e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6|Sicilian Defense, Open
 e2e4c7c5g1f3b8c6d2d4c5d4f3d4g7g6d4c6|Sicilian Defense, Accelerated Dragon
 e2e4c7c5g1f3b8c6d2d4c5d4f3d4g7g6b1c3|Sicilian Defense, Accelerated Dragon
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g7g6b1c3f8g7c1e3g8f6f1c4|Sicilian Defense, Accelerated Dragon
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g7g6b1c3f8g7c1e3g8f6f1c4d7d6|Sicilian Defense, Dragon Variation
 e2e4c7c5g1f3b8c6d2d4c5d4f3d4g7g6c2c4|Sicilian Defense, Accelerated Dragon
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g7g6c2c4g8f6b1c3c6d4d1d4d7d6|Sicilian Defense, Accelerated Dragon
 e2e4c7c5g1f3b8c6d2d4c5d4f3d4g7g6c2c4f8g7|Sicilian Defense, Accelerated Dragon
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g7g6c2c4f8g7d4c2d7d6f1e2g8h6|Sicilian Defense, Accelerated Dragon
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g7g6c2c4f8g7c1e3|Sicilian Defense, Accelerated Dragon
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g7g6c2c4f8g7c1e3g8f6b1c3f6g4|Sicilian Defense, Accelerated Dragon
 e2e4c7c5g1f3e7e6c2c3g8f6e4e5f6d5d2d4b8c6|Sicilian Defense, Alapin Variation
 e2e4c7c5g1f3e7e6c2c3|Sicilian Defense, Delayed Alapin Variation
 e2e4c7c5g1f3e7e6d2d4a7a6|Sicilian Defense, Drazic Variation
@@ -1152,29 +1365,47 @@ e2e4c7c5g1f3e7e6d2d4c5d4f3d4g8f6|Sicilian Defense, French Variation
 e2e4c7c5g1f3e7e6d2d4c5d4|Sicilian Defense, French Variation
 e2e4c7c5g1f3e7e6b2b3|Sicilian Defense, French Variation
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4g8f6b1c3d8b6|Sicilian Defense, Gaw-Paw Variation
+e2e4c7c5g1f3e7e6b1c3a7a6g2g3b7b5d2d4c5d4f3d4|Sicilian Defense, Kan Variation
 e2e4c7c5g1f3e7e6c2c4|Sicilian Defense, Kramnik Variation
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4d8b6|Sicilian Defense, Kveinis Variation
 e2e4c7c5g1f3e7e6d2d4d7d5|Sicilian Defense, Marshall Counterattack
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4f8c5|Sicilian Defense, Paulsen-Basman Defense
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4g8f6b1c3f8b4|Sicilian Defense, Pin Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4g8f6b1c3f8b4f1d3e6e5|Sicilian Defense, Pin Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4g8f6b1c3f8b4e4e5|Sicilian Defense, Pin Variation
 e2e4c7c5g1f3e7e6d2d4c5d4c2c3|Sicilian Defense, Smith-Morra Gambit Deferred
 e2e4c7c5g1f3e7e6b2b4|Sicilian Defense, Wing Gambit Deferred
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4a7a6|Sicilian Defense, Kan Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4a7a6c2c4g8f6b1c3f8b4f1d3b8c6|Sicilian Defense, Kan Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4a7a6c2c4g8f6b1c3f8b4f1d3b8c6d3c2|Sicilian Defense, Kan Variation
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4a7a6c2c4g7g6|Sicilian Defense, Kan Variation
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4a7a6c2c4|Sicilian Defense, Kan Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4a7a6f1d3g8f6e1g1d7d6c2c4g7g6|Sicilian Defense, Kan Variation
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4a7a6f1d3|Sicilian Defense, Kan Variation
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4a7a6f1d3f8c5|Sicilian Defense, Kan Variation
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4a7a6f1d3g7g6|Sicilian Defense, Kan Variation
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4a7a6b1c3|Sicilian Defense, Kan Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4a7a6b1c3b7b5g2g3c8b7f1g2|Sicilian Defense, Kan Variation
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4a7a6b1c3b7b5|Sicilian Defense, Kan Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4a7a6b1c3b7b5f1d3d8b6c1e3f8c5d1g4|Sicilian Defense, Kan Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4a7a6b1c3b7b5f1d3d8b6d4f3|Sicilian Defense, Kan Variation
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4b8c6|Sicilian Defense, Taimanov Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4b8c6d4b5d7d6c2c4g8f6b1c3a7a6b5a3d6d5|Sicilian Defense, Taimanov Variation
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4b8c6d4b5|Sicilian Defense, Taimanov Variation
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4b8c6b1c3g8f6|Sicilian Defense, Four Knights Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4b8c6b1c3g8f6d4b5f8b4b5d6|Sicilian Defense, Four Knights Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4b8c6b1c3g8f6d4b5f8c5|Sicilian Defense, Four Knights Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4b8c6b1c3g8f6d4c6|Sicilian Defense, Four Knights Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4b8c6b1c3g8f6d4b5d7d6|Sicilian Defense, Four Knights Variation
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4b8c6b1c3|Sicilian Defense, Taimanov Variation
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4b8c6b1c3a7a6|Sicilian Defense, Taimanov Variation
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4b8c6b1c3d8c7|Sicilian Defense, Taimanov Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4b8c6b1c3d8c7d4b5c7b8c1e3a7a6e3b6|Sicilian Defense, Taimanov Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4b8c6b1c3d8c7c1e3|Sicilian Defense, Taimanov Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4b8c6b1c3d8c7c1e3a7a6f1e2|Sicilian Defense, Taimanov Variation
 e2e4c7c5g1f3d7d6d2d4|Sicilian Defense
 e2e4c7c5g1f3d7d6d2d4c5d4|Sicilian Defense
+e2e4c7c5g1f3d7d6c2c3g8f6f1e2b8c6d2d4c5d4c3d4f6e4|Sicilian Defense, Delayed Alapin Variation
 e2e4c7c5g1f3d7d6c2c3|Sicilian Defense, Delayed Alapin Variation
 e2e4c7c5g1f3d7d6f1d3|Sicilian Defense, Kopec System
 e2e4c7c5g1f3d7d6g2g3b7b5|Sicilian Defense, Kotov Gambit
@@ -1184,6 +1415,8 @@ e2e4c7c5g1f3d7d6d2d4g8f6d4c5f6e4|Sicilian Defense, Modern Variations
 e2e4c7c5g1f3d7d6d2d4c5d4c2c3|Sicilian Defense, Modern Variations
 e2e4c7c5g1f3d7d6b2b4|Sicilian Defense, Wing Gambit
 e2e4c7c5g1f3d7d6f1b5|Sicilian Defense, Moscow Variation
+e2e4c7c5g1f3d7d6f1b5b8c6e1g1c8d7d1e2g7g6e4e5|Sicilian Defense, Moscow Variation
+e2e4c7c5g1f3d7d6f1b5c8d7b5d7d8d7e1g1b8c6c2c3g8f6d2d4|Sicilian Defense, Moscow Variation
 e2e4c7c5g1f3d7d6f1b5c8d7|Sicilian Defense, Moscow Variation
 e2e4c7c5g1f3d7d6f1b5c8d7b5d7d8d7c2c4|Sicilian Defense, Moscow Variation
 e2e4c7c5g1f3d7d6d2d4c5d4d1d4|Sicilian Defense, Chekhover Variation
@@ -1192,11 +1425,96 @@ e2e4c7c5g1f3d7d6d2d4c5d4f3d4g7g6|Sicilian Defense, Dragon Variation
 e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6f1c4|Sicilian Defense, Modern Variations
 e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6|Sicilian Defense, Modern Variations
 e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6f2f3|Sicilian Defense, Prins Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6f2f3e7e5f1b5|Sicilian Defense, Prins Variation
 e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3b8c6|Sicilian Defense, Classical Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3b8c6g2g3|Sicilian Defense, Classical Variation
 e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3c8d7|Sicilian Defense, Kupreichik Variation
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3d7d6d4e2|Sicilian Defense, Spielmann Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3e7e5f1b5|Sicilian Defense, Venice Attack
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3d7d6f1c4d8b6|Sicilian Defense, Classical Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3b8c6f1c4|Sicilian Defense, Classical Variation
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3d7d6f1c4g7g6d4c6b7c6e4e5|Sicilian Defense, Magnus Smith Trap
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3b8c6f1e2e7e5|Sicilian Defense, Boleslavsky Variation
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3d7d6f1e2e7e5d4c6|Sicilian Defense, Boleslavsky Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3b8c6f1e2|Sicilian Defense, Classical Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3b8c6f1e2c6d4d1d4g7g6|Sicilian Defense, Classical Variation
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3d7d6f1e2e7e5d4b3|Sicilian Defense, Boleslavsky Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3b8c6c1g5|Sicilian Defense, Richter-Rauzer Variation
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3d7d6c1g5g7g6|Sicilian Defense, Richter-Rauzer Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3b8c6c1g5c8d7|Sicilian Defense, Richter-Rauzer Variation
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3d7d6c1g5c8d7d1d2|Sicilian Defense, Richter-Rauzer Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3b8c6c1g5e7e6|Sicilian Defense, Richter-Rauzer Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3b8c6c1g5e7e6d1d3|Sicilian Defense, Richter-Rauzer Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3b8c6c1g5e7e6d4c6|Sicilian Defense, Richter-Rauzer Variation
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3d7d6c1g5e7e6d4b3|Sicilian Defense, Richter-Rauzer Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3b8c6c1g5e7e6f1b5|Sicilian Defense, Richter-Rauzer Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3b8c6c1g5e7e6d1d2f8e7|Sicilian Defense, Richter-Rauzer Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3b8c6c1g5e7e6d1d2d8b6|Sicilian Defense, Richter-Rauzer Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3b8c6c1g5e7e6d1d2|Sicilian Defense, Richter-Rauzer Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3b8c6c1g5e7e6d1d2a7a6|Sicilian Defense, Richter-Rauzer Variation
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3d7d6c1g5e7e6d1d2a7a6e1c1c8d7|Sicilian Defense, Richter-Rauzer Variation
 e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3g7g6|Sicilian Defense, Dragon Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3g7g6f1e2|Sicilian Defense, Dragon Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3g7g6g2g3|Sicilian Defense, Dragon Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3g7g6f2f4|Sicilian Defense, Dragon Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3g7g6f2f4b8d7|Sicilian Defense, Dragon Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3g7g6c1e3|Sicilian Defense, Dragon Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3g7g6c1e3f8g7f1e2|Sicilian Defense, Dragon Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3g7g6c1e3f8g7f1e2b8c6|Sicilian Defense, Dragon Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3g7g6c1e3f8g7f1e2b8c6d4b3|Sicilian Defense, Dragon Variation
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3d7d6f1e2g7g6c1e3f8g7d1d2|Sicilian Defense, Dragon Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3g7g6f1e2f8g7e1g1b8c6c1e3|Sicilian Defense, Dragon Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3g7g6c1e3f8g7f2f3b8c6|Sicilian Defense, Dragon Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3g7g6c1e3f8g7f2f3|Sicilian Defense, Dragon Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3g7g6c1e3b8c6f2f3h7h5|Sicilian Defense, Dragon Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3g7g6c1e3f8g7f2f3e8g8|Sicilian Defense, Dragon Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3g7g6c1e3f8g7f2f3e8g8d1d2b8c6|Sicilian Defense, Dragon Variation
 e2e4c7c5g1f3e7e6d2d4c5d4f3d4g8f6b1c3d7d6|Sicilian Defense, Scheveningen Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1e3e7e6d1d2|Sicilian Defense, Scheveningen Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4g8f6b1c3d7d6g2g3|Sicilian Defense, Scheveningen Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4g8f6b1c3d7d6f1b5|Sicilian Defense, Scheveningen Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4g8f6b1c3d7d6g2g4|Sicilian Defense, Scheveningen Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4g8f6b1c3d7d6f2f4|Sicilian Defense, Scheveningen Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4g8f6b1c3d7d6f2f4b8c6c1e3f8e7d1f3|Sicilian Defense, Scheveningen Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4g8f6b1c3d7d6f1e2|Sicilian Defense, Scheveningen Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4b8c6b1c3d7d6f1e2g8f6|Sicilian Defense, Scheveningen Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6f1e2e7e6e1g1b8d7|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6f1e2e7e6|Sicilian Defense, Scheveningen Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6f1e2e7e6e1g1d8c7|Sicilian Defense, Scheveningen Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6f2f4e7e6f1e2d8c7e1g1b8c6|Sicilian Defense, Scheveningen Variation
+e2e4c7c5g1f3e7e6d2d4c5d4f3d4g8f6b1c3d7d6f1c4|Sicilian Defense, Sozin Attack
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6f1c4e7e6c4b3b7b5|Sicilian Defense, Sozin Attack
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3d7d6f1c4e7e6|Sicilian Defense, Sozin Attack
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3d7d6f1c4e7e6c1e3|Sicilian Defense, Sozin Attack
+e2e4c7c5g1f3b8c6d2d4c5d4f3d4g8f6b1c3d7d6f1c4e7e6c1e3f8e7d1e2|Sicilian Defense, Velimirovic Attack
 e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6h2h3|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6g2g4|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1e3|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1e3e7e5d4b3c8e6f2f3|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1e3e7e5d4b3f8e7f2f3|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1e3e7e5d4b3c8e6h2h3|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1e3e7e5d4b3f8e7h2h3|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1e3f6g4|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6f1c4|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6h1g1|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6f1d3|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1e3e7e6g2g4|Sicilian Defense, Scheveningen Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1e3e7e6f2f3|Sicilian Defense, Scheveningen Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6g2g3|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6f1e2|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3g8f6b1c3d7d6d2d4c5d4f3d4a7a6f1e2e7e5d4b3c8e6c1e3|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6f1e2e7e5d4b3f8e7e1g1c8e6|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6f1e2e7e5d4b3f8e7e1g1e8g8|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6f2f4|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1g5|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1g5e7e6|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1g5e7e6f2f4|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1g5e7e6f2f4b8c6|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1g5e7e6f2f4b7b5|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1g5e7e6f2f4d8b6|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1g5e7e6f2f4f8e7|Sicilian Defense, Najdorf Variation
+e2e4c7c5g1f3d7d6d2d4c5d4f3d4g8f6b1c3a7a6c1g5e7e6f2f4f8e7d1f3d8c7|Sicilian Defense, Najdorf Variation
 e2e4e7e6|French Defense
 e2e4e7e6d2d4d7d5|French Defense
 e2e4e7e6d2d4d7d5c1e3|French Defense, Alapin Gambit
@@ -1234,6 +1552,7 @@ e2e4e7e6d2d4a7a6|French Defense, St. George Defense
 e2e4e7e6d2d4a7a6c2c4b7b5|French Defense, St. George Defense
 e2e4e7e6d2d4a7a6c2c4b7b5c4b5a6b5|French Defense, St. George Defense
 e2e4e7e6d2d4a7a6c2c4|French Defense, St. George Defense
+e2e4e7e6d2d4a7a6g1f3b7b5f1d3c7c5c2c3c8b7e1g1g8f6|French Defense, St. George Defense
 e2e4e7e6c2c4|French Defense, Steiner Variation
 e2e4e7e6e4e5|French Defense, Steinitz Attack
 e2e4e7e6g1f3d7d5b1c3|French Defense, Two Knights Variation
@@ -1253,6 +1572,12 @@ e2e4e7e6d2d4d7d5e4e5c7c5c2c3b8c6g1f3c8d7|French Defense, Advance Variation
 e2e4e7e6d2d4d7d5e4e5c8d7|French Defense, Advance Variation
 e2e4e7e6d2d4d7d5e4e5c7c5b2b4|French Defense, Advance Variation
 e2e4e7e6d2d4d7d5e4e5c7c5c2c3b8c6c1e3|French Defense, Advance Variation
+e2e4e7e6d2d4d7d5e4e5c7c5c2c3b8c6g1f3d8b6a2a3g8h6|French Defense, Advance Variation
+e2e4e7e6d2d4d7d5e4e5c7c5c2c3b8c6g1f3d8b6a2a3|French Defense, Advance Variation
+e2e4e7e6d2d4d7d5e4e5c7c5c2c3b8c6g1f3d8b6f1d3|French Defense, Advance Variation
+e2e4e7e6d2d4d7d5e4e5c7c5c2c3b8c6g1f3d8b6f1d3c5d4e1g1|French Defense, Advance Variation
+e2e4e7e6d2d4d7d5e4e5c7c5c2c3b8c6g1f3d8b6f1d3c5d4e1g1c8d7f1e1|French Defense, Advance Variation
+e2e4e7e6d2d4d7d5e4e5c7c5c2c3b8c6g1f3d8b6f1d3c5d4c3d4c8d7e1g1|French Defense, Advance Variation
 e2e4e7e6d2d4d7d5e4e5c7c5d1g4|French Defense, Advance Variation
 e2e4e7e6d2d4d7d5e4e5c7c5d1g4c5d4g1f3|French Defense, Advance Variation
 e2e4e7e6d2d4d7d5e4e5c7c5g1f3|French Defense, Advance Variation
@@ -1267,9 +1592,14 @@ e2e4e7e6d2d4d7d5b1d2f7f5|French Defense, Tarrasch Variation
 e2e4e7e6d2d4d7d5b1d2a7a6|French Defense, Tarrasch Variation
 e2e4e7e6d2d4d7d5b1d2f8e7|French Defense, Tarrasch Variation
 e2e4e7e6d2d4d7d5b1d2b8c6g1f3g8f6|French Defense, Tarrasch Variation
+e2e4e7e6d2d4d7d5b1d2g8f6e4e5f6d7f1d3c7c5c2c3b7b6|French Defense, Tarrasch Variation
 e2e4e7e6d2d4d7d5b1d2g8f6|French Defense, Tarrasch Variation
+e2e4e7e6d2d4d7d5b1d2g8f6e4e5f6d7f1d3c7c5c2c3b8c6|French Defense, Tarrasch Variation
 e2e4e7e6d2d4d7d5b1d2g8f6e4e5f6d7f2f4|French Defense, Tarrasch Variation
+e2e4e7e6d2d4d7d5b1d2g8f6e4e5f6d7f1d3c7c5c2c3b8c6g1e2c5d4c3d4|French Defense, Tarrasch Variation
+e2e4e7e6d2d4d7d5b1d2g8f6e4e5f6d7f1d3c7c5c2c3b8c6g1e2c5d4c3d4d7b6|French Defense, Tarrasch Variation
 e2e4e7e6d2d4d7d5b1d2c7c5e4d5d8d5|French Defense, Tarrasch Variation
+e2e4e7e6d2d4d7d5b1d2c7c5e4d5d8d5g1f3c5d4f1c4d5d8|French Defense, Tarrasch Variation
 e2e4e7e6d2d4d7d5b1d2c7c5|French Defense, Tarrasch Variation
 e2e4e7e6d2d4d7d5b1d2c7c5g1f3|French Defense, Tarrasch Variation
 e2e4e7e6d2d4d7d5b1d2c7c5e4d5g8f6|French Defense, Tarrasch Variation
@@ -1282,8 +1612,10 @@ e2e4e7e6d2d4d7d5b1c3c7c5|French Defense, Marshall Gambit
 e2e4e7e6d2d4d7d5b1c3|French Defense, Paulsen Variation
 e2e4e7e6d2d4d7d5b1c3d5e4|French Defense, Rubinstein Variation
 e2e4e7e6d2d4d7d5b1c3d5e4c3e4b8d7|French Defense, Rubinstein Variation
+e2e4e7e6d2d4d7d5b1c3d5e4c3e4b8d7g1f3g8f6e4f6d7f6f3e5|French Defense, Rubinstein Variation
 e2e4e7e6d2d4d7d5b1c3d5e4c3e4e6e5|French Defense, Rubinstein Variation
 e2e4e7e6d2d4d7d5b1c3d5e4c3e4c8d7g1f3d7c6|French Defense, Rubinstein Variation
+e2e4e7e6d2d4d7d5b1d2d5e4d2e4b8d7g1f3g8f6e4f6d7f6c2c3|French Defense, Rubinstein Variation
 e2e4e7e6d2d4d7d5b1c3d5e4c3e4d8d5|French Defense, Rubinstein Variation
 e2e4e7e6d2d4d7d5b1c3g8f6|French Defense, Classical Variation
 e2e4e7e6d2d4d7d5b1c3g8f6e4d5|French Defense, Classical Variation
@@ -1292,32 +1624,95 @@ e2e4e7e6d2d4d7d5b1c3g8f6e4e5|French Defense, Classical Variation
 e2e4e7e6d2d4d7d5b1c3g8f6f1d3|French Defense, Classical Variation
 e2e4e7e6d2d4d7d5b1c3g8f6c1e3|French Defense, Henneberger Variation
 e2e4e7e6d2d4d7d5b1c3a7a6g1f3g8f6e4e5f6d7|French Defense, Steinitz Variation
+e2e4e7e6d2d4d7d5b1c3a7a6g1f3g8f6e4e5f6d7a2a3|French Defense, Steinitz Variation
+e2e4e7e6d2d4d7d5b1c3a7a6g1f3g8f6e4e5f6d7c3e2|French Defense, Steinitz Variation
+e2e4e7e6d2d4d7d5b1c3g8f6e4e5f6d7f2f4c7c5d4c5b8c6|French Defense, Steinitz Variation
+e2e4e7e6d2d4d7d5b1c3g8f6e4e5f6d7f2f4c7c5g1f3|French Defense, Steinitz Variation
+e2e4e7e6d2d4d7d5b1c3g8f6e4e5f6d7f2f4c7c5g1f3b8c6c1e3|French Defense, Steinitz Variation
+e2e4e7e6d2d4d7d5b1c3g8f6e4e5f6d7f2f4c7c5d4c5f8c5d1g4|French Defense, Steinitz Variation
 e2e4e7e6d2d4d7d5b1c3g8f6e4e5f6d7d1g4|French Defense, Steinitz Variation
 e2e4e7e6d2d4d7d5b1c3g8f6c1g5|French Defense, Classical
 e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8b4|French Defense, McCutcheon Variation
 e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8b4e4e5|French Defense, McCutcheon Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8b4e4e5h7h6g5h4|French Defense, McCutcheon Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8b4e4d5d8d5g5f6g7f6d1d2d5a5|French Defense, McCutcheon Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8b4e4e5h7h6e5f6|French Defense, McCutcheon Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8b4e4e5h7h6g5c1|French Defense, McCutcheon Variation
 e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8b4e4d5|French Defense, McCutcheon Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8b4e4e5h7h6g5e3|French Defense, McCutcheon Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8b4e4e5h7h6g5d2b4c3|French Defense, McCutcheon Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8b4e4e5h7h6g5d2b4c3b2c3f6e4d1g4g7g6|French Defense, McCutcheon Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8b4e4e5h7h6g5d2f6d7|French Defense, McCutcheon Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7e4e5f6d7h2h4|French Defense, Alekhine-Chatard Attack
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7e4e5f6d7h2h4e7g5h4g5d8g5|French Defense, Alekhine-Chatard Attack
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7e4e5f6d7h2h4c7c5|French Defense, Alekhine-Chatard Attack
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7e4e5f6d7h2h4a7a6|French Defense, Alekhine-Chatard Attack
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7e4e5f6d7h2h4e8g8|French Defense, Alekhine-Chatard Attack
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7e4e5f6d7h2h4f7f6|French Defense, Alekhine-Chatard Attack
 e2e4e7e6d2d4d7d5b1c3g8f6c1g5d5e4c3e4f8e7|French Defense, Classical Variation
 e2e4e7e6d2d4d7d5b1c3g8f6c1g5d5e4|French Defense, Classical Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5d5e4c3e4f8e7g5f6e7f6g1f3e8g8|French Defense, Classical Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5d5e4c3e4f8e7g5f6g7f6|French Defense, Classical Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7e4e5f6g8g5e3b7b6|French Defense, Classical Variation
 e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7|French Defense, Classical Variation
 e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7g5f6|French Defense, Classical Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7g5f6e7f6e4e5f6e7d1g4|French Defense, Classical Variation
 e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7e4e5f6e4|French Defense, Classical Variation
 e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7e4e5f6g8|French Defense, Classical Variation
+e2e4e7e6d2d4d7d5b1c3a7a6g1f3g8f6e4e5f6d7c1g5|French Defense, Classical Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7e4e5f6d7g5e7d8e7|French Defense, Classical Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7e4e5f6d7g5e7d8e7c3b5|French Defense, Classical Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7e4e5f6d7g5e7d8e7d1g4|French Defense, Classical Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7e4e5f6d7g5e7d8e7d1d2|French Defense, Classical Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7e4e5f6d7g5e7d8e7f2f4|French Defense, Classical Variation
+e2e4e7e6d2d4d7d5b1c3g8f6c1g5f8e7e4e5f6d7g5e7d8e7f1d3|French Defense, Classical Variation
 e2e4e7e6d2d4d7d5b1c3f8b4g1e2g8f6c1g5|French Defense, McCutcheon Variation
 e2e4e7e6d2d4d7d5b1c3f8b4|French Defense, Winawer Variation
 e2e4e7e6d2d4d7d5b1c3f8b4g1e2d5e4a2a3b4c3|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4g1e2d5e4a2a3b4e7c3e4g8f6e2g3e8g8f1e2b8c6|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4g1e2d5e4a2a3b4c3e2c3b8c6|French Defense, Winawer Variation
 e2e4e7e6d2d4d7d5b1c3f8b4g1e2|French Defense, Winawer Variation
 e2e4e7e6d2d4d7d5b1c3f8b4e4d5|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4d5e6d5f1d3g8e7d1h5|French Defense, Winawer Variation
 e2e4e7e6d2d4d7d5b1c3f8b4c1d2|French Defense, Winawer Variation
 e2e4e7e6d2d4d7d5b1c3f8b4c1d2d5e4d1g4d8d4|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4c1d2d5e4d1g4g8f6g4g7h8g8g7h6|French Defense, Winawer Variation
 e2e4e7e6d2d4d7d5b1c3f8b4c1d2g8e7c3b1|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4f1d3c7c5e4d5d8d5c1d2|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4a2a3b4c3b2c3d5e4f2f3|French Defense, Winawer Variation
 e2e4e7e6d2d4d7d5b1c3f8b4e4e5|French Defense, Winawer Variation
 e2e4e7e6d2d4d7d5b1c3f8b4e4e5d8d7|French Defense, Winawer Variation
 e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5|French Defense, Winawer Variation
 e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3c5d4a3b4d4c3g1f3|French Defense, Winawer Variation
 e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5d1g4|French Defense, Winawer Variation
 e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5c1d2|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5c1d2g8e7f2f4|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3c5d4a3b4d4c3|French Defense, Winawer Variation
 e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4a5|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4a5b2b4c5d4|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3g8e7|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3g8e7f1d3|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3g8e7f1d3d8c7|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3g8e7h2h4|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3g8e7h2h4d8c7|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3d8c7|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3g8e7d1g4e8f8|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3g8e7d1g4d8c7|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3g8e7d1g4c5d4g4g7|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3g8e7d1g4d8c7f1d3|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3d8a5|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3g8e7d1g4e8g8|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5g8e7a2a3b4c3b2c3c7c5a3a4|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5g8e7a2a3b4c3b2c3c7c5a3a4d8c7|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3g8e7a3a4b8c6g1f3|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3g8e7g1f3|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3b8c6g1f3g8e7|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3g8e7g1f3d8c7|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3g8e7g1f3d8c7h2h4|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3g8e7f1d3b8c6g1f3|French Defense, Winawer Variation
+e2e4e7e6d2d4d7d5b1c3f8b4e4e5c7c5a2a3b4c3b2c3b8c6g1f3d8a5c1d2g8e7|French Defense, Winawer Variation
 f2f3e7e5e2e4g8f6f1c4|Barnes Opening, Walkerling
 e2e4e7e5e1e2|Bongcloud Attack
 e2e4e7e5d2d4|Center Game
@@ -1340,9 +1735,11 @@ e2e4e7e5d2d4d7d6d4e5c8d7|King's Pawn Game, Philidor Gambit
 e2e4e7e5f1d3|King's Pawn Game, Tortoise Opening
 e2e4e7e5d1h5|King's Pawn Game, Wayward Queen Attack
 e2e4e7e5d1h5g8f6|King's Pawn Game, Wayward Queen Attack
+e2e4e7e5d1h5b8c6f1c4g8h6d2d3g7g6h5f3f7f6g1e2d7d5|King's Pawn Game, Wayward Queen Attack
 e2e4e7e5d2d3d7d5e4d5c7c6d5c6b8c6|King's Pawn Game, Weber Gambit
 e2e4e7e5b2b3|King's Pawn Opening
 e2e4e7e5d1g4g8f6g4f5|King's Pawn Opening, Speers
+e2e4e7e5d1e2b8c6c2c3g8f6g1f3f8c5d2d4e5d4c3d4c6d4|King's Pawn Opening, Van Hooydoon Gambit
 e2e4e7e5f1b5|Portuguese Opening
 e2e4e7e5f1b5f8c5b2b4|Portuguese Opening, Miguel Gambit
 e2e4e7e5f1b5g8f6d2d4|Portuguese Opening, Portuguese Gambit
@@ -1381,6 +1778,7 @@ e2e4e7e5f1c4f8c5c2c3d7d5|Bishop's Opening, Lewis Countergambit
 e2e4e7e5f1c4f8c5c2c3d7d5c4d5g8f6|Bishop's Opening, Lewis Countergambit
 e2e4e7e5f1c4f8c5c2c3d7d5c4d5g8f6d2d4|Bishop's Opening, Lewis Countergambit
 e2e4e7e5f1c4f8c5d2d4|Bishop's Opening, Lewis Gambit
+e2e4e7e5f1c4c7c6d2d4d7d5e4d5c6d5c4b5c8d7b5d7b8d7d4e5d7e5g1e2|Bishop's Opening, Lisitsyn Variation
 e2e4e7e5f1c4f8c5d1e2b8c6c2c3g8f6f2f4|Bishop's Opening, Lopez Gambit
 e2e4e7e5f1c4f8c5d1e2|Bishop's Opening, Lopez Variation
 e2e4e7e5f1c4f8c5d1e2g8f6f2f4|Bishop's Opening, Lopez Variation
@@ -1389,6 +1787,7 @@ e2e4e7e5f1c4f8c5b2b4c5b4c2c3|Bishop's Opening, McDonnell Gambit
 e2e4e7e5f1c4f8c5b2b4c5b4f2f4|Bishop's Opening, McDonnell Gambit
 e2e4e7e5f1c4c7c6|Bishop's Opening, Philidor Counterattack
 e2e4e7e5f1c4f8c5c2c3|Bishop's Opening, Philidor Variation
+e2e4e7e5f1c4f8c5c2c3g8f6d2d4e5d4e4e5d7d5e5f6d5c4d1h5e8g8|Bishop's Opening, Pratt Variation
 e2e4e7e5f1c4f8c5f2f4|Bishop's Opening, Stein Gambit
 e2e4e7e5f1c4b7b5c4b5f7f5|Bishop's Opening, Thorold Gambit
 e2e4e7e5f1c4f8c5c2c3d8g5|Bishop's Opening, del Rio Variation
@@ -1399,10 +1798,15 @@ e2e4e7e5f1c4g8f6f2f3f8c5g1e2b8c6b2b4|Bishop's Opening, Krejcik Gambit
 e2e4e7e5f1c4g8f6g1e2f6e4e2c3|Bishop's Opening, Pachman Gambit
 e2e4e7e5f1c4g8f6d2d3c7c6|Bishop's Opening, Paulsen Defense
 e2e4e7e5f1c4g8f6d2d4|Bishop's Opening, Ponziani Gambit
+e2e4e7e5f1c4g8f6d2d4e5d4g1f3d7d5e4d5f8b4c2c3d8e7|Bishop's Opening, Urusov Gambit
 e2e4e7e5f1c4g8f6d2d3b8c6b1c3|Bishop's Opening, Vienna Hybrid
 e2e4e7e5f1c4g8f6d2d4e5d4c2c3|Bishop's Opening, Warsaw Gambit
 e2e4e7e5b1c3b8c6f2f4|Vienna Gambit, with Max Lange Defense
 e2e4e7e5b1c3b8c6f2f4e5f4g1f3f8e7|Vienna Gambit, with Max Lange Defense
+e2e4e7e5b1c3b8c6f2f4e5f4g1f3g7g5h2h4g5g4f3g5|Vienna Gambit, with Max Lange Defense
+e2e4e7e5b1c3b8c6f2f4e5f4g1f3g7g5h2h4g5g4f3g5d7d6|Vienna Gambit, with Max Lange Defense
+e2e4e7e5f2f4e5f4g1f3b8c6b1c3g7g5h2h4g5g4f3g5h7h6g5f7e8f7d2d4|Vienna Gambit, with Max Lange Defense
+e2e4e7e5b1c3b8c6f2f4e5f4g1f3g7g5f1c4g5g4e1g1g4f3|Vienna Gambit, with Max Lange Defense
 e2e4e7e5b1c3b8c6f2f4e5f4g1f3|Vienna Gambit, with Max Lange Defense
 e2e4e7e5b1c3b8c6f2f4e5f4g1f3g7g5d2d4|Vienna Gambit, with Max Lange Defense
 e2e4e7e5b1c3b8c6f2f4f8c5f4e5d7d6|Vienna Gambit, with Max Lange Defense
@@ -1417,6 +1821,8 @@ e2e4e7e5b1c3f8c5|Vienna Game, Anderssen Defense
 e2e4e7e5b1c3b8c6d2d4|Vienna Game, Fyfe Gambit
 e2e4e7e5b1c3f8c5d1g4|Vienna Game, Giraffe Attack
 e2e4e7e5b1c3f8c5c3a4|Vienna Game, Hamppe-Meitner Variation
+e2e4e7e5b1c3b8c6f2f4e5f4g1f3g7g5f1c4g5g4e1g1|Vienna Game, Hamppe-Muzio Gambit
+e2e4e7e5b1c3b8c6f2f4e5f4g1f3g7g5f1c4g5g4e1g1g4f3d1f3c6e5f3f4d8f6|Vienna Game, Hamppe-Muzio
 e2e4e7e5b1c3b8c6|Vienna Game, Max Lange Defense
 e2e4e7e5b1c3d7d6f2f4|Vienna Game, Omaha Gambit
 e2e4e7e5b1c3b8c6g2g3|Vienna Game, Paulsen Variation
@@ -1431,31 +1837,40 @@ e2e4e7e5b1c3g8f6|Vienna Game, Falkbeer Variation
 e2e4e7e5b1c3g8f6a2a3|Vienna Game, Mengarini Variation
 e2e4e7e5b1c3g8f6g2g3|Vienna Game, Mieses Variation
 e2e4e7e5b1c3g8f6g2g3d7d5e4d5c7c6|Vienna Game, Mieses Variation
+e2e4e7e5b1c3g8f6g2g3f8c5f1g2b8c6g1e2d7d5e4d5|Vienna Game, Paulsen Variation
 e2e4e7e5b1c3g8f6f1c4|Vienna Game, Stanley Variation
 e2e4e7e5b1c3g8f6f1c4f8c5g1e2b7b5|Vienna Game, Stanley Variation
 e2e4e7e5b1c3g8f6f1c4f8b4|Vienna Game, Stanley Variation
 e2e4e7e5g1f3g8f6f1c4f6e4b1c3|Bishop's Opening, Boden-Kieseritzky Gambit
 e2e4e7e5g1f3g8f6f1c4f6e4b1c3d7d5|Bishop's Opening, Boden-Kieseritzky Gambit
+e2e4e7e5b1c3g8f6f1c4f6e4d1h5e4d6c4b3b8c6d2d4|Vienna Game, Adams' Gambit
 e2e4e7e5b1c3g8f6f1c4f6e4|Vienna Game, Frankenstein-Dracula Variation
+e2e4e7e5b1c3g8f6f1c4f6e4d1h5e4d6c4b3f8e7g1f3b8c6f3e5|Vienna Game, Stanley Variation
 e2e4e7e5b1c3g8f6f1c4f6e4d1h5e4d6c4b3f8e7|Vienna Game, Stanley Variation
 e2e4e7e5b1c3b8c6f1c4g8f6d2d3f8b4g1e2|Bishop's Opening, Vienna Hybrid
 e2e4e7e5b1c3b8c6f1c4g8f6f2f4f6e4g1f3|Vienna Game, Stanley Variation
 e2e4e7e5b1c3b8c6f1c4g8f6|Vienna Game, Stanley Variation
+e2e4e7e5b1c3g8f6f2f4d7d5f4e5f6e4d1f3f7f5d2d4|Vienna Game, Heyde Variation
 e2e4e7e5b1c3g8f6f2f4|Vienna Game, Vienna Gambit
 e2e4e7e5b1c3g8f6f2f4d7d5f4e5f6e4d1f3f7f5|Vienna Game, Vienna Gambit
 e2e4e7e5b1c3g8f6f2f4d7d5f4e5f6e4g1f3f8e7|Vienna Game, Vienna Gambit
+e2e4e7e5b1c3g8f6f2f4d7d5f4e5f6e4g1f3c8g4d1e2|Vienna Game, Vienna Gambit
 e2e4e7e5b1c3g8f6f2f4d7d5|Vienna Game, Vienna Gambit
 e2e4e7e5b1c3g8f6f2f4d7d5f4e5f6e4d2d3|Vienna Game, Vienna Gambit
 e2e4e7e5b1c3g8f6f2f4d7d5f4e5f6e4d1f3|Vienna Game, Vienna Gambit
 e2e4e7e5b1c3g8f6f2f4d7d5d2d3|Vienna Game, Vienna Gambit
+e2e4e7e5b1c3g8f6f2f4d7d5f4e5f6e4d2d3d8h4g2g3e4g3g1f3h4h5c3d5|Vienna Game, Vienna Gambit
 e2e4e7e5f2f4|King's Gambit
 e2e4e7e5f2f4f8c5|King's Gambit Declined, Classical Variation
 e2e4e7e5f2f4f8c5g1f3d7d6c2c3|King's Gambit Declined, Classical Variation
+e2e4e7e5f2f4f8c5g1f3d7d6c2c3c8g4f4e5d6e5d1a4|King's Gambit Declined, Classical Variation
 e2e4e7e5f2f4f8c5g1f3d7d6b2b4|King's Gambit Declined, Classical Variation
 e2e4e7e5f2f4f8c5g1f3d7d6c2c3f7f5|King's Gambit Declined, Classical Variation
 e2e4e7e5f2f4f8c5d1h5|King's Gambit Declined, Classical Variation
 e2e4e7e5f2f4f8c5g1f3d7d6b1c3b8d7|King's Gambit Declined, Classical
+e2e4e7e5f2f4f8c5g1f3d7d6c2c3f7f5f4e5d6e5d2d4e5d4f1c4|King's Gambit Declined, Classical
 e2e4e7e5f2f4f8c5g1f3d7d6f4e5|King's Gambit Declined, Classical
+e2e4e7e5f1c4b8c6b1c3g8f6d2d3f8c5f2f4d7d6g1f3c8g4h2h3g4f3d1f3e5f4|King's Gambit Declined, Classical
 e2e4e7e5f2f4b8c6g1f3g7g5f4g5h7h6|King's Gambit Declined, Hobbs-Zilbermints Gambit
 e2e4e7e5f2f4d8h4g2g3h4e7|King's Gambit Declined, Keene Defense
 e2e4e7e5f2f4d8h4|King's Gambit Declined, Keene's Defense
@@ -1467,8 +1882,10 @@ e2e4e7e5f2f4d8f6b1c3f6f4g1f3f8b4f1c4|King's Gambit Declined, Norwalde Variation
 e2e4e7e5f2f4d8f6b1c3f6f4d2d4|King's Gambit Declined, Norwalde Variation
 e2e4e7e5f2f4f7f5|King's Gambit Declined, Panteldakis Countergambit
 e2e4e7e5f2f4f7f5e4f5d8h4|King's Gambit Declined, Panteldakis Countergambit
+e2e4e7e5f2f4f7f5e4f5e5f4d1h5g7g6f5g6d8e7e1d1|King's Gambit Declined, Panteldakis Countergambit
 e2e4e7e5f2f4f7f5e4f5f8c5|King's Gambit Declined, Panteldakis Countergambit
 e2e4e7e5f2f4f7f5e4f5e5f4d1h5e8e7|King's Gambit Declined, Panteldakis Countergambit
+e2e4e7e5f2f4f7f5e4f5e5f4g1f3d7d5d2d4f8d6f1d3|King's Gambit Declined, Panteldakis Countergambit
 e2e4e7e5f2f4g8f6|King's Gambit Declined, Petrov's Defense
 e2e4e7e5f2f4b8c6|King's Gambit Declined, Queen's Knight Defense
 e2e4e7e5f2f4f8c5g1f3g7g5|King's Gambit Declined, Senechaud Countergambit
@@ -1480,6 +1897,7 @@ e2e4e7e5f2f4d7d5e4d5|King's Gambit Declined, Falkbeer Countergambit Accepted
 e2e4e7e5f2f4d7d5e4d5e5e4f1b5|King's Gambit Declined, Falkbeer Countergambit
 e2e4e7e5f2f4d7d5g1f3|King's Gambit Declined, Falkbeer Countergambit
 e2e4e7e5f2f4d7d5e4d5e5e4d2d3|King's Gambit Declined, Falkbeer Countergambit
+e2e4e7e5b1c3g8f6f2f4d7d5e4d5e5e4d2d3f8b4c1d2e4e3|King's Gambit Declined, Falkbeer Countergambit
 e2e4e7e5f2f4d7d5d2d4|King's Gambit Declined, Falkbeer Countergambit
 e2e4e7e5f2f4d7d5e4d5f8c5|King's Gambit Declined, Falkbeer Countergambit
 e2e4e7e5f2f4d7d5b1c3|King's Gambit Declined, Falkbeer Countergambit
@@ -1489,9 +1907,13 @@ e2e4e7e5f2f4d7d5e4d5c7c6d5c6f8c5|King's Gambit Declined, Falkbeer Countergambit
 e2e4e7e5f2f4d7d5e4d5e5e4b1c3g8f6d1e2|King's Gambit Declined, Falkbeer Countergambit
 e2e4e7e5f2f4d7d5e4d5e5e4|King's Gambit Declined, Falkbeer Countergambit
 e2e4e7e5f2f4d7d5b1c3d5e4c3e4|Van Geet Opening, Grünfeld Defense
+e2e4e7e5f2f4d7d5e4d5e5e4d2d3g8f6d3e4f6e4d1e2|King's Gambit Declined, Falkbeer Countergambit
 e2e4e7e5f2f4d7d5e4d5e5e4d2d3g8f6d3e4|King's Gambit Declined, Falkbeer Countergambit
 e2e4e7e5f2f4d7d5e4d5e5e4d2d3g8f6b1d2|King's Gambit Declined, Falkbeer Countergambit
+e2e4e7e5f2f4d7d5e4d5e5e4d2d3g8f6d3e4f6e4g1f3f8c5d1e2c8f5|King's Gambit Declined, Falkbeer Countergambit
 e2e4e7e5f2f4d7d5e4d5e5e4d2d3g8f6d1e2|King's Gambit Declined, Falkbeer Countergambit
+e2e4e7e5f2f4d7d5e4d5e5e4d2d3g8f6d3e4f6e4d1e2d8d5b1d2f7f5g2g4|King's Gambit Declined, Falkbeer Countergambit
+e2e4e7e5f2f4d7d5e4d5e5e4d2d3g8f6d3e4f6e4g1f3f8c5d1e2c8f5g2g4e8g8|King's Gambit Declined, Falkbeer Countergambit
 e2e4e7e5f2f4e5f4|King's Gambit Accepted
 e2e4e7e5f2f4e5f4d1e2|King's Gambit Accepted, Basman Gambit
 e2e4e7e5f2f4e5f4f1c4|King's Gambit Accepted, Bishop's Gambit
@@ -1504,16 +1926,22 @@ e2e4e7e5f2f4e5f4f1c4g8f6b1c3c7c6|King's Gambit Accepted, Bishop's Gambit
 e2e4e7e5f2f4e5f4f1c4g8f6b1c3|King's Gambit Accepted, Bishop's Gambit
 e2e4e7e5f2f4e5f4f1c4d7d5c4d5d8h4e1f1f8d6|King's Gambit Accepted, Bishop's Gambit
 e2e4e7e5f2f4e5f4f1c4d8h4e1f1b7b5|King's Gambit Accepted, Bishop's Gambit
+e2e4e7e5f2f4e5f4f1c4d8h4e1f1d7d5c4d5g7g5g2g3|King's Gambit Accepted, Bishop's Gambit
+e2e4e7e5f2f4e5f4f1c4d8h4e1f1g8e7b1c3g7g5d2d4f8g7|King's Gambit Accepted, Bishop's Gambit
 e2e4e7e5f2f4e5f4f1c4d8h4e1f1g7g5d1f3|King's Gambit Accepted, Bishop's Gambit
 e2e4e7e5f2f4e5f4f1c4g8f6|King's Gambit Accepted, Bishop's Gambit
 e2e4e7e5f2f4e5f4f1c4d8h4e1f1d7d6|King's Gambit Accepted, Bishop's Gambit
 e2e4e7e5f2f4e5f4f1c4d8h4e1f1g8f6|King's Gambit Accepted, Bishop's Gambit
+e2e4e7e5f2f4e5f4f1c4d8h4e1f1g7g5b1c3f8g7g2g3f4g3d1f3|King's Gambit Accepted, Bishop's Gambit
 e2e4e7e5f2f4e5f4f1c4f7f5|King's Gambit Accepted, Bishop's Gambit
 e2e4e7e5f2f4e5f4f1c4d8h4e1f1f8c5|King's Gambit Accepted, Bishop's Gambit
+e2e4e7e5f2f4e5f4f1c4d8h4e1f1g7g5b1c3f8g7d2d4d7d6e4e5|King's Gambit Accepted, Bishop's Gambit
 e2e4e7e5f2f4e5f4f1c4b7b5|King's Gambit Accepted, Bishop's Gambit
 e2e4e7e5f2f4e5f4f1c4c7c6|King's Gambit Accepted, Bishop's Gambit
 e2e4e7e5f2f4e5f4f1c4d8h4e1f1g7g5|King's Gambit Accepted, Bishop's Gambit
 e2e4e7e5f2f4e5f4f1c4b8c6|King's Gambit Accepted, Bishop's Gambit
+e2e4e7e5f2f4e5f4f1c4d8h4e1f1g7g5b1c3f8g7d2d4g8e7g2g3|King's Gambit Accepted, Bishop's Gambit
+e2e4e7e5f2f4e5f4f1c4d8h4e1f1g7g5b1c3f8g7g2g3|King's Gambit Accepted, Bishop's Gambit
 e2e4e7e5f2f4e5f4f1c4g8f6b1c3f8b4e4e5|King's Gambit Accepted, Bishop's Gambit
 e2e4e7e5f2f4e5f4f1c4g8e7|King's Gambit Accepted, Bishop's Gambit
 e2e4e7e5f2f4e5f4d1f3|King's Gambit Accepted, Breyer Gambit
@@ -1521,6 +1949,7 @@ e2e4e7e5f2f4e5f4d1h5|King's Gambit Accepted, Carrera Gambit
 e2e4e7e5f2f4e5f4d1g4|King's Gambit Accepted, Dodo Variation
 e2e4e7e5f2f4e5f4g1h3|King's Gambit Accepted, Eisenberg Variation
 e2e4e7e5f2f4e5f4g2g3|King's Gambit Accepted, Gaga Gambit
+e2e4e7e5f2f4e5f4f1c4f7f5d1e2d8h4e1d1f5e4b1c3e8d8|King's Gambit Accepted, Lopez-Gianutio Countergambit
 e2e4e7e5f2f4e5f4b1c3|King's Gambit Accepted, Mason-Keres Gambit
 e2e4e7e5f2f4e5f4b2b3|King's Gambit Accepted, Orsini Gambit
 e2e4e7e5f2f4e5f4g1e2|King's Gambit Accepted, Paris Gambit
@@ -1537,6 +1966,7 @@ e2e4e7e5f2f4e5f4g1f3d7d6|King's Gambit Accepted, Fischer Defense
 e2e4e7e5f2f4e5f4g1f3d7d6b2b4|King's Gambit Accepted, Fischer Defense
 e2e4e7e5f2f4e5f4g1f3d7d6d2d4g8f6f1d3|King's Gambit Accepted, Fischer Defense
 e2e4e7e5f2f4e5f4g1f3f7f5|King's Gambit Accepted, Gianutio Countergambit
+e2e4e7e5f2f4e5f4g1f3d7d6f1c4h7h6d2d4g7g5h2h4f8g7|King's Gambit Accepted, Greco Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5|King's Gambit Accepted, King's Knight's Gambit
 e2e4e7e5f2f4e5f4g1f3|King's Gambit Accepted, King's Knight's Gambit
 e2e4e7e5f2f4e5f4g1f3b8c6|King's Gambit Accepted, MacLeod Defense
@@ -1545,39 +1975,73 @@ e2e4e7e5f2f4e5f4g1f3g8f6e4e5f6h5g2g4|King's Gambit Accepted, Schallopp Defense
 e2e4e7e5f2f4e5f4g1f3h7h5|King's Gambit Accepted, Wagenbach Defense
 e2e4e7e5f2f4e5f4g1f3f8e7|King's Gambit Accepted, Cunningham Defense
 e2e4e7e5f2f4e5f4g1f3f8e7f1c4e7h4g2g3|King's Gambit Accepted, Cunningham Defense
+e2e4e7e5f2f4e5f4g1f3f8e7f1c4e7h4g2g3f4g3e1g1g3h2g1h1|King's Gambit Accepted, Cunningham Defense
 e2e4e7e5f2f4e5f4g1f3f8e7f1c4g8f6|King's Gambit Accepted, Cunningham Defense
 e2e4e7e5f2f4e5f4g1f3d7d5e4d5g8f6|King's Gambit Accepted, Abbazia Defense
+e2e4e7e5f2f4e5f4g1f3d7d5e4d5g8f6f1b5c7c6d5c6b7c6b5c4f6d5|King's Gambit Accepted, Abbazia Defense
 e2e4e7e5f2f4e5f4g1f3d7d5|King's Gambit Accepted, Modern Defense
 e2e4e7e5f2f4e5f4g1f3d7d5e4d5|King's Gambit Accepted, Modern Defense
 e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4h2h4|King's Gambit Accepted, Australian Gambit
 e2e4e7e5f2f4e5f4g1f3b8c6f1c4g7g5|King's Gambit Accepted, Blachly Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4e1g1g4f3d1f3d8f6e4e5f6e5c4f7|King's Gambit Accepted, Double Muzio Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4e1g1g4f3d1f3d8f6b1c3|King's Gambit Accepted, Double Muzio Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4d2d4|King's Gambit Accepted, Ghulam-Kassim Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4d2d4g4f3d1f3|King's Gambit Accepted, Ghulam-Kassim Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5f1c4|King's Gambit Accepted, King's Knight's Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4d2d4g4f3c1f4|King's Gambit Accepted, Kotov Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4c4f7|King's Gambit Accepted, Lolli Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4b1c3|King's Gambit Accepted, McDonnell Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5f1c4d7d6e1g1c8g4h2h3h7h5h3g4h5g4|King's Gambit Accepted, Middleton Countergambit
+e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4e1g1g4f3d1f3d8e7|King's Gambit Accepted, Muzio Gambit Accepted
 e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4e1g1d7d5|King's Gambit Accepted, Muzio Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4e1g1g4f3d1f3b8c6|King's Gambit Accepted, Muzio Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4e1g1d8e7|King's Gambit Accepted, Muzio Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4e1g1g4f3d1f3d8f6|King's Gambit Accepted, Muzio Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4e1g1|King's Gambit Accepted, Muzio Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5b1c3|King's Gambit Accepted, Quaade Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5d2d4|King's Gambit Accepted, Rosentreter Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5d2d4g5g4f3e5d8h4g2g3|King's Gambit Accepted, Rosentreter Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5d2d4g5g4b1c3|King's Gambit Accepted, Rosentreter Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5d2d4g5g4c1f4|King's Gambit Accepted, Rosentreter Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4f3e5|King's Gambit Accepted, Salvio Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4f3e5d8h4e1f1g8h6d2d4d7d6|King's Gambit Accepted, Salvio Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4f3e5d8h4e1f1f4f3|King's Gambit Accepted, Salvio Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4f3e5d8h4e1f1g8f6|King's Gambit Accepted, Salvio Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4f3e5d8h4e1f1g8h6|King's Gambit Accepted, Salvio Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4f3e5d8h4e1f1b8c6|King's Gambit Accepted, Salvio Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5f1c4g5g4f3e5d8h4e1f1g8h6d2d4f4f3|King's Gambit Accepted, Silberschmidt Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5d2d4g5g4f3e5|King's Gambit Accepted, Sörensen Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5f1c4f8g7e1g1|King's Gambit Accepted, Hanstein Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5f1c4f8g7d2d4d7d6c2c3|King's Gambit Accepted, Mayet Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5f1c4f8g7h2h4|King's Gambit Accepted, Philidor Gambit
+e2e4e7e5f2f4e5f4g1f3h7h6f1c4d7d6d2d4g7g5h2h4f8g7d1d3|King's Gambit Accepted, Philidor Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5f1c4f8g7|King's Gambit Accepted, Traditional Variation
 e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3g5|King's Gambit Accepted, Allgaier Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3g5h7h6g5f7e8f7d2d4|King's Gambit Accepted, Allgaier Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3g5h7h6g5f7e8f7f1c4|King's Gambit Accepted, Allgaier Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3g5h7h6g5f7e8f7b1c3|King's Gambit Accepted, Allgaier
+e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3g5h7h6g5f7e8f7d1g4g8f6g4f4f8d6|King's Gambit Accepted, Allgaier
 e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3g5g8f6|King's Gambit Accepted, Allgaier
 e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5|King's Gambit Accepted, Kieseritzky Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5g8f6f1c4d7d5e4d5f8d6|King's Gambit Accepted, Kieseritzky Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5g8f6|King's Gambit Accepted, Kieseritzky Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5g8f6d2d4|King's Gambit Accepted, Kieseritzky Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5g8f6e5g4d7d5|King's Gambit Accepted, Kieseritzky Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5d7d5|King's Gambit Accepted, Kieseritzky Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5d7d5d2d4g8f6c1f4|King's Gambit Accepted, Kieseritzky Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5d7d5d2d4g8f6c1f4f6e4b1d2|King's Gambit Accepted, Kieseritzky Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3g5h7h6g5f7|King's Gambit Accepted, Kieseritzky Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5d7d6|King's Gambit Accepted, Kieseritzky Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5h7h5|King's Gambit Accepted, Kieseritzky Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5b8c6|King's Gambit Accepted, Kieseritzky Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5f8g7|King's Gambit Accepted, Kieseritzky Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5g8f6f1c4d7d5e4d5f8g7|King's Gambit Accepted, Kieseritzky Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5g8f6f1c4d7d5e4d5f8d6e1g1d6e5|King's Gambit Accepted, Kieseritzky Gambit
 e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5d8e7|King's Gambit Accepted, Kieseritzky Gambit
+e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5h7h5f1c4h8h7d2d4f8h6b1c3|King's Gambit Accepted, Kieseritzky
 e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5f8e7|King's Gambit Accepted, Kieseritzky
+e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5g8f6f1c4d7d5e4d5f8d6e1g1|King's Gambit Accepted, Kieseritzky
+e2e4e7e5f2f4e5f4g1f3g7g5h2h4g5g4f3e5d8e7d2d4f7f5f1c4|King's Gambit Accepted, Kieseritzky
 e2e4e7e5f2f4e5f4g1f3g7g5h2h4|King's Gambit Accepted, King's Knight's Gambit
 e2e4e7e5g1f3d7d5|Elephant Gambit
 e2e4e7e5g1f3d7d5e4d5f8d6|Elephant Gambit, Maróczy Gambit
@@ -1588,6 +2052,7 @@ e2e4e7e5g1f3|King's Knight Opening
 e2e4e7e5g1f3f8c5|King's Pawn Game, Busch-Gass Gambit
 e2e4e7e5g1f3f8c5f3e5b8c6|King's Pawn Game, Busch-Gass Gambit
 e2e4e7e5g1f3f7f6|King's Pawn Game, Damiano Defense
+e2e4e7e5g1f3f7f6f3e5f6e5d1h5g7g6h5e5d8e7e5h8|King's Pawn Game, Damiano Defense
 e2e4e7e5g1f3f7f6f3e5d8e7e5f3d7d5|King's Pawn Game, Damiano Defense
 e2e4e7e5g1f3d8e7f1c4f7f5|King's Pawn Game, Gunderam Defense
 e2e4e7e5g1f3c7c6|King's Pawn Game, Gunderam Gambit
@@ -1596,11 +2061,16 @@ e2e4e7e5g1f3d8f6|King's Pawn Game, McConnell Defense
 e2e4e7e5g1f3f7f5|Latvian Gambit
 e2e4e7e5g1f3f7f5e4f5|Latvian Gambit Accepted
 e2e4e7e5g1f3f7f5f3e5d8f6d2d4d7d6e5c4|Latvian Gambit Accepted, Bilguer Variation
+e2e4e7e5g1f3f7f5f3e5d8f6d2d4d7d6e5c4f5e4f1e2|Latvian Gambit Accepted, Bronstein Attack
+e2e4e7e5g1f3f7f5f3e5d8f6d2d4d7d6e5c4f5e4d1h5g7g6h5e2|Latvian Gambit Accepted, Bronstein Gambit
 e2e4e7e5g1f3f7f5f3e5d8f6e5c4f5e4d2d3|Latvian Gambit Accepted, Foltys Variation
 e2e4e7e5g1f3f7f5f3e5d8f6e5c4|Latvian Gambit Accepted, Foltys-Leonhardt Variation
 e2e4e7e5g1f3f7f5f3e5d8f6e5c4f5e4b1c3|Latvian Gambit Accepted, Leonhardt Variation
 e2e4e7e5g1f3f7f5f3e5d8f6d2d4|Latvian Gambit Accepted, Main Line
+e2e4e7e5g1f3f7f5f3e5d8f6d2d4d7d6e5c4f5e4c4e3|Latvian Gambit Accepted, Nimzowitsch Attack
+e2e4e7e5g1f3f7f5f1c4f5e4f3e5d8g5e5f7g5g2h1f1d7d5f7h8g8f6|Latvian Gambit, Behting Variation
 e2e4e7e5g1f3f7f5f1c4f5e4f3e5g8f6|Latvian Gambit, Corkscrew Countergambit
+e2e4e7e5g1f3f7f5f3e5g8f6f1c4f5e4e5f7d8e7f7h8d7d5|Latvian Gambit, Corkscrew Gambit
 e2e4e7e5g1f3f7f5c2c4|Latvian Gambit, Diepstraten Countergambit
 e2e4e7e5g1f3f7f5f3e5b8c6|Latvian Gambit, Fraser Defense
 e2e4e7e5g1f3f7f5f3e5d8e7|Latvian Gambit, Greco Variation
@@ -1628,21 +2098,32 @@ e2e4e7e5g1f3d7d6d2d4b8d7f1c4c7c6c2c3|Philidor Defense, Hanham Variation
 e2e4e7e5g1f3d7d6d2d4b8d7f1c4c7c6e1g1|Philidor Defense, Hanham Variation
 e2e4e7e5g1f3d7d6d2d4b8d7f1c4c7c6b1c3|Philidor Defense, Hanham Variation
 e2e4e7e5g1f3d7d6d2d4b8d7f1c4d7b6|Philidor Defense, Hanham Variation
+e2e4e7e5g1f3d7d6d2d4b8d7f1c4c7c6e1g1f8e7d4e5|Philidor Defense, Hanham Variation
 e2e4e7e5g1f3d7d6d2d4b8d7f1c4c7c6f3g5|Philidor Defense, Hanham
 e2e4e7e5g1f3d7d6d2d4e5d4f3d4g7g6|Philidor Defense, Larsen Variation
 e2e4e7e5g1f3d7d6d2d4g8f6b1c3b8d7|Philidor Defense, Lion Variation
+e2e4e7e5g1f3d7d6d2d4g8f6b1c3b8d7f1c4f8e7c4f7|Philidor Defense, Lion Variation
+e2e4d7d6d2d4g8f6b1c3b8d7g1f3e7e5f1c4f8e7d4e5d6e5c4f7|Philidor Defense, Lion Variation
+e2e4e7e5g1f3d7d6d2d4g8f6b1c3b8d7f1c4f8e7f3g5e8g8c4f7f8f7g5e6|Philidor Defense, Lion Variation
+e2e4e7e5g1f3d7d6d2d4g8f6b1c3b8d7f1c4f8e7e1g1h7h6|Philidor Defense, Lion Variation
+e2e4e7e5g1f3d7d6d2d4g8f6b1c3b8d7f1e2f8e7e1g1c7c6|Philidor Defense, Lion Variation
 e2e4e7e5g1f3d7d6d2d4b8d7b1c3g8f6g2g4|Philidor Defense, Lion Variation
+e2e4d7d6d2d4g8f6b1c3e7e5g1f3b8d7f1c4f8e7e1g1e8g8d1e2c7c6a2a4e5d4|Philidor Defense, Lion Variation
 e2e4e7e5g1f3d7d6f1c4f7f5|Philidor Defense, Lopez Countergambit
+e2e4e7e5g1f3d7d6d2d4f7f5f1c4e5d4f3g5g8h6g5h7|Philidor Defense, Lopez Countergambit
 e2e4e7e5g1f3d7d6d2d4e5d4f1c4|Philidor Defense, Morphy Gambit
 e2e4e7e5g1f3d7d6d2d4g8f6|Philidor Defense, Nimzowitsch Variation
 e2e4e7e5g1f3d7d6d2d4g8f6d4e5|Philidor Defense, Nimzowitsch Variation
 e2e4e7e5g1f3d7d6d2d4g8f6f1c4|Philidor Defense, Nimzowitsch Variation
 e2e4e7e5g1f3d7d6d2d4g8f6d4e5f6e4d1d5|Philidor Defense, Nimzowitsch Variation
 e2e4e7e5g1f3d7d6d2d4g8f6d4e5f6e4b1d2|Philidor Defense, Nimzowitsch Variation
+e2e4e7e5g1f3d7d6d2d4g8f6b1c3b8d7f1c4f8e7f3g5e8g8c4f7|Philidor Defense, Nimzowitsch
 e2e4e7e5g1f3d7d6d2d4g8f6f3g5|Philidor Defense, Nimzowitsch
 e2e4e7e5g1f3d7d6d2d4e5d4f3d4d6d5e4d5|Philidor Defense, Paulsen Attack
 e2e4e7e5g1f3d7d6d2d4f7f5|Philidor Defense, Philidor Countergambit
+e2e4e7e5g1f3d7d6d2d4f7f5d4e5f5e4f3g5d6d5e5e6f8c5b1c3|Philidor Defense, Philidor Countergambit
 e2e4e7e5g1f3d7d6d2d4f7f5b1c3|Philidor Defense, Philidor Countergambit
+e2e4e7e5g1f3d7d6d2d4f7f5d4e5f5e4f3g5d6d5e5e6|Philidor Defense, Philidor Countergambit
 e2e4e7e5g1f3d7d6d2d4c8d7|Philidor Defense, Philidor Gambit
 e2e4e7e5g1f3d7d6f1c4f8e7c2c3|Philidor Defense, Steinitz Variation
 e2e4e7e5g1f3g8f6|Petrov's Defense
@@ -1651,7 +2132,14 @@ e2e4e7e5g1f3g8f6f3e5d7d6|Petrov's Defense
 e2e4e7e5g1f3g8f6f3e5d7d6e5f3|Petrov's Defense
 e2e4e7e5g1f3g8f6f3e5d7d6e5f3f6e4|Petrov's Defense
 e2e4e7e5g1f3g8f6f3e5d7d6e5f3f6e4d2d4|Petrov's Defense, Classical Attack
+e2e4e7e5g1f3g8f6f3e5d7d6e5f3f6e4d2d4d6d5f1d3f8e7e1g1b8c6f1e1|Petrov's Defense, Classical Attack
 e2e4e7e5g1f3g8f6f3e5d7d6e5f3f6e4d2d4e4f6|Petrov's Defense, Classical Attack
+e2e4e7e5g1f3g8f6f3e5d7d6e5f3f6e4d2d4d6d5f1d3b8c6e1g1f8e7c2c4|Petrov's Defense, Classical Attack
+e2e4e7e5g1f3g8f6f3e5d7d6e5f3f6e4d2d4d6d5f1d3f8d6|Petrov's Defense, Classical Attack
+e2e4e7e5g1f3g8f6f3e5d7d6e5f3f6e4d2d4d6d5f1d3f8e7e1g1e8g8|Petrov's Defense, Classical Attack
+e2e4e7e5g1f3g8f6f3e5d7d6e5f3f6e4d2d4d6d5f1d3b8c6|Petrov's Defense, Classical Attack
+e2e4e7e5g1f3g8f6f3e5d7d6e5f3f6e4d2d4d6d5f1d3f8d6e1g1e8g8c2c4c7c6|Petrov's Defense, Classical Attack
+e2e4e7e5g1f3g8f6f3e5d7d6e5f3f6e4d2d4d6d5f1d3f8d6e1g1e8g8c2c4c8g4|Petrov's Defense, Classical Attack
 e2e4e7e5g1f3g8f6f3e5d7d6e5f7|Petrov's Defense, Cochrane Gambit
 e2e4e7e5g1f3g8f6f3e5d7d6e5f7e8f7f1c4|Petrov's Defense, Cochrane Gambit
 e2e4e7e5g1f3g8f6f3e5d7d6e5f7e8f7d2d4|Petrov's Defense, Cochrane Gambit
@@ -1675,12 +2163,14 @@ e2e4e7e5f1c4g8f6d2d4e5d4g1f3|Bishop's Opening, Urusov Gambit
 e2e4e7e5f1c4g8f6d2d4e5d4g1f3f6e4d1d4|Bishop's Opening, Urusov Gambit
 e2e4e7e5g1f3g8f6d2d4|Petrov's Defense, Modern Attack
 e2e4e7e5g1f3g8f6d2d4e5d4|Petrov's Defense, Modern Attack
+e2e4e7e5g1f3g8f6d2d4e5d4e4e5f6e4d1e2e4c5f3d4b8c6|Petrov's Defense, Modern Attack
 e2e4e7e5g1f3g8f6d2d4e5d4e4e5f6e4d1d4|Petrov's Defense, Modern Attack
 e2e4e7e5g1f3g8f6d2d4f6e4f1d3|Petrov's Defense, Modern Attack
 e2e4e7e5g1f3g8f6d2d4f6e4f1d3b8c6|Petrov's Defense, Modern Attack
 e2e4e7e5g1f3g8f6d2d4e5d4e4e5f6e4d1e2|Petrov's Defense, Modern Attack
 e2e4e7e5g1f3g8f6d2d4d7d5|Petrov's Defense, Modern Attack
 e2e4e7e5g1f3g8f6d2d4e5d4e4e5f6e4f1b5|Petrov's Defense, Modern Attack
+e2e4e7e5g1f3g8f6d2d4f6e4f1d3d7d5f3e5f8d6e1g1e8g8c2c4d6e5|Petrov's Defense, Modern Attack
 e2e4e7e5g1f3b8c6c2c4g8f6f3e5|Dresden Opening, The Goblin
 e2e4e7e5g1f3b8c6f3e5|Irish Gambit
 e2e4e7e5g1f3b8c6g2g3|King's Knight Opening, Konstantinopolsky
@@ -1706,12 +2196,15 @@ e2e4e7e5g1f3b8c6c2c3f7f5d2d4d7d6d4d5|Ponziani Opening, Ponziani Countergambit
 e2e4e7e5g1f3b8c6c2c3f8e7|Ponziani Opening, Romanishin Variation
 e2e4e7e5g1f3b8c6c2c3g8e7|Ponziani Opening, Réti Variation
 e2e4e7e5g1f3b8c6c2c3d7d5f1b5|Ponziani Opening, Spanish Variation
+e2e4e7e5g1f3b8c6c2c3d7d5f1b5d5e4f3e5d8d5d1a4|Ponziani Opening, Spanish Variation
 e2e4e7e5g1f3b8c6c2c3d7d5d1a4f7f6|Ponziani Opening, Steinitz Variation
 e2e4e7e5g1f3b8c6c2c3g8f6d2d4f6e4d4d5f8c5|Ponziani Opening, Vukovic Gambit
 e2e4e7e5g1f3b8c6d2d4|Scotch Game
 e2e4e7e5g1f3b8c6d2d4e5d4|Scotch Game
 e2e4e7e5g1f3b8c6f1c4f8e7d2d4e5d4|Scotch Game, Benima Defense
+e2e4e7e5g1f3b8c6d2d4e5d4f1c4f8b4c2c3d4c3b2c3b4a5e4e5|Scotch Game, Cochrane Variation
 e2e4e7e5g1f3b8c6d2d4e5d4c2c3|Scotch Game, Göring Gambit
+e2e4e7e5g1f3b8c6d2d4e5d4c2c3d4c3f1c4g8f6b1c3f8b4|Scotch Game, Göring Gambit
 e2e4e7e5g1f3b8c6d2d4e5d4c2c3d4c3f1c4|Scotch Game, Göring Gambit
 e2e4e7e5g1f3b8c6d2d4e5d4c2c3d4c3b1c3f8b4|Scotch Game, Göring Gambit
 e2e4e7e5g1f3b8c6d2d4e5d4f1c4f8c5|Scotch Game, Haxo Gambit
@@ -1721,26 +2214,38 @@ e2e4e7e5g1f3b8c6d2d4c6d4f3d4e5d4f1c4|Scotch Game, Napoleon Gambit
 e2e4e7e5g1f3b8c6d2d4e5d4f1b5|Scotch Game, Relfsson Gambit
 e2e4e7e5g1f3b8c6d2d4e5d4f1c4|Scotch Game, Scotch Gambit
 e2e4e7e5g1f3b8c6d2d4e5d4f1c4g8f6e4e5|Scotch Game, Scotch Gambit
+e2e4e7e5g1f3b8c6d2d4e5d4f1c4f8c5e1g1d7d6c2c3c8g4|Scotch Game, Scotch Gambit
 e2e4e7e5g1f3b8c6f1c4g8f6d2d4e5d4|Scotch Game, Scotch Gambit
 e2e4e7e5g1f3b8c6d2d4e5d4c2c3d7d5|Scotch Game, Scotch Gambit
 e2e4e7e5g1f3b8c6f1c4g8f6d2d4e5d4e4e5f6g4|Scotch Game, Scotch Gambit
 e2e4e7e5g1f3b8c6d2d4e5d4f1c4f8b4|Scotch Game, Scotch Gambit
 e2e4e7e5g1f3b8c6d2d4e5d4f1c4f8c5f3g5|Scotch Game, Scotch Gambit
+e2e4e7e5g1f3b8c6d2d4e5d4f1c4f8c5f3g5g8h6d1h5|Scotch Game, Vitzthum Attack
 e2e4e7e5g1f3b8c6d2d4e5d4f3d4|Scotch Game
+e2e4e7e5g1f3b8c6d2d4e5d4f3d4d8h4d4b5f8b4c1d2|Scotch Game
 e2e4e7e5g1f3b8c6d2d4e5d4f3d4g8f6e4e5|Scotch Game, Alekhine Gambit
+e2e4e7e5g1f3b8c6d2d4e5d4f3d4f8c5c1e3d8f6d4b5|Scotch Game, Blumenfeld Attack
 e2e4e7e5g1f3b8c6d2d4e5d4f3d4d8h4c1e3|Scotch Game, Braune Variation
 e2e4e7e5g1f3b8c6d2d4e5d4f3d4f8c5|Scotch Game, Classical Variation
+e2e4e7e5g1f3b8c6d2d4e5d4f3d4f8c5c1e3d8f6c2c3g8e7d1d2|Scotch Game, Classical Variation
 e2e4e7e5g1f3b8c6d2d4e5d4f3d4f8c5d4c6d8f6|Scotch Game, Classical Variation
+e2e4e7e5g1f3b8c6d2d4e5d4f3d4f8c5c1e3d8f6c2c3f6g6|Scotch Game, Classical Variation
 e2e4e7e5g1f3b8c6d2d4e5d4f3d4d8h4d4f3|Scotch Game, Fraser Variation
+e2e4e7e5g1f3b8c6d2d4e5d4f3d4c6d4d1d4d7d6f1d3|Scotch Game, Ghulam-Kassim Variation
 e2e4e7e5g1f3b8c6d2d4e5d4f3d4d8h4d4b5|Scotch Game, Horwitz Attack
 e2e4e7e5g1f3b8c6d2d4e5d4f3d4f8b4|Scotch Game, Malaniuk Variation
+e2e4e7e5g1f3b8c6d2d4e5d4f3d4f8c5c1e3d8f6c2c3g8e7d4c2|Scotch Game, Meitner Variation
+e2e4e7e5g1f3b8c6d2d4e5d4f3d4g8f6d4c6b7c6e4e5|Scotch Game, Mieses Variation
 e2e4e7e5g1f3b8c6d2d4e5d4f3d4d8h4b1c3f8b4|Scotch Game, Modern Defense
+e2e4e7e5g1f3b8c6d2d4e5d4f3d4f8c5c1e3d8f6c2c3g8e7f1b5|Scotch Game, Paulsen Attack
 e2e4e7e5g1f3b8c6d2d4e5d4f3d4d8h4d4f5|Scotch Game, Paulsen Variation
+e2e4e7e5g1f3b8c6d2d4e5d4f3d4f8c5c1e3d8f6c2c3g8e7f1b5c6d8|Scotch Game, Paulsen
 e2e4e7e5g1f3b8c6d2d4e5d4f3d4f8c5d4b3|Scotch Game, Potter Variation
 e2e4e7e5g1f3b8c6d2d4e5d4f3d4f8c5d4b3c5b4|Scotch Game, Romanishin Variation
 e2e4e7e5g1f3b8c6d2d4e5d4f3d4g8f6|Scotch Game, Schmidt Variation
 e2e4e7e5g1f3b8c6d2d4e5d4f3d4d8h4|Scotch Game, Steinitz Variation
 e2e4e7e5g1f3b8c6d2d4e5d4f3d4d8h4b1c3|Scotch Game, Steinitz Variation
+e2e4e7e5g1f3b8c6d2d4e5d4f3d4g8f6d4c6b7c6b1d2|Scotch Game, Tartakower Variation
 e2e4e7e5g1f3b8c6b1c3|Three Knights Opening
 e2e4e7e5g1f3b8c6b1c3f8b4|Three Knights Opening
 e2e4e7e5g1f3b8c6b1c3f8b4c3d5g8f6|Three Knights Opening, Schlechter Variation
@@ -1749,15 +2254,18 @@ e2e4e7e5g1f3b8c6b1c3g7g6d2d4e5d4c3d5|Three Knights Opening, Steinitz-Rosenthal V
 e2e4e7e5g1f3b8c6b1c3f7f5|Three Knights Opening, Winawer Defense
 e2e4e7e5g1f3b8c6b1c3g8f6|Four Knights Game
 e2e4e7e5g1f3b8c6b1c3g8f6g2g3|Four Knights Game, Glek System
+e2e4e7e5g1f3b8c6b1c3g8f6g2g3d7d5e4d5f6d5f1g2d5c3b2c3|Four Knights Game, Glek System
 e2e4e7e5g1f3b8c6b1c3g8f6a2a3|Four Knights Game, Gunsberg Variation
 e2e4e7e5g1f3b8c6b1c3g8f6a2a3d7d6h2h3|Four Knights Game, Gunsberg Variation
 e2e4e7e5g1f3b8c6b1c3g8f6f3e5|Four Knights Game, Halloween Gambit
+e2e4e7e5g1f3b8c6b1c3g8f6f3e5c6e5d2d4e5g6e4e5f6g8f1c4f8b4d1f3f7f5|Four Knights Game, Halloween Gambit
 e2e4e7e5g1f3b8c6f1c4g8f6b1c3|Four Knights Game, Italian Variation
 e2e4e7e5g1f3b8c6f1c4g8f6b1c3f6e4c4f7|Four Knights Game, Italian Variation
 e2e4e7e5g1f3b8c6b1c3g8f6c3d5|Four Knights Game, Naroditsky Variation
 e2e4e7e5g1f3b8c6b1c3g8f6d2d4|Four Knights Game, Scotch Variation
 e2e4e7e5g1f3b8c6b1c3g8f6d2d4e5d4|Four Knights Game, Scotch Variation Accepted
 e2e4e7e5g1f3b8c6b1c3g8f6d2d4e5d4c3d5|Four Knights Game, Scotch Variation
+e2e4e7e5g1f3b8c6b1c3g8f6d2d4e5d4c3d5f6e4d1e2f7f5|Four Knights Game, Scotch Variation
 e2e4e7e5g1f3b8c6b1c3g8f6d2d4f8b4f3e5|Four Knights Game, Scotch Variation
 e2e4e7e5g1f3b8c6b1c3g8f6d2d4f8b4f3e5d8e7|Four Knights Game, Scotch Variation
 e2e4e7e5g1f3b8c6b1c3g8f6d2d4f8b4d4d5c6d4|Four Knights Game, Scotch Variation
@@ -1767,9 +2275,24 @@ e2e4e7e5g1f3b8c6b1c3g8f6f1b5f8c5|Four Knights Game, Spanish Variation
 e2e4e7e5g1f3b8c6b1c3g8f6f1b5a7a6b5c6|Four Knights Game, Spanish Variation
 e2e4e7e5g1f3b8c6b1c3g8f6f1b5c6d4|Four Knights Game, Spanish Variation
 e2e4e7e5g1f3b8c6b1c3g8f6f1b5c6d4b5e2|Four Knights Game, Spanish Variation
+e2e4e7e5g1f3g8f6b1c3b8c6f1b5c6d4f3e5d8e7f2f4|Four Knights Game, Spanish Variation
 e2e4e7e5g1f3b8c6b1c3g8f6f1b5c6d4f3d4|Four Knights Game, Spanish Variation
 e2e4e7e5g1f3g8f6b1c3b8c6f1b5c6d4e1g1|Four Knights Game, Spanish Variation
+e2e4e7e5g1f3b8c6b1c3g8f6f1b5c6d4b5a4f8c5f3e5e8g8|Four Knights Game, Spanish Variation
+e2e4e7e5g1f3b8c6b1c3g8f6f1b5c6d4f3e5f8c5e1g1e8g8|Four Knights Game, Spanish Variation
+e2e4e7e5g1f3b8c6b1c3g8f6f1b5f8b4e1g1e8g8d2d3b4c3|Four Knights Game, Spanish Variation
+e2e4e7e5g1f3b8c6b1c3g8f6f1b5f8b4e1g1e8g8d2d3d8e7c3e2d7d5|Four Knights Game, Spanish Variation
 e2e4e7e5g1f3b8c6b1c3g8f6f1b5f8b4|Four Knights Game, Spanish Variation
+e2e4e7e5g1f3b8c6b1c3g8f6f1b5f8b4e1g1e8g8d2d3|Four Knights Game, Spanish Variation
+e2e4e7e5g1f3g8f6b1c3b8c6f1b5f8b4e1g1e8g8c3d5f6d5e4d5e5e4|Four Knights Game, Spanish Variation
+e2e4e7e5g1f3b8c6b1c3g8f6f1b5f8b4e1g1e8g8d2d3b4c3b2c3d7d6f1e1|Four Knights Game, Spanish Variation
+e2e4e7e5g1f3b8c6b1c3g8f6f1b5f8b4e1g1e8g8b5c6|Four Knights Game, Spanish Variation
+e2e4e7e5g1f3b8c6b1c3g8f6f1b5f8b4e1g1e8g8d2d3b4c3b2c3d7d5|Four Knights Game, Spanish Variation
+e2e4e7e5g1f3b8c6b1c3g8f6f1b5f8b4e1g1e8g8d2d3d7d6|Four Knights Game, Spanish Variation
+e2e4e7e5g1f3b8c6b1c3g8f6f1b5f8b4e1g1e8g8d2d3d7d6c1g5c6e7|Four Knights Game, Spanish Variation
+e2e4e7e5g1f3b8c6b1c3g8f6f1b5f8b4e1g1e8g8d2d3d7d6c3e2|Four Knights Game, Spanish Variation
+e2e4e7e5g1f3b8c6b1c3g8f6f1b5f8b4e1g1e8g8d2d3d7d6c1g5b4c3b2c3d8e7|Four Knights Game, Spanish Variation
+e2e4e7e5g1f3g8f6b1c3b8c6f1b5f8b4e1g1e8g8d2d3d7d6c1g5c8e6|Four Knights Game, Spanish Variation
 e2e4e7e5g1f3b8c6f1c4f8c5b1c3g8f6|Four Knights Game, Italian Variation
 e2e4e7e5g1f3b8c6f1c4|Italian Game
 e2e4e7e5g1f3b8c6f1c4h7h6|Italian Game, Anti-Fried Liver Defense
@@ -1777,13 +2300,17 @@ e2e4e7e5g1f3b8c6f1c4c6d4|Italian Game, Blackburne-Kostić Gambit
 e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6c2c3|Italian Game, Classical Variation
 e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d4|Italian Game, Deutz Gambit
 e2e4e7e5g1f3b8c6f1c4f8c5d2d3|Italian Game, Giuoco Pianissimo
+e2e4e7e5g1f3b8c6f1c4g8f6e1g1f8c5b1c3d7d6d2d3|Italian Game, Giuoco Pianissimo
 e2e4e7e5g1f3b8c6f1c4f8c5b1c3g8f6e1g1e8g8|Italian Game, Giuoco Pianissimo
+e2e4e7e5g1f3b8c6f1c4f8c5b1c3g8f6e1g1e8g8d2d3|Italian Game, Giuoco Pianissimo
+e2e4e7e5g1f3b8c6f1c4f8c5d2d3g8f6b1c3d7d6c1g5|Italian Game, Giuoco Pianissimo
 e2e4e7e5g1f3b8c6f1c4f8c5d2d3f7f5f3g5f5f4|Italian Game, Giuoco Pianissimo
 e2e4e7e5g1f3b8c6f1c4f8c5d2d3g8f6b1c3|Italian Game, Giuoco Pianissimo
 e2e4e7e5g1f3b8c6f1c4f8c5d2d3f7f5|Italian Game, Giuoco Pianissimo
 e2e4e7e5g1f3b8c6f1c4g8f6d2d3f8c5|Italian Game, Giuoco Pianissimo
 e2e4e7e5g1f3b8c6f1c4f8c5|Italian Game, Giuoco Piano
 e2e4e7e5g1f3b8c6f1c4f8e7|Italian Game, Hungarian Defense
+e2e4e7e5g1f3b8c6f1c4f8e7d2d4e5d4c2c3g8f6e4e5f6e4|Italian Game, Hungarian Defense
 e2e4e7e5g1f3b8c6f1c4f8c5c4f7|Italian Game, Jerome Gambit
 e2e4e7e5g1f3b8c6f1c4d7d6|Italian Game, Paris Defense
 e2e4e7e5g1f3b8c6f1c4f8c5d2d4|Italian Game, Rosentreter Gambit
@@ -1793,46 +2320,126 @@ e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4|Italian Game, Evans Gambit Accepted
 e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b6|Italian Game, Evans Gambit Declined
 e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b6a2a4|Italian Game, Evans Gambit Declined
 e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b6c1b2|Italian Game, Evans Gambit Declined
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b6b4b5c6a5f3e5d8g5|Italian Game, Evans Gambit Declined
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b6b4b5c6a5f3e5g8h6|Italian Game, Evans Gambit Declined
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b6a2a4a7a6b1c3|Italian Game, Evans Gambit Declined
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b6b4b5c6a5f3e5d8g5c4f7e8e7d1h5|Italian Game, Evans Gambit Declined
 e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4e7|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4e7d2d4c6a5|Italian Game, Evans Gambit
 e2e4e7e5g1f3b8c6f1c4f8c5b2b4b7b5|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4c5d2d4e5d4c3d4c5b4c1d2|Italian Game, Evans Gambit
 e2e4e7e5g1f3b8c6f1c4f8c5b2b4d7d5|Italian Game, Evans Gambit
 e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4f8|Italian Game, Evans Gambit
 e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4c5|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4c5d2d4e5d4e1g1d7d6c3d4c5b6|Italian Game, Evans Gambit
 e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4d6|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5e1g1d7d6|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5e1g1d7d6d2d4c8g4|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5e1g1g8f6d2d4e5d4|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5d2d4d7d6|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5d2d4e5d4e1g1d4c3|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5d2d4e5d4e1g1d4d3|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5d2d4e5d4e1g1b7b5|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5d2d4g8f6|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5e1g1d7d6d2d4a5b6|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5d2d4b7b5|Italian Game, Evans Gambit
 e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5d2d4e5d4e1g1g8e7|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5d2d4e5d4|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5e1g1g8f6d2d4e8g8f3e5|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5e1g1d7d6d2d4c8d7|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5e1g1|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5d2d4d7d6c1g5|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5d2d4d7d6d1b3|Italian Game, Evans Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5b2b4c5b4c2c3b4a5d2d4e5d4e1g1d7d6d1b3|Italian Game, Evans Gambit
 e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6b2b4|Italian Game, Bird's Attack
 e2e4e7e5g1f3b8c6f1c4f8c5c2c3|Italian Game, Classical Variation
 e2e4e7e5g1f3b8c6f1c4f8c5c2c3d8e7d2d4c5b6|Italian Game, Classical Variation
 e2e4e7e5g1f3b8c6f1c4f8c5c2c3d8e7|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3d8e7d2d4c5b6d4d5c6b8d5d6|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3d7d6d2d4e5d4c3d4c5b6|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3d8e7d2d4c5b6c1g5|Italian Game, Classical Variation
 e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6|Italian Game, Classical Variation
 e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d4|Italian Game, Classical Variation
 e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d3|Italian Game, Classical Variation
 e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d3d7d6|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d3d7d6b1d2e8g8e1g1|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d3h7h6c2c3|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d3d7d6c2c3|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d3d7d6c2c3a7a5|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d3d7d6c2c3a7a6|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d3d7d6c2c3c5b6|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d3d7d6c2c3e8g8|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d3d7d6c2c3a7a6a2a4|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d3d7d6c2c3a7a6a2a4c5a7|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d3d7d6c2c3a7a6a2a4e8g8|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d3d7d6c2c3a7a6f1e1|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d3d7d6c2c3a7a6f1e1c5a7|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d3d7d6c2c3h7h6f1e1|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d3d7d6c2c3h7h6b1d2|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d3e8g8c2c3d7d5|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d3d7d6b2b4|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d3d7d6e1g1e8g8a2a4a7a5|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d3a7a5c2c3|Italian Game, Classical Variation
 e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d3a7a6|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d3d7d6b1d2a7a6|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d3d7d6c2c3h7h6|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d4e5d4e4e5d7d5c4b5f6e4c3d4c5b4|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d4e5d4b2b4|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d4e5d4c3d4c5b4b1c3f6e4e1g1e4c3|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d4e5d4c3d4c5b4b1c3f6e4e1g1b4c3|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d4e5d4e4e5|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d4e5d4e4e5d7d5|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d4e5d4c3d4|Italian Game, Classical Variation
 e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d3d7d5|Italian Game, Classical Variation
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d4e5d4c3d4c5b4e1f1|Italian Game, Giuoco Piano
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d4e5d4c3d4c5b4b1c3|Italian Game, Giuoco Piano
 e2e4e7e5g1f3b8c6f1c4g8f6|Italian Game, Two Knights Defense
+e2e4e7e5g1f3b8c6f1c4g8f6e1g1f8c5d2d4c5d4f3d4c6d4c1g5d7d6|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6b1c3f6e4c3e4d7d5|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6d2d3|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6d2d3f8e7|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6d2d3h7h6e1g1d7d6|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6d2d4e5d4e1g1|Italian Game, Scotch Gambit
+e2e4e7e5g1f3b8c6f1c4g8f6d2d4e5d4e1g1f6e4f1e1d7d5c4d5d8d5b1c3|Italian Game, Scotch Gambit
+e2e4e7e5g1f3b8c6d2d4e5d4f1c4g8f6e1g1f6e4f1e1d7d5b1c3|Italian Game, Scotch Gambit
 e2e4e7e5g1f3b8c6f1c4g8f6d2d4e5d4e1g1f6e4|Italian Game, Scotch Gambit
 e2e4e7e5g1f3b8c6d2d4e5d4f1c4g8f6e1g1d7d6|Italian Game, Scotch Gambit
 e2e4e7e5g1f3b8c6d2d4e5d4f1c4g8f6e1g1f8c5|Italian Game, Scotch Gambit
+e2e4e7e5g1f3b8c6f1c4g8f6d2d4e5d4e4e5d7d5c4b5f6e4|Italian Game, Scotch Gambit
+e2e4e7e5g1f3b8c6d2d4e5d4f1c4g8f6e1g1f8c5e4e5f6g4|Italian Game, Scotch Gambit
+e2e4e7e5g1f3b8c6f1c4g8f6d2d4e5d4e1g1f6e4b1c3|Italian Game, Scotch Gambit
+e2e4e7e5g1f3b8c6f1c4f8c5c2c3g8f6d2d4e5d4e1g1|Italian Game, Scotch Gambit
 e2e4e7e5g1f3b8c6d2d4e5d4f1c4g8f6e1g1f8e7|Italian Game, Scotch Gambit
 e2e4e7e5g1f3b8c6f1c4g8f6d2d4d7d6|Italian Game, Scotch Invitation Declined
+e2e4e7e5g1f3b8c6d2d4e5d4f1c4g8f6e1g1f8c5e4e5|Italian Game, Two Knights Defense
+e2e4e7e5g1f3b8c6f1c4g8f6d2d4e5d4e1g1f8c5e4e5f6g4c2c3|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6d2d4|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6d2d4e5d4f3g5|Italian Game, Two Knights Defense
+e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5e4d5f6d5g5f7|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5e4d5c6d4|Italian Game, Two Knights Defense
+e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5e4d5c6d4c2c3b7b5c4f1f6d5g5e4|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5e4d5c6b4|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6f3g5|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5|Italian Game, Two Knights Defense
+e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5e4d5f6d5d2d4|Italian Game, Two Knights Defense
+e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5e4d5f6d5d2d4f8b4|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6f3g5f6e4|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6f3g5f8c5|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6f3g5f8c5c4f7|Italian Game, Two Knights Defense
+e2e4e7e5g1f3b8c6f1c4g8f6f3g5f8c5g5f7c5f2e1f2f6e4f2e3|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6f3g5f8c5g5f7|Italian Game, Two Knights Defense
+e2e4e7e5g1f3b8c6f1c4g8f6f3g5f8c5c4f7e8e7d2d4|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5e4d5b7b5|Italian Game, Two Knights Defense
+e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5e4d5b7b5c4f1h7h6g5f7|Italian Game, Two Knights Defense
+e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5e4d5c6a5c4b5c7c6d5c6b7c6b5e2|Italian Game, Two Knights Defense
+e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5e4d5c6a5c4b5c7c6d5c6b7c6d1f3c6b5|Italian Game, Two Knights Defense
+e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5e4d5c6a5c4b5c7c6d5c6b7c6d1f3a8b8|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5e4d5c6a5|Italian Game, Two Knights Defense
+e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5e4d5c6a5c4b5|Italian Game, Two Knights Defense
+e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5e4d5c6a5c4b5c7c6d5c6b7c6d1f3|Italian Game, Two Knights Defense
+e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5e4d5c6a5d2d3|Italian Game, Two Knights Defense
+e2e4e7e5g1f3b8c6f1c4g8f6f3g5d7d5e4d5c6a5c4b5c7c6d5c6b7c6b5e2h7h6|Italian Game, Two Knights Defense
 e2e4e7e5g1f3b8c6f1b5|Ruy Lopez
 e2e4e7e5g1f3b8c6f1b5f8b4|Ruy Lopez, Alapin Defense
 e2e4e7e5g1f3b8c6f1b5f8b4c2c3b4a5b5c6d7c6|Ruy Lopez, Alapin Defense
@@ -1840,6 +2447,7 @@ e2e4e7e5g1f3b8c6f1b5g7g5|Ruy Lopez, Brentano Gambit
 e2e4e7e5g1f3b8c6f1b5a7a5|Ruy Lopez, Bulgarian Variation
 e2e4e7e5g1f3b8c6f1b5g8e7|Ruy Lopez, Cozio Defense
 e2e4e7e5g1f3b8c6f1b5g8e7b1c3g7g6|Ruy Lopez, Cozio Defense
+e2e4e7e5g1f3b8c6f1b5g7g6d2d4e5d4f3d4f8g7c1e3g8e7b1c3e8g8d1d2d7d5|Ruy Lopez, Cozio Defense
 e2e4e7e5g1f3b8c6f1b5g7g6|Ruy Lopez, Fianchetto Defense
 e2e4e7e5g1f3b8c6f1b5g7g6c2c3f7f5|Ruy Lopez, Fianchetto Defense
 e2e4e7e5g1f3b8c6f1b5f8e7|Ruy Lopez, Lucena Variation
@@ -1856,14 +2464,18 @@ e2e4e7e5g1f3b8c6f1b5c6d4f3d4e5d4e1g1g8e7|Ruy Lopez, Bird Variation
 e2e4e7e5g1f3b8c6f1b5d7d6|Ruy Lopez, Steinitz Defense
 e2e4e7e5g1f3b8c6f1b5d7d6d2d4|Ruy Lopez, Steinitz Defense
 e2e4e7e5g1f3b8c6f1b5d7d6d2d4e5d4e1g1|Ruy Lopez, Steinitz Defense
+e2e4e7e5g1f3b8c6f1b5d7d6d2d4c8d7b1c3g8f6b5c6|Ruy Lopez, Steinitz Defense
 e2e4e7e5g1f3b8c6f1b5d7d6d2d4c8d7c2c4|Ruy Lopez, Steinitz Defense
 e2e4e7e5g1f3b8c6f1b5f7f5|Ruy Lopez, Schliemann Defense
+e2e4e7e5g1f3b8c6f1b5f7f5b1c3f5e4c3e4d7d5f3e5d5e4e5c6d8g5|Ruy Lopez, Schliemann Defense
 e2e4e7e5g1f3b8c6f1b5f7f5b1c3|Ruy Lopez, Schliemann Defense
 e2e4e7e5g1f3b8c6f1b5f7f5b5c6|Ruy Lopez, Schliemann Defense
 e2e4e7e5g1f3b8c6f1b5f7f5e4f5|Ruy Lopez, Schliemann Defense
 e2e4e7e5g1f3b8c6f1b5f7f5b1c3f5e4c3e4f8e7|Ruy Lopez, Schliemann Defense
+e2e4e7e5g1f3b8c6f1b5f7f5b1c3f5e4c3e4d7d5f3e5d5e4e5c6d8d5|Ruy Lopez, Schliemann Defense
 e2e4e7e5g1f3b8c6f1b5f7f5d2d4|Ruy Lopez, Schliemann Defense
 e2e4e7e5g1f3b8c6f1b5f7f5b1c3f5e4c3e4g8f6|Ruy Lopez, Schliemann Defense
+e2e4e7e5g1f3b8c6f1b5g8f6e1g1f8c5c2c3e8g8d2d4c5b6|Ruy Lopez, Classical Defense
 e2e4e7e5g1f3b8c6f1b5f8c5c2c3d8e7|Ruy Lopez, Classical Defense
 e2e4e7e5g1f3b8c6f1b5f8c5e1g1c6d4b2b4|Ruy Lopez, Classical Defense
 e2e4e7e5g1f3b8c6f1b5f8c5|Ruy Lopez, Classical Variation
@@ -1871,6 +2483,7 @@ e2e4e7e5g1f3b8c6f1b5f8c5c2c3|Ruy Lopez, Classical Variation
 e2e4e7e5g1f3b8c6f1b5f8c5c2c3c5b6|Ruy Lopez, Classical Variation
 e2e4e7e5g1f3b8c6f1b5f8c5c2c3f7f5|Ruy Lopez, Classical Variation
 e2e4e7e5g1f3b8c6f1b5f8c5c2c3d7d5|Ruy Lopez, Classical Variation
+e2e4e7e5g1f3b8c6f1b5g8f6e1g1f8c5c2c3e8g8d2d4c5b6c1g5|Ruy Lopez, Classical Variation
 e2e4e7e5g1f3b8c6f1b5f8c5b2b4|Ruy Lopez, Classical Variation
 e2e4e7e5g1f3b8c6f1b5g8f6|Ruy Lopez, Berlin Defense
 e2e4e7e5g1f3b8c6f1b5g8f6e1g1|Ruy Lopez, Berlin Defense
@@ -1885,15 +2498,31 @@ e2e4e7e5g1f3b8c6f1b5g8f6e1g1f6g4|Ruy Lopez, Berlin Defense
 e2e4e7e5g1f3b8c6f1b5g8f6d2d4e5d4e1g1|Ruy Lopez, Berlin Defense
 e2e4e7e5g1f3b8c6f1b5g8f6e1g1f8c5c2c3|Ruy Lopez, Classical Variation
 e2e4e7e5g1f3b8c6f1b5g8f6f3e5|Ruy Lopez, Halloween Attack
+e2e4e7e5g1f3b8c6f1b5g8f6e1g1d7d6d2d4c8d7b1c3f8e7c1g5|Ruy Lopez, Berlin Defense
+e2e4e7e5g1f3b8c6f1b5g8f6e1g1d7d6d2d4c8d7b1c3f8e7b5c6|Ruy Lopez, Berlin Defense
+e2e4e7e5g1f3b8c6f1b5g8f6e1g1d7d6d2d4c8d7b1c3e5d4|Ruy Lopez, Berlin Defense
+e2e4e7e5g1f3b8c6f1b5g8f6e1g1d7d6d2d4c8d7b1c3f8e7|Ruy Lopez, Berlin Defense
 e2e4e7e5g1f3b8c6f1b5g8f6e1g1d7d6|Ruy Lopez, Berlin Defense
+e2e4e7e5g1f3b8c6f1b5d7d6d2d4c8d7b1c3g8f6e1g1f8e7f1e1e8g8|Ruy Lopez, Berlin Defense
 e2e4e7e5g1f3b8c6f1b5g8f6e1g1d7d6d2d4f6d7|Ruy Lopez, Closed Berlin Defense
+e2e4e7e5g1f3b8c6f1b5g8f6e1g1f6e4d2d4f8e7d1e2e4d6b5c6b7c6d4e5d6f5|Ruy Lopez, Berlin Defense
+e2e4e7e5g1f3b8c6f1b5g8f6e1g1f6e4d2d4f8e7d4e5|Ruy Lopez, Berlin Defense
 e2e4e7e5g1f3b8c6f1b5g8f6e1g1f6e4|Ruy Lopez, Berlin Defense
 e2e4e7e5g1f3b8c6f1b5g8f6e1g1f6e4d2d4f8e7|Ruy Lopez, Berlin Defense
 e2e4e7e5g1f3b8c6f1b5g8f6e1g1f6e4d2d4a7a6|Ruy Lopez, Berlin Defense
+e2e4e7e5g1f3b8c6f1b5g8f6e1g1f6e4d2d4f8e7d1e2d7d5|Ruy Lopez, Berlin Defense
 e2e4e7e5g1f3b8c6f1b5g8f6e1g1f6e4d2d4e4d6|Ruy Lopez, Berlin Defense
+e2e4e7e5g1f3b8c6f1b5g8f6e1g1f6e4d2d4e4d6b5c6d7c6d4e5d6f5d1d8e8d8|Ruy Lopez, Berlin Defense
+e2e4e7e5g1f3b8c6f1b5g8f6e1g1f6e4d2d4e4d6b5c6d7c6d4e5d6e4|Ruy Lopez, Berlin Defense
+e2e4e7e5g1f3b8c6f1b5g8f6e1g1f6e4d2d4e4d6b5a4|Ruy Lopez, Open Berlin Defense
+e2e4e7e5g1f3b8c6f1b5g8f6e1g1f6e4d2d4e4d6d4e5|Ruy Lopez, Open Berlin Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5c6|Ruy Lopez, Exchange Variation
+e2e4e7e5g1f3b8c6f1b5a7a6b5c6d7c6d2d4e5d4d1d4d8d4f3d4f8d6|Ruy Lopez, Exchange Variation
 e2e4e7e5g1f3b8c6f1b5a7a6b5c6d7c6b1c3|Ruy Lopez, Exchange Variation
 e2e4e7e5g1f3b8c6f1b5a7a6b5c6b7c6|Ruy Lopez, Exchange Variation
+e2e4e7e5g1f3b8c6f1b5a7a6b5c6d7c6b1c3f7f6d2d3|Ruy Lopez, Exchange Variation
+e2e4e7e5g1f3b8c6f1b5a7a6b5c6d7c6d2d4e5d4d1d4d8d4f3d4c8d7|Ruy Lopez, Exchange
+e2e4e7e5g1f3b8c6f1b5a7a6b5c6d7c6e1g1c8g4h2h3h7h5|Ruy Lopez, Exchange Variation
 e2e4e7e5g1f3b8c6f1b5a7a6b5c6d7c6e1g1d8d6|Ruy Lopez, Exchange Variation
 e2e4e7e5g1f3b8c6f1b5a7a6b5c6d7c6e1g1f7f6|Ruy Lopez, Exchange Variation
 e2e4e7e5g1f3b8c6f1b5a7a6b5c6d7c6e1g1f8d6|Ruy Lopez, Exchange Variation
@@ -1907,35 +2536,86 @@ e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8e7|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4g7g6|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4b7b5a4b3f8c5|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4b7b5a4b3c6a5|Ruy Lopez, Morphy Defense
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4b7b5a4b3c6a5b3f7|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4f7f5|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4f7f5e4f5|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4d7d6|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4d7d6b1c3|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4d7d6c2c4|Ruy Lopez, Morphy Defense
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4b7b5a4b3d7d6d2d4c6d4f3d4e5d4d1d4c7c5|Ruy Lopez, Noah's Ark Trap
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4d7d6e1g1|Ruy Lopez, Morphy Defense
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4d7d6a4c6b7c6d2d4|Ruy Lopez, Morphy Defense
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4d7d6a4c6b7c6d2d4f7f6|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4d7d6c2c3|Ruy Lopez, Morphy Defense
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4d7d6c2c3f7f5e4f5c8f5e1g1|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4d7d6c2c3f7f5|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4d7d6c2c3c8d7|Ruy Lopez, Morphy Defense
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4d7d6c2c3c8d7d2d4g8e7|Ruy Lopez, Morphy Defense
+e2e4e7e5g1f3b8c6f1b5g7g6c2c3a7a6b5a4d7d6d2d4c8d7|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6d2d3|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6a4c6|Ruy Lopez, Morphy Defense
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6d2d3d7d6c2c4|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6c2c3|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6d2d4|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6b1c3|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6d1e2|Ruy Lopez, Morphy Defense
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6d1e2b7b5a4b3f8e7d2d4d7d6c2c3c8g4|Ruy Lopez, Wormald Attack
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1g7g6|Ruy Lopez, Brix Variation
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1d7d5|Ruy Lopez, Central Countergambit
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1|Ruy Lopez, Morphy Defense
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1b7b5a4b3d7d6|Ruy Lopez, Morphy Defense
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1b7b5a4b3c8b7|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8c5|Ruy Lopez, Morphy Defense
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1b7b5a4b3f8c5|Ruy Lopez, Morphy Defense
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1b7b5a4b3f8e7a2a4|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1d7d6|Ruy Lopez, Morphy Defense
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1d7d6a4c6b7c6d2d4f6e4|Ruy Lopez, Morphy Defense
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1d7d6a4c6b7c6d2d4c8g4|Ruy Lopez, Steinitz Defense Deferred
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f6e4d1e2|Ruy Lopez, Morphy Defense
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f6e4|Ruy Lopez, Open
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f6e4d2d4|Ruy Lopez, Open
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f6e4d2d4b7b5a4b3|Ruy Lopez, Open
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f6e4d2d4b7b5a4b3d7d5d4e5|Ruy Lopez, Open
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f6e4d2d4b7b5f3e5|Ruy Lopez, Open
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f6e4d2d4b7b5a4b3d7d5c2c4|Ruy Lopez, Open
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f6e4b1c3|Ruy Lopez, Open
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f6e4d2d4b7b5a4b3d7d5d4e5c8e6|Ruy Lopez, Open
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f6e4d2d4b7b5d4d5|Ruy Lopez, Open
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f6e4d2d4e5d4|Ruy Lopez, Open
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f6e4d2d4b7b5a4b3d7d5a2a4c6d4|Ruy Lopez, Open
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f6e4f1e1d7d5|Ruy Lopez, Open
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f6e4d2d4b7b5a4b3d7d5d4e5c6e7|Ruy Lopez, Open
 e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7|Ruy Lopez, Closed
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7d2d4e5d4e4e5f6e4c2c3|Ruy Lopez, Closed
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7d2d4|Ruy Lopez, Closed
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7d2d4e5d4e4e5f6e4c2c3d4c3|Ruy Lopez, Closed
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7d2d3|Ruy Lopez, Closed
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7b1c3|Ruy Lopez, Closed
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7a4c6|Ruy Lopez, Closed
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7d1e2|Ruy Lopez, Closed
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7d1e2b7b5a4b3e8g8|Ruy Lopez, Closed
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7d1e2b7b5a4b3d7d6|Ruy Lopez, Closed
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7f1e1d7d6|Ruy Lopez, Closed
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7f1e1b7b5a4b3|Ruy Lopez, Closed
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7f1e1b7b5a4b3e8g8|Ruy Lopez, Closed
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7f1e1b7b5a4b3e8g8a2a4|Ruy Lopez, Closed
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7f1e1b7b5a4b3d7d6d2d4|Ruy Lopez, Closed
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7f1e1b7b5a4b3c8b7|Ruy Lopez, Closed
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7f1e1b7b5a4b3e8g8c2c3d7d5|Ruy Lopez, Marshall Attack
+e2e4e7e5g1f3b8c6f1b5a7a6b5a4g8f6e1g1f8e7f1e1b7b5a4b3d7d6c2c3e8g8|Ruy Lopez, Closed
 d2d4d7d5d1d3|Amazon Attack
 d2d4d7d5e2e4|Blackmar-Diemer Gambit
 d2d4d7d5e2e4d5e4b1c3g8f6|Blackmar-Diemer Gambit
 d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3|Blackmar-Diemer Gambit Accepted
 d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3g7g6|Blackmar-Diemer Gambit Accepted, Bogoljubow Defense
+d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3g7g6f1c4f8g7e1g1e8g8g1h1|Blackmar-Diemer Gambit Accepted, Bogoljubow Defense
+d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3g7g6f1c4f8g7h2h4|Blackmar-Diemer Gambit Accepted, Bogoljubow Defense
+d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3g7g6f1c4f8g7f3e5|Blackmar-Diemer Gambit Accepted, Bogoljubow Defense
+d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3g7g6f1c4f8g7e1g1e8g8d1e1|Blackmar-Diemer Gambit Accepted, Bogoljubow Defense
 d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3e7e6|Blackmar-Diemer Gambit Accepted, Euwe Defense
+d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3e7e6f1d3|Blackmar-Diemer Gambit Accepted, Euwe Defense
 d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3c8f5|Blackmar-Diemer Gambit Accepted, Gunderam Defense
+d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3c8f5f3e5e7e6g2g4f5e4|Blackmar-Diemer Gambit Accepted, Gunderam Defense
 d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3d8d6|Blackmar-Diemer Gambit Accepted, Holwell Defense
 d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3c7c5|Blackmar-Diemer Gambit Accepted, Kaulich Defense
 d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3b8c6|Blackmar-Diemer Gambit Accepted, Pietrowsky Defense
@@ -1943,6 +2623,9 @@ d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3b7b6|Blackmar-Diemer Gambit Accepted, Ritter
 d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3d1f3|Blackmar-Diemer Gambit Accepted, Ryder Gambit
 d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3b8d7|Blackmar-Diemer Gambit Accepted, Schlutter Defense
 d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3c8g4|Blackmar-Diemer Gambit Accepted, Teichmann Defense
+d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3c8g4h2h3g4f3d1f3c7c6f3f2|Blackmar-Diemer Gambit Accepted, Teichmann Defense
+d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3c8g4h2h3g4f3d1f3c7c6c1e3|Blackmar-Diemer Gambit Accepted, Teichmann Defense
+d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3c8g4h2h3g4f3d1f3c7c6g2g4|Blackmar-Diemer Gambit Accepted, Teichmann Defense
 d2d4d7d5e2e4d5e4b1c3g8f6f2f3e4f3g1f3c7c6|Blackmar-Diemer Gambit Accepted, Ziegler Defense
 d2d4d7d5e2e4d5e4b1c3g8f6f2f3c7c5|Blackmar-Diemer Gambit Declined, Brombacher Countergambit
 d2d4d7d5e2e4d5e4b1c3g8f6f2f3e7e5|Blackmar-Diemer Gambit Declined, Elbert Countergambit
@@ -1968,6 +2651,7 @@ d2d4d7d5e2e4d5e4b1c3c7c5|Blackmar-Diemer Gambit, Reversed Albin Countergambit
 d2d4d7d5e2e4d5e4b1c3c8f5|Blackmar-Diemer Gambit, Zeller Defense
 d2d4d7d5e2e4d5e4b1c3c8f5f2f3g8f6f1c4|Blackmar-Diemer Gambit, Zeller Defense
 d2d4d7d5e2e4d5e4b1c3g8f6c1g5|Blackmar-Diemer Gambit, von Popiel Gambit
+d2d4d7d5e2e4d5e4b1c3g8f6c1g5c8f5g5f6e7f6g2g4f5g6d1e2f8b4e2b5|Blackmar-Diemer Gambit, von Popiel Gambit
 d2d4d7d5|Queen's Pawn Game
 d2d4d7d5e2e3|Queen's Pawn Game
 d2d4d7d5e2e3g8f6|Queen's Pawn Game
@@ -1997,6 +2681,7 @@ d2d4d7d5b1c3e7e6c1f4|Rapport-Jobava System, with e6
 d2d4g8f6b1c3d7d5c1g5|Richter-Veresov Attack
 d2d4g8f6b1c3d7d5c1g5c8f5|Richter-Veresov Attack
 d2d4g8f6b1c3d7d5c1g5f6e4|Richter-Veresov Attack, Boyce Defense
+d2d4g8f6b1c3d7d5c1g5c7c5g5f6g7f6e2e4d5e4d4d5|Richter-Veresov Attack, Malich Gambit
 d2d4g8f6b1c3d7d5c1g5c8f5f2f3|Richter-Veresov Attack, Richter Variation
 d2d4g8f6b1c3d7d5c1g5b8d7g1f3|Richter-Veresov Attack, Two Knights System
 d2d4g8f6b1c3d7d5c1g5b8d7g1f3g7g6|Richter-Veresov Attack, Two Knights System
@@ -2011,6 +2696,7 @@ d2d4d7d5g1f3c7c6c1g5h7h6g5h4d8b6|Queen's Pawn Game, Levitsky Attack
 d2d4d7d5g1f3g8f6c1f4|Queen's Pawn Game, London System
 d2d4d7d5g1f3g8f6c1f4c7c5e2e3|Queen's Pawn Game, London System
 d2d4d7d5g1f3g8f6c1f4c7c5e2e3b8c6b1d2|Queen's Pawn Game, London System
+d2d4d7d5g1f3g8f6c1f4c7c5e2e3b8c6b1d2e7e6c2c3|Queen's Pawn Game, London System
 d2d4g7g6g1f3f8g7c1f4c7c5c2c3c5d4c3d4d8a5|Queen's Pawn Game, London System
 d2d4d7d5g1f3e7e6c1f4|Queen's Pawn Game, London System
 d2d4d7d5g1f3e7e6c1f4g8f6|Queen's Pawn Game, London System
@@ -2022,9 +2708,15 @@ d2d4d7d5g1f3g8f6c2c4b7b5|Queen's Pawn Game, Zilbermints Countergambit
 d2d4d7d5g1f3|Queen's Pawn Game, Zukertort Variation
 d2d4d7d5g1f3g8f6c1g5|Queen's Pawn Game, Torre Attack
 d2d4d7d5g1f3g8f6c1g5e7e6e2e3c7c5b1d2|Queen's Pawn Game, Torre Attack
+d2d4d7d5g1f3g8f6c1g5e7e6e2e3c7c5b1d2b8c6c2c3|Queen's Pawn Game, Torre Attack
 d2d4d7d5g1f3g8f6c1g5e7e6e2e3c7c5c2c3b8d7|Queen's Pawn Game, Torre Attack
+d2d4d7d5g1f3g8f6c1g5e7e6e2e3c7c5c2c3b8d7b1d2|Queen's Pawn Game, Torre Attack
+d2d4d7d5g1f3g8f6c1g5e7e6e2e3c7c5c2c3b8d7b1d2f8d6|Queen's Pawn Game, Torre Attack
+d2d4d7d5g1f3g8f6c1g5e7e6e2e3c7c5c2c3b8d7b1d2f8e7|Queen's Pawn Game, Torre Attack
 d2d4d7d5g1f3g8f6c1g5e7e6e2e3c7c5c2c3b8c6|Queen's Pawn Game, Torre Attack
+d2d4d7d5g1f3g8f6c1g5e7e6e2e3c7c5c2c3b8c6f1d3|Queen's Pawn Game, Torre Attack
 d2d4d7d5g1f3g8f6c1g5e7e6e2e3b8d7f1d3|Queen's Pawn Game, Torre Attack
+d2d4d7d5g1f3g8f6c1g5e7e6b1d2f8e7c2c3b8d7e2e3|Queen's Pawn Game, Torre Attack
 d2d4d7d5g1f3g8f6c1g5f6e4|Queen's Pawn Game, Torre Attack
 d2d4d7d5g1f3g8f6c1g5g7g6|Queen's Pawn Game, Torre Attack
 d2d4d7d5g1f3g8f6c1g5g7g6e2e3|Queen's Pawn Game, Torre Attack
@@ -2035,9 +2727,17 @@ d2d4d7d5g1f3g8f6e2e3e7e6|Queen's Pawn Game, Colle System
 d2d4d7d5g1f3g8f6e2e3e7e6f1d3|Queen's Pawn Game, Colle System
 d2d4d7d5g1f3g8f6e2e3e7e6b2b3|Queen's Pawn Game, Colle System
 d2d4d7d5g1f3g8f6e2e3e7e6b2b3c7c5c1b2b8c6|Queen's Pawn Game, Colle System
+d2d4d7d5g1f3g8f6e2e3e7e6b2b3c7c5c1b2b8c6f1d3|Queen's Pawn Game, Colle System
+d2d4d7d5g1f3g8f6e2e3e7e6b2b3c7c5c1b2b8c6b1d2|Queen's Pawn Game, Colle System
+d2d4g8f6g1f3e7e6e2e3b7b6f1d3c8b7e1g1c7c5b2b3f8e7c1b2e8g8b1d2d7d5|Queen's Pawn Game, Colle System
 d2d4g8f6g1f3e7e6e2e3c7c5f1d3d7d5c2c3|Queen's Pawn Game, Colle System
 d2d4d7d5g1f3c7c5e2e3g8f6b1d2e7e6b2b3|Queen's Pawn Game, Zukertort Variation
 d2d4g8f6g1f3e7e6e2e3c7c5f1d3d7d5b2b3|Rubinstein Opening
+d2d4g8f6g1f3e7e6e2e3c7c5f1d3d7d5b2b3b8c6e1g1f8d6c1b2e8g8|Rubinstein Opening, Bogoljubow Defense
+d2d4g8f6g1f3e7e6e2e3c7c5f1d3d7d5b2b3b8c6e1g1f8e7c1b2e8g8|Rubinstein Opening, Classical Defense
+d2d4d7d5g1f3g8f6e2e3e7e6f1d3f8d6e1g1e8g8b2b3b8d7c1b2|Rubinstein Opening, Semi-Slav Defense
+d2d4d7d5g1f3g8f6e2e3e7e6f1d3f8d6e1g1e8g8b2b3b8d7c1b2c7c6|Rubinstein Opening, Semi-Slav Defense
+d2d4d7d5g1f3g8f6e2e3e7e6f1d3f8d6e1g1e8g8b2b3b8d7c1b2c7c6b1d2|Rubinstein Opening, Semi-Slav Defense
 d2d4d7d5c2c4|Queen's Gambit
 d2d4d7d5c2c4c7c5d4c5d5d4|Queen's Gambit Declined, Austrian Attack
 d2d4d7d5c2c4c7c5|Queen's Gambit Declined, Austrian Defense
@@ -2057,6 +2757,7 @@ d2d4d7d5c2c4b8c6b1c3d5c4|Queen's Gambit Declined, Chigorin Defense
 d2d4d7d5c2c4b8c6b1c3e7e6g1f3g8f6|Queen's Gambit Declined, Chigorin Defense
 d2d4d7d5c2c4b8c6b1c3e7e6g1f3g8f6a2a3|Queen's Gambit Declined, Chigorin Defense
 d2d4d7d5c2c4b8c6c4d5d8d5|Queen's Gambit Declined, Chigorin Defense
+d2d4d7d5c2c4b8c6c4d5d8d5e2e3e7e5b1c3f8b4c1d2b4c3d2c3e5d4g1e2|Queen's Gambit Declined, Chigorin Defense
 d2d4d7d5c2c4b8c6b1c3d5c4g1f3|Queen's Gambit Declined, Chigorin Defense
 d2d4d7d5c2c4b8c6g1f3e7e5|Queen's Gambit Declined, Chigorin Defense
 d2d4d7d5c2c4b8c6g1f3c8g4|Queen's Gambit Declined, Chigorin Defense
@@ -2066,6 +2767,7 @@ d2d4d7d5c2c4b8c6b1c3e7e5|Queen's Gambit Declined, Chigorin Defense
 d2d4d7d5c2c4e7e5|Queen's Gambit Declined, Albin Countergambit
 d2d4d7d5c2c4e7e5d4e5d5d4g1f3b8c6b1d2d8e7|Queen's Gambit Declined, Albin Countergambit
 d2d4d7d5c2c4e7e5d4e5d5d4g1f3b8c6b1d2f7f6|Queen's Gambit Declined, Albin Countergambit
+d2d4d7d5c2c4e7e5d4e5d5d4g1f3b8c6b1d2c8g4h2h3g4f3d2f3f8b4c1d2d8e7|Queen's Gambit Declined, Albin Countergambit
 d2d4d7d5c2c4e7e5d4e5d5d4e2e3f8b4c1d2d4e3|Queen's Gambit Declined, Albin Countergambit
 d2d4d7d5c2c4e7e5d4e5d5d4g1f3b8c6b1d2|Queen's Gambit Declined, Albin Countergambit
 d2d4d7d5c2c4e7e5d4e5d5d4g1f3|Queen's Gambit Declined, Albin Countergambit
@@ -2088,16 +2790,24 @@ d2d4d7d5c2c4c7c6g1f3g8f6c1g5|Slav Defense, Bonet Gambit
 d2d4d7d5c2c4c7c6g1f3g8f6b1d2|Slav Defense, Breyer Variation
 d2d4d7d5c2c4c7c6g1f3|Slav Defense, Modern Line
 d2d4d7d5c2c4c7c6g1f3g8f6g2g3d5c4f1g2g7g6|Slav Defense, Modern Line
+d2d4d7d5c2c4c7c6g1f3g8f6g2g3c8g4f1g2e7e6e1g1|Slav Defense, Modern Line
+d2d4d7d5g1f3g8f6g2g3c7c6f1g2c8g4e1g1b8d7c2c4|Slav Defense, Modern Line
 d2d4d7d5c2c4c7c6g1f3g8f6e2e3|Slav Defense, Quiet Variation
 d2d4d7d5c2c4c7c6g1f3g8f6e2e3c8g4|Slav Defense, Quiet Variation
+d2d4d7d5c2c4c7c6g1f3g8f6e2e3c8f5c4d5c6d5b1c3e7e6f3e5f6d7|Slav Defense, Quiet Variation
+d2d4d7d5c2c4c7c6g1f3g8f6e2e3c8f5c4d5c6d5d1b3d8c8c1d2e7e6b1a3|Slav Defense, Quiet Variation
 d2d4d7d5c2c4c7c6g1f3g8f6e2e3c8f5|Slav Defense, Quiet Variation
 d2d4d7d5c2c4c7c6g1f3g8f6e2e3c8f5b1c3e7e6|Slav Defense, Quiet Variation
 d2d4d7d5c2c4c7c6g1f3g8f6c4d5c6d5|Slav Defense, Exchange Variation
+d2d4d7d5c2c4c7c6g1f3g8f6e2e3c8f5c4d5c6d5b1c3|Slav Defense, Exchange Variation
+d2d4d7d5c2c4c7c6c4d5c6d5b1c3g8f6g1f3b8c6c1f4c8f5|Slav Defense, Exchange Variation
+d2d4d7d5c2c4c7c6g1f3g8f6c4d5c6d5b1c3b8c6c1f4c8f5e2e3e7e6d1b3f8b4|Slav Defense, Exchange Variation
 d2d4d7d5c2c4c7c6g1f3g8f6b1c3d5c4e2e3|Slav Defense, Alekhine Variation
 d2d4d7d5c2c4c7c6g1f3g8f6b1c3a7a6|Slav Defense, Chebanenko Variation
 d2d4d7d5c2c4c7c6g1f3g8f6b1c3a7a6e2e3c8f5|Slav Defense, Chebanenko Variation
 d2d4d7d5c2c4c7c6g1f3g8f6b1c3a7a6c4c5|Slav Defense, Chebanenko Variation
 d2d4d7d5c2c4c7c6g1f3g8f6b1c3d5c4e2e4|Slav Defense, Geller Gambit
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3d5c4e2e4b7b5e4e5|Slav Defense, Geller Gambit
 d2d4d7d5c2c4c7c6g1f3g8f6b1c3g7g6|Slav Defense, Schlechter Variation
 d2d4d7d5c2c4c7c6g1f3g8f6b1c3d8b6|Slav Defense, Süchting Variation
 d2d4d7d5c2c4c7c6g1f3g8f6b1c3|Slav Defense, Three Knights Variation
@@ -2107,6 +2817,15 @@ d2d4d7d5c2c4c7c6g1f3g8f6b1c3d5c4a2a4b8a6|Slav Defense, Smyslov Variation
 d2d4d7d5c2c4c7c6g1f3g8f6b1c3d5c4a2a4e7e6|Slav Defense, Soultanbeieff Variation
 d2d4d7d5c2c4c7c6g1f3g8f6b1c3d5c4a2a4c8g4|Slav Defense, Steiner Variation
 d2d4d7d5c2c4c7c6g1f3g8f6b1c3d5c4a2a4c8f5|Slav Defense, Czech Variation
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3d5c4a2a4c8f5f3h4|Slav Defense, Czech Variation
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3d5c4a2a4c8f5f3e5b8d7e5c4d8c7g2g3e7e5|Slav Defense, Czech Variation
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3d5c4a2a4c8f5f3e5|Slav Defense, Czech Variation
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3d5c4a2a4c8f5f3e5b8a6e2e4|Slav Defense, Czech Variation
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3d5c4a2a4c8f5f3e5e7e6|Slav Defense, Czech Variation
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3d5c4a2a4c8f5f3e5e7e6f2f3f8b4e2e4|Slav Defense, Czech Variation
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3d5c4a2a4c8f5e2e3|Slav Defense, Czech Variation
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3d5c4a2a4c8f5e2e3b8a6|Slav Defense, Czech Variation
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3d5c4a2a4c8f5e2e3e7e6f1c4f8b4e1g1|Slav Defense, Czech Variation
 d2d4d7d5c2c4d5c4|Queen's Gambit Accepted
 d2d4d7d5c2c4d5c4d1a4|Queen's Gambit Accepted, Accelerated Mannheim Variation
 d2d4d7d5c2c4d5c4e2e4g8f6|Queen's Gambit Accepted, Central Variation
@@ -2118,6 +2837,10 @@ d2d4d7d5c2c4d5c4e2e4c7c5|Queen's Gambit Accepted, Central Variation
 d2d4d7d5c2c4d5c4e2e4c7c5d4d5b7b5|Queen's Gambit Accepted, Central Variation
 d2d4d7d5c2c4d5c4e2e4c7c5d4d5g8f6b1c3b7b5|Queen's Gambit Accepted, Linares Variation
 d2d4d7d5c2c4d5c4e2e3|Queen's Gambit Accepted, Old Variation
+d2d4d7d5c2c4d5c4e2e3e7e5f1c4e5d4d1b3d8e7a2a3|Queen's Gambit Accepted, Old Variation
+d2d4d7d5c2c4d5c4e2e3e7e5f1c4e5d4d1b3d8e7g1f3|Queen's Gambit Accepted, Old Variation
+d2d4d7d5c2c4d5c4e2e3e7e5f1c4e5d4d1b3d8e7e1f1|Queen's Gambit Accepted, Old Variation
+d2d4d7d5c2c4d5c4e2e3e7e5f1c4e5d4d1b3d8e7b1d2|Queen's Gambit Accepted, Old Variation
 d2d4d7d5c2c4d5c4e2e4|Queen's Gambit Accepted, Saduleto Variation
 d2d4d7d5c2c4d5c4e2e4f7f5|Queen's Gambit Accepted, Schwartz Defense
 d2d4d7d5c2c4d5c4g1f3a7a6e2e4|Queen's Gambit Accepted, Alekhine Defense
@@ -2127,26 +2850,52 @@ d2d4d7d5c2c4d5c4g1f3|Queen's Gambit Accepted, Normal Variation
 d2d4d7d5c2c4d5c4g1f3e7e6|Queen's Gambit Accepted, Rosenthal Variation
 d2d4d7d5c2c4d5c4g1f3b7b5|Queen's Gambit Accepted, Slav Gambit
 d2d4d7d5c2c4d5c4g1f3a7a6|Queen's Gambit Accepted, Alekhine Defense
+d2d4d7d5c2c4d5c4g1f3a7a6e2e3c8g4f1c4e7e6d4d5|Queen's Gambit Accepted, Alekhine Defense
 d2d4d7d5c2c4d5c4g1f3a7a6e2e3b7b5|Queen's Gambit Accepted, Alekhine Defense
 d2d4d7d5c2c4d5c4g1f3g8f6|Queen's Gambit Accepted
 d2d4d7d5c2c4d5c4g1f3g8f6d1a4|Queen's Gambit Accepted, Mannheim Variation
 d2d4d7d5c2c4d5c4g1f3g8f6d1a4c7c6a4c4|Queen's Gambit Accepted, Mannheim Variation
+d2d4d7d5c2c4d5c4g1f3g8f6d1a4c7c6a4c4e7e6c4c2|Queen's Gambit Accepted, Mannheim Variation
 d2d4d7d5c2c4e7e6g1f3g8f6b1c3d5c4e2e4|Queen's Gambit Accepted
 d2d4d7d5c2c4e7e6g1f3g8f6b1c3d5c4c1g5|Queen's Gambit Accepted
 d2d4d7d5c2c4d5c4g1f3g8f6b1c3a7a6e2e4|Queen's Gambit Accepted, Bogoljubow Defense
+d2d4d7d5c2c4d5c4g1f3g8f6b1c3c7c5d4d5e7e6e2e4e6d5e4e5|Queen's Gambit Accepted, Gunsberg Defense
 d2d4d7d5c2c4d5c4g1f3g8f6b1c3|Queen's Gambit Accepted, Showalter Variation
 d2d4d7d5c2c4d5c4g1f3g8f6e2e3c8g4|Queen's Gambit Accepted, Janowski-Larsen Variation
 d2d4d7d5c2c4d5c4g1f3g8f6e2e3|Queen's Gambit Accepted, Normal Variation
 d2d4d7d5c2c4d5c4g1f3g8f6e2e3g7g6|Queen's Gambit Accepted, Smyslov Variation
 d2d4d7d5c2c4d5c4g1f3g8f6e2e3c8e6|Queen's Gambit Accepted, Winawer Defense
 d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4c7c5|Queen's Gambit Accepted, Classical Defense
+d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4c7c5e1g1|Queen's Gambit Accepted, Classical Defense
+d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4c7c5e1g1b8c6|Queen's Gambit Accepted, Classical Defense
+d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4c7c5e1g1c5d4|Queen's Gambit Accepted, Classical Defense
+d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4a7a6b1c3b7b5|Queen's Gambit Accepted, Normal Variation
+d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4a7a6b1c3b7b5c4b3c8b7e1g1|Queen's Gambit Accepted, Normal Variation
 d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6|Queen's Gambit Accepted, Normal Variation
+d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4f8e7e1g1a7a6|Queen's Gambit Accepted, Normal Variation
+d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4f8e7e1g1e8g8|Queen's Gambit Accepted, Normal Variation
+d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4f8e7e1g1e8g8b1c3|Queen's Gambit Accepted, Normal Variation
+d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4c7c5e1g1a7a6|Queen's Gambit Accepted, Classical Defense
+d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4c7c5e1g1a7a6b1c3|Queen's Gambit Accepted, Classical Defense
+d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4a7a6b1c3b7b5c4b3c8b7e1g1c7c5|Queen's Gambit Accepted, Classical Defense
+d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4c7c5e1g1a7a6a2a4|Queen's Gambit Accepted, Classical Defense
+d2d4d7d5c2c4d5c4g1f3e7e6e2e3g8f6f1c4f8e7e1g1e8g8b1c3a7a6a2a4c7c5|Queen's Gambit Accepted, Classical Defense
+d2d4d7d5c2c4d5c4e2e3g8f6f1c4e7e6g1f3c7c5e1g1a7a6e3e4|Queen's Gambit Accepted, Classical Defense
+d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4c7c5e1g1a7a6d4c5f8c5|Queen's Gambit Accepted, Furman Variation
+d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4c7c5e1g1a7a6d1e2|Queen's Gambit Accepted, Classical Defense
+d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4c7c5e1g1a7a6d1e2b7b5|Queen's Gambit Accepted, Classical Defense
+d2d4d7d5c2c4d5c4g1f3g8f6e2e3e7e6f1c4c7c5e1g1a7a6d1e2b7b5c4b3c8b7|Queen's Gambit Accepted, Classical Defense
 d2d4d7d5c2c4e7e6|Queen's Gambit Declined
+d2d4d7d5c2c4e7e6g1f3c7c6d1c2d5c4c2c4g8f6g2g3|Queen's Gambit Declined
 d2d4g8f6c2c4e7e6g1f3d7d5c1g5h7h6|Queen's Gambit Declined, Capablanca Variation
+d2d4g8f6g1f3e7e6c2c4d7d5c1g5c7c6b1d2b8d7e2e3|Queen's Gambit Declined, Capablanca Variation
+d2d4d7d5c2c4c7c6g1f3g8f6e2e3e7e6b1d2b8d7f1d3c6c5|Queen's Gambit Declined, Semmering Variation
 d2d4d7d5c2c4e7e6g1f3g8f6e2e3c7c6b1d2g7g6|Queen's Gambit Declined, Spielmann Variation
+d2d4d7d5c2c4c7c6g1f3g8f6e2e3e7e6b1d2f6e4f1d3f7f5|Queen's Gambit Declined, Stonewall Variation
 d2d4d7d5c2c4e7e6g1f3c7c5|Queen's Gambit Declined, Tarrasch Defense
 d2d4d7d5c2c4e7e6g1f3c7c5c4d5e6d5c1g5|Queen's Gambit Declined, Tarrasch Defense
 d2d4g8f6c2c4e7e6g1f3d7d5c1g5|Queen's Gambit Declined, Traditional Variation
+d2d4g8f6c2c4e7e6g1f3d7d5c1g5d5c4d1a4c7c6a4c4|Queen's Gambit Declined, Traditional Variation
 d2d4g8f6c2c4e7e6g1f3d7d5c1g5f8b4|Queen's Gambit Declined, Vienna Variation
 d2d4d7d5c2c4c7c6g1f3g8f6e2e3e7e6b1d2|Semi-Slav Defense, Quiet Variation
 d2d4d7d5c2c4c7c6g1f3g8f6e2e3e7e6b1d2b8d7|Semi-Slav Defense, Quiet Variation
@@ -2155,79 +2904,251 @@ d2d4d7d5c2c4e7e6b1c3f8e7|Queen's Gambit Declined, Charousek Variation
 d2d4d7d5c2c4e7e6b1c3f8e7e2e4d5e4f2f3|Queen's Gambit Declined, Charousek Variation
 d2d4d7d5c2c4e7e6b1c3a7a6|Queen's Gambit Declined, Janowski Variation
 d2d4d7d5c2c4e7e6b1c3|Queen's Gambit Declined, Queen's Knight Variation
+d2d4d7d5c2c4e7e6b1c3c7c6g1f3d5c4a2a4f8b4e2e3b7b5c1d2a7a5|Queen's Gambit Declined, Semi-Slav
+d2d4d7d5c2c4e7e6g1f3c7c6b1c3d5c4a2a4f8b4e2e3b7b5c1d2d8b6|Queen's Gambit Declined, Semi-Slav
+d2d4d7d5c2c4e7e6b1c3c7c6g1f3d5c4e2e3b7b5a2a4f8b4c1d2d8e7|Queen's Gambit Declined, Semi-Slav
 d2d4d7d5c2c4e7e6b1c3c7c6|Semi-Slav Defense, Accelerated Move Order
 d2d4d7d5c2c4e7e6b1c3c7c6e2e3f7f5|Semi-Slav Defense, Anti-Noteboom
 d2d4d7d5c2c4e7e6b1c3c7c6e2e3f7f5g2g4|Semi-Slav Defense, Anti-Noteboom
 d2d4d7d5c2c4e7e6b1c3c7c6e2e4d5e4f2f3|Semi-Slav Defense, Gunderam Gambit
 d2d4d7d5c2c4e7e6b1c3c7c6e2e4|Semi-Slav Defense, Marshall Gambit
+d2d4d7d5c2c4e7e6b1c3c7c6e2e4d5e4c3e4f8b4e4c3|Semi-Slav Defense, Marshall Gambit
+d2d4d7d5c2c4e7e6b1c3c7c6e2e4d5e4c3e4f8b4c1d2|Semi-Slav Defense, Marshall Gambit
 d2d4d7d5c2c4e7e6b1c3c7c6g1f3d5c4|Semi-Slav Defense, Noteboom Variation
+d2d4d7d5c2c4e7e6b1c3c7c6g1f3d5c4a2a4f8b4e2e3b4c3b2c3b7b5a4b5c6b5|Semi-Slav Defense, Noteboom Variation
 d2d4d7d5c2c4e7e6b1c3c7c6g1f3d5c4g2g3|Semi-Slav Defense, Noteboom Variation
 d2d4d7d5c2c4e7e6b1c3c7c6g1f3d5c4c1g5|Semi-Slav Defense, Noteboom Variation
 d2d4d7d5c2c4e7e6b1c3c7c6g1f3d5c4c1g5f7f6|Semi-Slav Defense, Noteboom Variation
 d2d4d7d5c2c4e7e6b1c3c7c5c4d5e6d5|Queen's Gambit Declined, Tarrasch Defense
+d2d4d7d5c2c4e7e6b1c3c7c5c4d5e6d5g1f3b8c6c1g5f8e7|Queen's Gambit Declined, Tarrasch Defense
+d2d4d7d5c2c4e7e6b1c3c7c5c4d5e6d5g1f3b8c6c1g5f8e7g5e7g8e7|Queen's Gambit Declined, Tarrasch Defense
+d2d4g8f6c2c4e7e6g1f3d7d5e2e3c7c5c4d5e6d5b1c3a7a6f1e2b8c6|Queen's Gambit Declined, Tarrasch Defense
 d2d4d7d5c2c4e7e6b1c3c7c5|Tarrasch Defense
+d2d4d7d5c2c4e7e6b1c3c7c5c4d5e6d5g1f3b8c6d4c5d5d4c3a4b7b5|Tarrasch Defense, Grünfeld Gambit
 d2d4d7d5c2c4e7e6b1c3c7c5c4d5e6d5e2e4|Tarrasch Defense, Marshall Gambit
 d2d4d7d5c2c4e7e6b1c3c7c5c4d5c5d4|Tarrasch Defense, Schara Gambit
 d2d4d7d5c2c4e7e6b1c3c7c5e2e3g8f6g1f3b8c6|Tarrasch Defense, Symmetrical Variation
+c2c4c7c5g1f3b8c6b1c3g8f6e2e3e7e6d2d4d7d5c4d5e6d5|Tarrasch Defense, Symmetrical Variation
+d2d4d7d5c2c4e7e6b1c3c7c5c4d5e6d5d4c5d5d4c3a4b7b5|Tarrasch Defense, Tarrasch Gambit
 d2d4d7d5c2c4e7e6b1c3c7c5c4d5e6d5g1f3|Tarrasch Defense, Two Knights Variation
+d2d4d7d5c2c4e7e6b1c3c7c5c4d5c5d4d1d4b8c6d4d1e6d5d1d5c8e6|Tarrasch Defense, von Hennig Gambit
+d2d4d7d5c2c4e7e6b1c3c7c5c4d5e6d5g1f3b8c6g2g3g8f6f1g2c5d4f3d4f8c5|Tarrasch Defense, Dubov Tarrasch
+d2d4d7d5c2c4e7e6b1c3c7c5c4d5e6d5g1f3b8c6g2g3g8f6|Tarrasch Defense, Prague Variation
+d2d4d7d5c2c4e7e6b1c3c7c5c4d5e6d5g1f3b8c6g2g3|Tarrasch Defense, Rubinstein System
+d2d4d7d5c2c4e7e6b1c3c7c5c4d5e6d5g1f3b8c6g2g3c5c4|Tarrasch Defense, Swedish Variation
+d2d4d7d5c2c4e7e6b1c3c7c5c4d5e6d5g1f3b8c6g2g3c5c4e2e4|Tarrasch Defense, Swedish Variation
+d2d4d7d5c2c4e7e6b1c3c7c5c4d5e6d5g1f3b8c6g2g3g8f6f1g2c8g4|Tarrasch Defense, Wagner Variation
+d2d4d7d5c2c4e7e6b1c3c7c5c4d5e6d5g1f3b8c6g2g3g8f6f1g2f8e7e1g1e8g8|Tarrasch Defense, Classical Variation
+d2d4d7d5c2c4e7e6b1c3c7c5c4d5e6d5g1f3b8c6g2g3g8f6f1g2f8e7|Tarrasch Defense, Prague Variation
 d2d4g8f6c2c4e7e6b1c3d7d5c4d5|Queen's Gambit Declined, Exchange Variation
+d2d4g8f6c2c4e7e6g1f3d7d5e2e3b7b6b1c3f8d6c4d5e6d5|Queen's Gambit Declined, Exchange Variation
+d2d4d7d5c2c4e7e6b1c3g8f6e2e3f8e7c4d5e6d5f1d3e8g8g1f3c7c6|Queen's Gambit Declined, Exchange Variation
+d2d4d7d5c2c4e7e6g1f3g8f6b1c3b8c6c4d5e6d5c1g5f8e7e2e3|Queen's Gambit Declined, Exchange Variation
+d2d4g8f6c2c4e7e6b1c3d7d5c4d5e6d5c1g5f8e7e2e3h7h6g5h4c8g4|Queen's Gambit Declined, Exchange Variation
 d2d4g8f6c2c4e7e6b1c3d7d5c4d5e6d5c1g5|Queen's Gambit Declined, Exchange Variation
 d2d4g8f6c2c4e7e6b1c3d7d5c4d5e6d5c1g5c7c6|Queen's Gambit Declined, Exchange Variation
+d2d4g8f6c2c4e7e6b1c3d7d5c4d5e6d5c1g5c7c6e2e3f8e7|Queen's Gambit Declined, Exchange Variation
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3b8d7c4d5e6d5c1g5c7c6e2e3f8e7|Queen's Gambit Declined, Exchange Variation
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3b8d7c4d5e6d5c1f4|Queen's Gambit Declined, Exchange Variation
 d2d4d7d5c2c4e7e6b1c3g8f6c1f4|Queen's Gambit Declined, Harrwitz Attack
 d2d4d7d5c2c4e7e6b1c3g8f6|Queen's Gambit Declined, Normal Defense
+d2d4g8f6c2c4e7e6b1c3d7d5c4d5e6d5c1g5c7c6d1c2|Queen's Gambit Declined, Exchange Variation
+d2d4g8f6c2c4e7e6b1c3d7d5c4d5e6d5c1g5c7c6d1c2f8e7e2e3b8d7f1d3|Queen's Gambit Declined, Exchange Variation
+d2d4g8f6c2c4e7e6b1c3d7d5c4d5e6d5c1g5c7c6d1c2f8e7e2e3e8g8f1d3|Queen's Gambit Declined, Exchange Variation
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3b8d7c4d5e6d5c1g5c7c6e2e3f8e7d1c2|Queen's Gambit Declined, Exchange Variation
 d2d4g8f6c2c4e7e6g1f3d7d5b1c3b8d7|Queen's Gambit Declined, Barmen Variation
 d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1f4|Queen's Gambit Declined, Harrwitz Attack
+d2d4d7d5c2c4e7e6b1c3f8e7g1f3g8f6c1f4e8g8e2e3b7b6|Queen's Gambit Declined, Harrwitz Attack
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1f4e8g8e2e3c7c5d4c5e7c5|Queen's Gambit Declined, Harrwitz Attack
+d2d4d7d5c2c4e7e6b1c3g8f6g1f3f8e7c1f4e8g8e2e3c7c6|Queen's Gambit Declined, Harrwitz Attack
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1f4e8g8e2e3b8d7|Queen's Gambit Declined, Harrwitz Attack
+d2d4g8f6c2c4e7e6b1c3d7d5g1f3f8e7c1f4e8g8e2e3b8d7c4c5|Queen's Gambit Declined, Harrwitz Attack
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3b8d7c1g5h7h6g5h4d5c4|Queen's Gambit Declined, Knight Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5e8g8d1c2|Queen's Gambit Declined, Miles Variation
 d2d4g8f6c2c4e7e6g1f3d7d5b1c3|Queen's Gambit Declined, Three Knights Variation
 d2d4d7d5c2c4e7e6b1c3g8f6g1f3f8e7e2e3e8g8|Queen's Gambit Declined, Three Knights Variation
 d2d4g8f6c2c4e7e6g1f3d7d5b1c3d5c4|Queen's Gambit Declined, Three Knights
 d2d4g8f6c2c4e7e6g1f3d7d5b1c3d5c4e2e3|Queen's Gambit Declined, Vienna Variation
 d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8b4|Queen's Gambit Declined, Ragozin Defense
 d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8b4d1a4|Queen's Gambit Declined, Ragozin Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8b4c1g5b8d7e2e3c7c5|Queen's Gambit Declined, Westphalian Variation
 d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8b4c1g5d5c4|Queen's Gambit Declined, Ragozin Defense
 d2d4g8f6c2c4e7e6g1f3d7d5b1c3c7c5|Queen's Gambit Declined, Semi-Tarrasch Defense
+d2d4d7d5c2c4e7e6b1c3g8f6g1f3c7c5e2e3b8c6a2a3c5d4e3d4f8d6|Queen's Gambit Declined, Semi-Tarrasch Defense
 d2d4d7d5c2c4e7e6b1c3g8f6g1f3c7c5c1g5|Queen's Gambit Declined, Semi-Tarrasch Defense
+d2d4d7d5c2c4e7e6b1c3g8f6g1f3c7c5e2e3b8c6f1d3f8d6e1g1e8g8|Queen's Gambit Declined, Semi-Tarrasch Defense
+d2d4d7d5c2c4c7c5g1f3g8f6b1c3e7e6e2e3b8c6f1d3|Queen's Gambit Declined, Semi-Tarrasch Defense
 c2c4c7c5g1f3g8f6b1c3b8c6g2g3d7d5d2d4e7e6|Queen's Gambit Declined, Semi-Tarrasch Defense
 d2d4g8f6c2c4e7e6g1f3d7d5b1c3c7c5c4d5|Queen's Gambit Declined, Semi-Tarrasch Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3c7c5c4d5f6d5g2g3|Queen's Gambit Declined, Semi-Tarrasch Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3c7c5c4d5f6d5g2g3b8c6f1g2|Queen's Gambit Declined, Semi-Tarrasch Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3c7c5c4d5c5d4d1d4e6d5e2e4d5e4d4d8|Queen's Gambit Declined, Semi-Tarrasch Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3c7c5c4d5f6d5e2e4|Queen's Gambit Declined, Semi-Tarrasch Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3c7c5c4d5f6d5e2e4d5c3b2c3|Queen's Gambit Declined, Semi-Tarrasch Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3c7c5c4d5f6d5e2e3|Queen's Gambit Declined, Semi-Tarrasch Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3c7c5c4d5f6d5e2e3b8c6f1d3|Queen's Gambit Declined, Semi-Tarrasch Defense
 d2d4d7d5c2c4c7c6g1f3g8f6b1c3e7e6|Semi-Slav Defense
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3e7e6c1g5h7h6g5h4|Semi-Slav Defense, Anti-Moscow Gambit
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3e7e6c1g5h7h6g5f6d8f6d1b3|Semi-Slav Defense, Hastings Variation
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3e7e6c1g5h7h6g5f6d8f6|Semi-Slav Defense, Moscow Variation
 d2d4d7d5c2c4c7c6g1f3g8f6b1c3e7e6c1g5d5c4|Semi-Slav Defense Accepted
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3e7e6c1g5d5c4e2e4|Semi-Slav Defense, Botvinnik Variation
 d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3a7a6|Semi-Slav Defense, Accelerated Meran Variation
 d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3|Semi-Slav Defense, Main Line
 d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3b8d7|Semi-Slav Defense, Normal Variation
+g1f3d7d5e2e3g8f6c2c4c7c6b1c3e7e6b2b3f8d6c1b2e8g8d2d4b8d7|Semi-Slav Defense, Normal Variation
+d2d4d7d5c2c4e7e6b1c3c7c6g1f3g8f6e2e3b8d7b2b3f8d6c1b2e8g8f1e2|Semi-Slav Defense, Normal Variation
+d2d4d7d5c2c4e7e6b1c3c7c6g1f3g8f6e2e3b8d7f3e5|Semi-Slav Defense, Rubinstein System
+d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3b8d7d1c2|Semi-Slav Defense, Stoltz Variation
+d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3b8d7d1c2b7b6b2b3|Semi-Slav Defense, Stoltz Variation
+d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3b8d7d1c2b7b6b2b3c8b7|Semi-Slav Defense, Stoltz Variation
+d2d4d7d5g1f3g8f6c2c4c7c6e2e3e7e6b1c3b8d7d1c2f8d6b2b3|Semi-Slav Defense, Stoltz Variation
+d2d4d7d5g1f3g8f6c2c4c7c6e2e3e7e6b1c3b8d7d1c2f8d6b2b3e8g8c1b2|Semi-Slav Defense, Stoltz Variation
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3e7e6e2e3b8d7d1c2f8d6e3e4|Semi-Slav Defense, Stoltz Variation
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3e7e6e2e3b8d7d1c2f8d6g2g4|Semi-Slav Defense, Stoltz Variation
+d2d4d7d5g1f3g8f6c2c4c7c6b1c3e7e6e2e3f6e4f1d3f7f5|Semi-Slav Defense, Stonewall Defense
+d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3b8d7f1d3f8e7|Semi-Slav Defense, Bogoljubow Variation
+d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3b8d7f1d3f8d6|Semi-Slav Defense, Chigorin Defense
+d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3b8d7f1d3f8d6d1c2|Semi-Slav Defense, Chigorin Defense
+d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3b8d7b2b3f8d6c1b2e8g8f1d3|Semi-Slav Defense, Chigorin Defense
+d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3b8d7d1c2b7b6b2b3c8b7f1d3|Semi-Slav Defense, Chigorin Defense
+d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3b8d7f1d3|Semi-Slav Defense, Main Line
+d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3b8d7f1d3f8b4|Semi-Slav Defense, Romih Variation
+d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3b8d7f1d3d5c4d3c4b7b5|Semi-Slav Defense, Meran Variation
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3e7e6e2e3b8d7f1d3d5c4d3c4b7b5c4d3b5b4|Semi-Slav Defense, Meran Variation
+d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3b8d7f1d3d5c4d3c4b7b5c4d3c8b7|Semi-Slav Defense, Meran Variation
+d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3b8d7f1d3d5c4d3c4|Semi-Slav Defense, Semi-Meran Variation
+d2d4d7d5c2c4c7c6b1c3g8f6e2e3e7e6g1f3b8d7f1d3d5c4d3c4b7b5c4d3a7a6|Semi-Slav Defense, Meran Variation
 d2d4d7d5c2c4e7e6b1c3g8f6c1g5c7c5|Queen's Gambit Declined, Been-Koomen Variation
 d2d4d7d5c2c4e7e6b1c3g8f6c1g5|Queen's Gambit Declined, Modern Variation
 d2d4d7d5c2c4e7e6b1c3g8f6c1g5c7c5c4d5|Queen's Gambit Declined, Pseudo-Tarrasch Variation
 d2d4d7d5c2c4e7e6b1c3g8f6c1g5c7c5c4d5d8b6|Queen's Gambit Declined, Pseudo-Tarrasch Variation
+d2d4d7d5c2c4e7e6b1c3g8f6c1g5c7c5g1f3c5d4d1d4|Queen's Gambit Declined, Pseudo-Tarrasch Variation
+d2d4d7d5c2c4e7e6b1c3g8f6c1g5c7c5g1f3c5d4f3d4e6e5d4b5a7a6d1a4|Queen's Gambit Declined, Semi-Tarrasch Defense
+d2d4d7d5c2c4e7e6b1c3g8f6c1g5b8d7g1f3c7c6e2e4|Queen's Gambit Declined, Alekhine Variation
+d2d4d7d5c2c4e7e6b1c3g8f6c1g5b8d7e2e3c7c6a2a3|Queen's Gambit Declined, Capablanca Variation
 d2d4d7d5c2c4e7e6b1c3g8f6c1g5b8d7e2e3f8b4|Queen's Gambit Declined, Manhattan Variation
 d2d4d7d5c2c4e7e6b1c3g8f6c1g5b8d7|Queen's Gambit Declined, Modern Variation
 d2d4d7d5c2c4e7e6b1c3g8f6c1g5b8d7e2e3|Queen's Gambit Declined, Modern Variation
 d2d4d7d5c2c4e7e6b1c3g8f6c1g5b8d7e2e3c7c6|Queen's Gambit Declined, Modern Variation
+d2d4d7d5c2c4e7e6b1c3g8f6c1g5b8d7g1f3c7c6a1c1d8a5g5d2|Queen's Gambit Declined, Rochlin Variation
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3e7e6c1g5b8d7e2e3|Queen's Gambit Declined
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3e7e6c1g5b8d7e2e3d8a5|Queen's Gambit Declined, Cambridge Springs Defense
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3e7e6c1g5b8d7e2e3d8a5c4d5|Queen's Gambit Declined, Cambridge Springs Defense
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3e7e6c1g5b8d7e2e3d8a5f3d2f8b4d1c2|Queen's Gambit Declined, Cambridge Springs Defense
+d2d4d7d5c2c4e7e6b1c3g8f6c1g5b8d7e2e3c7c6g1f3d8a5g5f6|Queen's Gambit Declined, Cambridge Springs Defense
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3e7e6c1g5b8d7e2e3d8a5f3d2d5c4|Queen's Gambit Declined, Cambridge Springs Defense
+d2d4d7d5c2c4c7c6g1f3g8f6b1c3e7e6c1g5b8d7e2e3d8a5c4d5f6d5|Queen's Gambit Declined, Cambridge Springs Defense
 d2d4d7d5c2c4e7e6b1c3g8f6c1g5f8e7|Queen's Gambit Declined
 d2d4d7d5c2c4e7e6b1c3g8f6c1g5f8e7g1f3|Queen's Gambit Declined
+d2d4d7d5c2c4e7e6b1c3g8f6c1g5f8e7g1f3c7c6e2e3d5c4f1c4|Queen's Gambit Declined
 d2d4d7d5c2c4e7e6g1f3g8f6b1c3d5c4c1g5f8e7|Queen's Gambit Declined
+d2d4d7d5c2c4e7e6g1f3g8f6b1c3d5c4c1g5f8e7e2e4|Queen's Gambit Declined
+d2d4d7d5c2c4e7e6g1f3g8f6b1c3b8c6c1g5f8e7e2e3e8g8|Queen's Gambit Declined
 d2d4g8f6c2c4e7e6b1c3d7d5c1g5f8e7e2e3f6e4|Queen's Gambit Declined, Lasker Defense
 d2d4d7d5c2c4e7e6b1c3g8f6c1g5f8e7g5f6|Queen's Gambit Declined, Modern Variation
+d2d4d7d5c2c4e7e6b1c3f8e7g1f3g8f6c1g5h7h6g5h4e8g8a1c1d5c4|Queen's Gambit Declined, Uhlmann Variation
+d2d4g8f6c2c4e7e6b1c3d7d5c1g5f8e7e2e3e8g8a1c1|Queen's Gambit Declined, Neo-Orthodox Variation
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5e8g8e2e3h7h6g5f6|Queen's Gambit Declined, Anti-Tartakower Variation
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5e8g8e2e3|Queen's Gambit Declined, Modern Variation
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5e8g8e2e3h7h6|Queen's Gambit Declined, Neo-Orthodox Variation
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5h7h6g5h4e8g8e2e3|Queen's Gambit Declined, Neo-Orthodox Variation
+d2d4d7d5c2c4e7e6g1f3g8f6b1c3b8c6c1g5f8e7e2e3e8g8a1c1h7h6g5h4|Queen's Gambit Declined
+d2d4d7d5c2c4e7e6b1c3f8e7g1f3g8f6c1g5h7h6g5h4e8g8e2e3f6e4|Queen's Gambit Declined, Lasker Defense
+d2d4d7d5c2c4e7e6g1f3g8f6b1c3b8c6c1g5f8e7e2e3e8g8a1c1h7h6g5h4f6e4|Queen's Gambit Declined, Lasker Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5h7h6g5h4e8g8e2e3b7b6|Queen's Gambit Declined, Tartakower Defense
+d2d4d7d5c2c4e7e6b1c3f8e7g1f3g8f6c1g5h7h6g5h4e8g8e2e3b7b6c4d5e6d5|Queen's Gambit Declined, Tartakower Defense
+d2d4d7d5c2c4e7e6b1c3f8e7g1f3g8f6c1g5h7h6g5h4e8g8e2e3b7b6c4d5f6d5|Queen's Gambit Declined, Tartakower Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5e8g8e2e3b8d7|Queen's Gambit Declined, Orthodox Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5e8g8e2e3b8d7f1d3|Queen's Gambit Declined, Orthodox Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5e8g8e2e3b8d7f1d3c7c6|Queen's Gambit Declined, Orthodox Defense
+d2d4d7d5g1f3g8f6c2c4e7e6b1c3f8e7c1g5e8g8e2e3b8d7d1b3|Queen's Gambit Declined, Orthodox Defense
+d2d4d7d5c2c4e7e6b1c3g8f6c1g5f8e7e2e3e8g8g1f3b8d7d1c2|Queen's Gambit Declined, Orthodox Defense
+d2d4d7d5c2c4e7e6b1c3g8f6c1g5f8e7e2e3e8g8g1f3b8d7d1c2c7c5|Queen's Gambit Declined, Orthodox Defense
+d2d4d7d5c2c4e7e6b1c3g8f6c1g5f8e7e2e3e8g8g1f3b8d7d1c2c7c6|Queen's Gambit Declined, Orthodox Defense
+d2d4d7d5c2c4e7e6b1c3g8f6c1g5f8e7e2e3e8g8g1f3b8d7d1c2c7c6a2a3|Queen's Gambit Declined, Orthodox Defense
+d2d4d7d5c2c4e7e6b1c3g8f6c1g5f8e7e2e3e8g8g1f3b8d7d1c2c7c6a1d1a7a6|Queen's Gambit Declined, Orthodox Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5e8g8e2e3b8d7d1c2c7c5c4d5|Queen's Gambit Declined, Orthodox Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5e8g8e2e3b8d7a1c1a7a6|Queen's Gambit Declined, Orthodox Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5e8g8e2e3b8d7a1c1a7a6c4c5|Queen's Gambit Declined, Orthodox Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5e8g8e2e3b8d7a1c1a7a6c4c5c7c6|Queen's Gambit Declined, Orthodox Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5e8g8e2e3b8d7a1c1|Queen's Gambit Declined, Orthodox Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5e8g8e2e3b8d7a1c1c7c6|Queen's Gambit Declined, Orthodox Defense
+d2d4d7d5c2c4e7e6b1c3g8f6c1g5f8e7e2e3b8d7g1f3e8g8a1c1h7h6g5h4c7c5|Queen's Gambit Declined, Orthodox Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5e8g8e2e3b8d7a1c1a7a6c4d5|Queen's Gambit Declined, Orthodox Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5e8g8e2e3b8d7a1c1c7c6d1c2|Queen's Gambit Declined, Orthodox Defense
+d2d4g8f6c2c4e7e6g1f3d7d5b1c3f8e7c1g5e8g8e2e3b8d7a1c1c7c6d1c2a7a6|Queen's Gambit Declined, Orthodox Defense
+g1f3d7d5d2d4g8f6c2c4e7e6b1c3f8e7c1g5e8g8e2e3b8d7a1c1c7c6d1c2f6e4|Queen's Gambit Declined, Orthodox Defense
+d2d4d7d5c2c4e7e6b1c3g8f6c1g5f8e7e2e3e8g8g1f3b8d7a1c1c7c6f1d3|Queen's Gambit Declined, Orthodox Defense
 d2d4g8f6c2c4g7g6f2f3d7d5|Neo-Grünfeld Defense, Goglidze Attack
 d2d4g8f6c2c4g7g6g1f3d7d5|Neo-Grünfeld Defense, with Nf3
 d2d4g8f6c2c4g7g6g2g3d7d5|Neo-Grünfeld Defense, with g3
 d2d4g8f6c2c4g7g6g2g3f8g7f1g2d7d5c4d5f6d5|Neo-Grünfeld Defense, Exchange Variation
+c2c4g8f6g2g3g7g6f1g2f8g7d2d4d7d5c4d5f6d5g1f3|Neo-Grünfeld Defense, Exchange Variation
+d2d4g8f6c2c4g7g6g2g3d7d5f1g2f8g7c4d5f6d5e2e4d5b6g1e2|Neo-Grünfeld Defense, with g3
 d2d4g8f6c2c4g7g6g2g3d7d5f1g2f8g7g1f3|Neo-Grünfeld Defense, with g3
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3e8g8f1g2d7d5c4d5f6d5e1g1|Neo-Grünfeld Defense, Delayed Exchange Variation
+d2d4g8f6c2c4g7g6b1c3f8g7g1f3e8g8g2g3d7d5c4d5f6d5f1g2c7c5e1g1|Neo-Grünfeld Defense, Delayed Exchange Variation
+d2d4g8f6g1f3g7g6c2c4f8g7g2g3e8g8f1g2d7d5c4d5f6d5e1g1c7c5d4c5|Neo-Grünfeld Defense, Delayed Exchange Variation
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3e8g8f1g2d7d5c4d5f6d5e1g1d5b6|Neo-Grünfeld Defense, Delayed Exchange Variation
+d2d4g8f6g1f3g7g6g2g3f8g7f1g2e8g8e1g1d7d5c2c4|Neo-Grünfeld Defense, Classical Variation
+d2d4g8f6g1f3g7g6g2g3f8g7f1g2e8g8e1g1d7d5c2c4d5c4|Neo-Grünfeld Defense, Classical Variation
+d2d4g8f6g1f3g7g6g2g3f8g7f1g2e8g8e1g1d7d5c2c4b8c6|Neo-Grünfeld Defense, Classical Variation
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3e8g8f1g2c7c6e1g1d7d5|Neo-Grünfeld Defense, Classical Variation
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3e8g8f1g2c7c6e1g1d7d5c4d5c6d5|Neo-Grünfeld Defense, Ultra-Delayed Exchange Variation
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3e8g8f1g2c7c6e1g1d7d5c4d5c6d5b1c3b8c6|Neo-Grünfeld Defense, Ultra-Delayed Exchange Variation
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3e8g8f1g2c7c6e1g1d7d5c4d5c6d5b1c3f6e4|Neo-Grünfeld Defense, Ultra-Delayed Exchange Variation
+d2d4g8f6c2c4g7g6g2g3d7d5f1g2f8g7g1f3e8g8e1g1c7c6c4d5c6d5f3e5e7e6|Neo-Grünfeld Defense, Ultra-Delayed Exchange Variation
+d2d4g8f6c2c4g7g6g2g3d7d5f1g2f8g7g1f3e8g8e1g1c7c6c4d5c6d5f3e5c8f5|Neo-Grünfeld Defense, Ultra-Delayed Exchange Variation
+d2d4g8f6c2c4g7g6g2g3d7d5f1g2f8g7g1f3e8g8e1g1c7c6c4d5c6d5f3e5f6g4|Neo-Grünfeld Defense, Ultra-Delayed Exchange Variation
 d2d4g8f6c2c4g7g6b1c3d7d5|Grünfeld Defense
 d2d4g8f6c2c4g7g6b1c3d7d5g2g4|Grünfeld Defense, Gibbon Gambit
+d2d4g8f6c2c4g7g6b1c3d7d5c1g5f6e4c3e4d5e4d1d2c7c5|Grünfeld Defense, Lundin Variation
 d2d4g8f6c2c4g7g6b1c3d7d5f2f3|Grünfeld Defense, Lutikov Variation
+d2d4g8f6c2c4g7g6b1c3d7d5f2f3c7c5c4d5f6d5c3a4|Grünfeld Defense, Lutikov Variation
 d2d4g8f6c2c4g7g6b1c3d7d5c1g5|Grünfeld Defense, Stockholm Variation
 d2d4g8f6c2c4g7g6b1c3d7d5h2h4|Grünfeld Defense, Zaitsev Gambit
 d2d4g8f6c2c4g7g6b1c3d7d5d1b3|Grünfeld Defense, Russian Variation
 d2d4g8f6c2c4g7g6b1c3d7d5c1f4|Grünfeld Defense, Brinckmann Attack
 d2d4g8f6c2c4g7g6b1c3d7d5c1f4f8g7e2e3e8g8|Grünfeld Defense, Brinckmann Attack
+d2d4g8f6c2c4g7g6b1c3d7d5c1f4f8g7e2e3e8g8a1c1c7c5d4c5c8e6|Grünfeld Defense, Brinckmann Attack
+d2d4g8f6c2c4g7g6b1c3d7d5c1f4f8g7e2e3e8g8a1c1|Grünfeld Defense, Brinckmann Attack
+d2d4g8f6c2c4g7g6b1c3d7d5c1f4f8g7a1c1e8g8e2e3c7c5d4c5d8a5|Grünfeld Defense, Brinckmann Attack
+d2d4g8f6c2c4g7g6b1c3d7d5c1f4f8g7e2e3e8g8c4d5f6d5c3d5d8d5f4c7|Grünfeld Defense, Brinckmann Attack
 d2d4g8f6c2c4g7g6b1c3d7d5c4d5f6d5|Grünfeld Defense, Exchange Variation
+d2d4g8f6c2c4g7g6b1c3d7d5c4d5f6d5e2e4d5c3b2c3f8g7g1f3|Grünfeld Defense, Exchange Variation
+d2d4g8f6c2c4g7g6b1c3d7d5c4d5f6d5e2e4d5c3b2c3f8g7g1f3c7c5|Grünfeld Defense, Exchange Variation
+d2d4g8f6g1f3g7g6c2c4f8g7b1c3d7d5c4d5f6d5e2e4d5c3b2c3c7c5a1b1|Grünfeld Defense, Exchange Variation
+d2d4g8f6g1f3g7g6c2c4f8g7b1c3d7d5c4d5f6d5e2e4d5c3b2c3c7c5h2h3|Grünfeld Defense, Exchange Variation
 d2d4g8f6c2c4g7g6b1c3d7d5c4d5f6d5c3a4|Grünfeld Defense, Exchange Variation
+d2d4g8f6c2c4g7g6b1c3d7d5c4d5f6d5e2e4d5c3b2c3f8g7f1c4|Grünfeld Defense, Exchange Variation
+d2d4g8f6c2c4g7g6b1c3d7d5c4d5f6d5e2e4d5c3b2c3f8g7f1c4e8g8g1e2d8d7|Grünfeld Defense, Exchange Variation
+d2d4g8f6c2c4g7g6b1c3d7d5c4d5f6d5e2e4d5c3b2c3f8g7f1c4e8g8g1e2b8c6|Grünfeld Defense, Exchange Variation
+d2d4g8f6c2c4g7g6b1c3d7d5c4d5f6d5e2e4d5c3b2c3f8g7f1c4e8g8g1e2b7b6|Grünfeld Defense, Exchange Variation
+d2d4g8f6c2c4g7g6b1c3d7d5c4d5f6d5e2e4d5c3b2c3f8g7f1c4c7c5g1e2e8g8|Grünfeld Defense, Exchange Variation
 d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7d1a4|Grünfeld Defense, Flohr Variation
 d2d4g8f6c2c4g7g6b1c3d7d5g1f3|Grünfeld Defense, Three Knights Variation
 d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7|Grünfeld Defense, Three Knights Variation
 d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7c1g5|Grünfeld Defense, Three Knights Variation
 d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7c1f4|Grünfeld Defense, Three Knights Variation
+d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7c1f4e8g8e2e3|Grünfeld Defense, Three Knights Variation
+d2d4d7d5c2c4c7c6b1c3g8f6e2e3g7g6g1f3f8g7f1d3e8g8e1g1c8f5|Grünfeld Defense, Flohr Defense
+d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7e2e3e8g8b2b4|Grünfeld Defense, Makogonov Variation
+d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7e2e3e8g8c1d2|Grünfeld Defense, Opocensky Variation
+d2d4d7d5c2c4c7c6b1c3g8f6e2e3g7g6g1f3f8g7f1d3e8g8e1g1c8g4|Grünfeld Defense, Smyslov Defense
 d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7e2e3|Grünfeld Defense, Three Knights Variation
+d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7e2e3e8g8f1d3|Grünfeld Defense, Three Knights Variation
+d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7e2e3e8g8d1b3e7e6|Grünfeld Defense, Botvinnik Variation
+d2d4g8f6c2c4g7g6b1c3d7d5e2e3f8g7d1b3d5c4f1c4e8g8g1f3b8d7f3g5|Grünfeld Defense, Pachman Variation
+d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7e2e3e8g8d1b3|Grünfeld Defense, Three Knights Variation
 d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7d1b3|Grünfeld Defense, Russian Variation
+d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7d1b3d5c4b3c4e8g8e2e4|Grünfeld Defense, Russian Variation
+d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7d1b3d5c4b3c4e8g8e2e4b8c6|Grünfeld Defense, Russian Variation
+d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7d1b3d5c4b3c4e8g8e2e4a7a6|Grünfeld Defense, Russian Variation
+d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7d1b3d5c4b3c4e8g8e2e4b7b6|Grünfeld Defense, Russian Variation
+d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7d1b3d5c4b3c4e8g8e2e4b8a6|Grünfeld Defense, Russian Variation
+d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7d1b3d5c4b3c4e8g8e2e4c7c6|Grünfeld Defense, Russian Variation
+d2d4g8f6c2c4g7g6b1c3d7d5g1f3f8g7d1b3d5c4b3c4e8g8e2e4c8g4|Grünfeld Defense, Russian Variation
 d2d4g8f6c2c4e7e6g2g3|Catalan Opening
 d2d4g8f6c2c4e7e6g2g3d7d5|Catalan Opening
 d2d4g8f6c2c4e7e6g2g3e6e5|Catalan Opening, Hungarian Gambit
@@ -2237,12 +3158,28 @@ d2d4g8f6c2c4e7e6c1g5|Indian Defense, Seirawan Attack
 d2d4g8f6c2c4e7e6g2g3d7d5f1g2|Catalan Opening, Open Defense
 d2d4g8f6c2c4e7e6g2g3d7d5f1g2c7c5g1f3b8c6|Catalan Opening, Tarrasch Defense
 d2d4g8f6c2c4e7e6g2g3d7d5f1g2d5c4|Catalan Opening, Open Defense
+d2d4g8f6c2c4e7e6g2g3d7d5f1g2d5c4d1a4b8d7a4c4|Catalan Opening, Open Defense
+d2d4g8f6c2c4e7e6g2g3d7d5f1g2d5c4d1a4b8d7a4c4a7a6c4c2|Catalan Opening, Open Defense
 d2d4g8f6c2c4e7e6g2g3d7d5f1g2d5c4g1f3|Catalan Opening, Open Defense
 d2d4g8f6c2c4e7e6g1f3d7d5g2g3c7c6f1g2d5c4|Catalan Opening, Open Defense
+d2d4g8f6c2c4e7e6g2g3d7d5f1g2d5c4g1f3b8c6d1a4f8b4|Catalan Opening, Open Defense
 d2d4g8f6c2c4e7e6g2g3d7d5f1g2d5c4g1f3f8e7|Catalan Opening, Open Defense
+d2d4g8f6c2c4e7e6g1f3d7d5g2g3f8e7f1g2e8g8e1g1d5c4|Catalan Opening, Open Defense
 d2d4g8f6c2c4e7e6g2g3d7d5f1g2f8e7g1f3|Catalan Opening, Closed
+c2c4e7e6g1f3d7d5g2g3g8f6f1g2f8e7d2d4e8g8e1g1c7c6|Catalan Opening, Closed
+d2d4g8f6c2c4e7e6g1f3d7d5g2g3f8b4c1d2b4e7f1g2e8g8e1g1c7c6d2f4b7b6|Catalan Opening, Closed
+d2d4g8f6c2c4e7e6g2g3d7d5f1g2f8e7g1f3e8g8e1g1b8d7|Catalan Opening, Closed
+d2d4g8f6c2c4e7e6g2g3d7d5f1g2f8e7g1f3e8g8e1g1b8d7b1c3c7c6d1d3|Catalan Opening, Closed
+d2d4g8f6c2c4e7e6g2g3d7d5f1g2f8e7g1f3e8g8e1g1b8d7d1c2|Catalan Opening, Closed
+d2d4g8f6c2c4e7e6g2g3d7d5f1g2f8e7g1f3e8g8e1g1b8d7d1c2c7c6b2b3|Catalan Opening, Closed
+d2d4g8f6c2c4e7e6g2g3d7d5f1g2f8e7g1f3e8g8e1g1b8d7d1c2c7c6b2b3b7b6|Catalan Opening, Closed
+d2d4d7d5c2c4c7c6g1f3g8f6d1c2e7e6b1d2f8e7g2g3b8d7f1g2e8g8e1g1b7b5|Catalan Opening, Closed Variation
+d2d4g8f6c2c4e7e6g1f3d7d5g2g3f8e7f1g2e8g8e1g1b8d7d1c2c7c6b1d2b7b6|Catalan Opening, Closed Variation
+d2d4g8f6c2c4e7e6g1f3d7d5g2g3f8e7f1g2e8g8e1g1b8d7d1c2c7c6b1d2|Catalan Opening, Closed
 d2d4g8f6c2c4e7e6g1f3c7c5d4d5b7b5|Blumenfeld Countergambit
+d2d4g8f6c2c4e7e6g1f3c7c5d4d5b7b5d5e6f7e6c4b5d7d5|Blumenfeld Countergambit Accepted
 d2d4g8f6c2c4e7e6g1f3c7c5d4d5b7b5c1g5|Blumenfeld Countergambit, Duz-Khotimirsky Variation
+d2d4g8f6c2c4e7e6g1f3c7c5d4d5b7b5c1g5e6d5c4d5h7h6|Blumenfeld Countergambit, Spielmann Variation
 d2d4g8f6c2c4e7e6g1f3|Indian Defense, Anti-Nimzo-Indian
 d2d4g8f6c2c4e7e6g1f3a7a6|Indian Defense, Dzindzi-Indian Defense
 d2d4g8f6c2c4e7e6g1f3f6e4|Indian Defense, Döry Indian
@@ -2253,73 +3190,175 @@ d2d4g8f6c2c4e7e6g1f3f8b4c1d2b8c6|Bogo-Indian Defense, Haiti Variation
 d2d4g8f6c2c4e7e6g1f3f8b4f3d2|Bogo-Indian Defense, New England Variation
 d2d4g8f6c2c4e7e6g1f3f8b4c1d2d8e7|Bogo-Indian Defense, Nimzowitsch Variation
 d2d4g8f6c2c4e7e6g1f3f8b4c1d2b4e7|Bogo-Indian Defense, Retreat Variation
+d2d4g8f6c2c4e7e6g2g3f8b4c1d2b4e7f1g2d7d5g1f3|Bogo-Indian Defense, Retreat Variation
+d2d4g8f6c2c4e7e6g2g3f8b4c1d2b4e7f1g2d7d5g1f3e8g8|Bogo-Indian Defense, Retreat Variation
+d2d4g8f6c2c4e7e6g2g3f8b4c1d2b4e7f1g2d7d5g1f3e8g8e1g1|Bogo-Indian Defense, Retreat Variation
+d2d4g8f6c2c4e7e6g2g3f8b4c1d2b4e7f1g2d7d5g1f3e8g8d1c2c7c6e1g1|Bogo-Indian Defense, Retreat Variation
+d2d4g8f6c2c4e7e6g2g3f8b4c1d2b4e7f1g2d7d5g1f3b8d7e1g1e8g8d1c2c7c6|Bogo-Indian Defense, Retreat Variation
 d2d4g8f6c2c4e7e6g1f3f8b4c1d2c7c5|Bogo-Indian Defense, Vitolins Variation
 d2d4g8f6c2c4e7e6g1f3f8b4c1d2a7a5|Bogo-Indian Defense, Wade-Smyslov Variation
 d2d4g8f6c2c4e7e6g1f3b7b6|Queen's Indian Defense
 d2d4g8f6c2c4e7e6g1f3b7b6b1c3|Queen's Indian Defense, Kasparov Variation
+d2d4g8f6c2c4e7e6g1f3b7b6b1c3c8b7c1g5h7h6g5h4g7g5h4g3f6h5|Queen's Indian Defense, Kasparov Variation
 d2d4g8f6c2c4e7e6g1f3b7b6a2a3c8b7b1c3|Queen's Indian Defense, Kasparov-Petrosian Variation
 d2d4g8f6c2c4e7e6g1f3b7b6a2a3c8b7b1c3f6e4|Queen's Indian Defense, Kasparov-Petrosian Variation
+d2d4g8f6c2c4e7e6g1f3b7b6a2a3c8b7b1c3d7d5c4d5e6d5|Queen's Indian Defense, Kasparov-Petrosian Variation
 d2d4g8f6c2c4e7e6g1f3b7b6a2a3c8b7b1c3g7g6|Queen's Indian Defense, Kasparov-Petrosian Variation
+d2d4g8f6c2c4e7e6g1f3b7b6a2a3c8b7b1c3d7d5c4d5f6d5d1c2|Queen's Indian Defense, Kasparov-Petrosian Variation
 d2d4g8f6c2c4e7e6g1f3b7b6a2a3c8b7b1c3d7d5|Queen's Indian Defense, Kasparov-Petrosian Variation
 d2d4g8f6c2c4e7e6g1f3b7b6a2a3c8b7b1c3f8e7|Queen's Indian Defense, Kasparov-Petrosian Variation
+d2d4g8f6c2c4e7e6g1f3b7b6a2a3c8b7b1c3d7d5c4d5f6d5|Queen's Indian Defense, Kasparov-Petrosian Variation
+d2d4g8f6c2c4e7e6g1f3b7b6a2a3c8b7b1c3d7d5c4d5f6d5e2e3|Queen's Indian Defense, Kasparov-Petrosian Variation
+d2d4g8f6c2c4e7e6g1f3b7b6b1c3c8b7a2a3d7d5c4d5f6d5e2e4|Queen's Indian Defense, Kasparov-Petrosian Variation
+d2d4g8f6c2c4e7e6g1f3b7b6a2a3c8b7b1c3d7d5c4d5f6d5d1a4|Queen's Indian Defense, Kasparov-Petrosian Variation
+d2d4g8f6c2c4e7e6g1f3b7b6a2a3c8b7b1c3d7d5c4d5f6d5c1d2|Queen's Indian Defense, Kasparov-Petrosian Variation
 d2d4g8f6c2c4e7e6g1f3b7b6c1f4|Queen's Indian Defense, Miles Variation
 d2d4g8f6c2c4e7e6g1f3b7b6a2a3|Queen's Indian Defense, Petrosian Variation
 d2d4g8f6c2c4e7e6g1f3b7b6a2a3c8a6d1c2a6b7|Queen's Indian Defense, Petrosian Variation
+d2d4g8f6c2c4e7e6g1f3b7b6b1c3f8b4c1g5h7h6g5h4c8b7|Queen's Indian Defense, Kasparov Variation
+d2d4g8f6g1f3e7e6e2e3b7b6f1d3c8b7e1g1c7c5c2c4|Queen's Indian Defense, with e3
+d2d4g8f6g1f3e7e6e2e3b7b6f1d3c8b7e1g1c7c5c2c4f8e7|Queen's Indian Defense, with e3
+d2d4g8f6g1f3e7e6e2e3b7b6f1d3c8b7e1g1c7c5c2c4g7g6|Queen's Indian Defense, with e3
+d2d4g8f6g1f3e7e6e2e3b7b6f1d3c8b7e1g1f8e7c2c4e8g8b1c3|Queen's Indian Defense, with e3
 d2d4g8f6c2c4e7e6g1f3d7d5e2e3b7b6b1c3c8b7|Queen's Indian Defense, with e3
+d2d4g8f6c2c4e7e6g1f3d7d5e2e3b7b6b1c3f8d6f1d3|Queen's Indian Defense, with e3
+d2d4g8f6c2c4e7e6g1f3d7d5e2e3b7b6b1c3f8d6f1d3e8g8e1g1c8b7|Queen's Indian Defense, with e3
+d2d4g8f6c2c4e7e6g1f3d7d5e2e3f8e7b1c3e8g8b2b3b7b6|Queen's Indian Defense, with e3
+d2d4g8f6c2c4e7e6g1f3d7d5e2e3f8e7b2b3e8g8f1d3b7b6|Queen's Indian Defense, with e3
+d2d4g8f6c2c4e7e6g1f3d7d5e2e3f8e7b2b3e8g8c1b2b7b6b1d2c8b7f1d3|Queen's Indian Defense, with e3
+d2d4g8f6c2c4e7e6g1f3f8b4b1d2b7b6a2a3b4d2d1d2c8b7e2e3|Queen's Indian Defense, with e3
 d2d4g8f6c2c4e7e6g1f3f8b4b1d2b7b6e2e3c8b7|Queen's Indian Defense, with e3
 d2d4g8f6c2c4e7e6g1f3b7b6e2e3|Queen's Indian Defense, Spassky System
 d2d4g8f6c2c4e7e6g1f3b7b6e2e3c8b7|Queen's Indian Defense, Spassky System
 d2d4g8f6c2c4e7e6g1f3b7b6e2e3c8b7f1d3|Queen's Indian Defense, Spassky System
 d2d4g8f6c2c4e7e6g1f3b7b6e2e3c8b7f1d3d7d5|Queen's Indian Defense, Spassky System
 d2d4g8f6c2c4e7e6g1f3b7b6e2e3c8b7f1d3c7c5|Queen's Indian Defense, Spassky System3
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2c7c5d4d5e6d5f3g5|Queen's Indian Defense, Buerger Variation
 d2d4g8f6c2c4e7e6g1f3b7b6g2g3|Queen's Indian Defense, Fianchetto Variation
 d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8a6b2b3f8b4|Queen's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8a6b2b3f8b4c1d2b4e7|Queen's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8a6b2b3f8b4c1d2d8e7|Queen's Indian Defense, Fianchetto Variation
 d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8a6|Queen's Indian Defense, Fianchetto Variation
 d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8a6d1a4|Queen's Indian Defense, Fianchetto Variation
 d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8a6b2b3|Queen's Indian Defense, Fianchetto Variation
 d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8a6d1b3|Queen's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2c7c5d4d5e6d5f3h4|Queen's Indian Defense, Fianchetto Variation
 d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2c7c5|Queen's Indian Defense, Fianchetto Variation
 d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7|Queen's Indian Defense, Fianchetto Variation
 d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8b4|Queen's Indian Defense, Capablanca Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8b4b1d2e8g8e1g1|Queen's Indian Defense, Capablanca Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8b4b1d2e8g8e1g1d7d5|Queen's Indian Defense, Capablanca Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8b4b1d2e8g8e1g1a7a5|Queen's Indian Defense, Capablanca Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8b4c1d2b4e7|Queen's Indian Defense, Riumin Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8b4c1d2b4e7e1g1e8g8b1c3|Queen's Indian Defense, Riumin Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8b4c1d2b4e7e1g1e8g8b1c3d7d5|Queen's Indian Defense, Riumin Variation
+d2d4g8f6c2c4e7e6g1f3f8b4c1d2a7a5g2g3b7b6f1g2c8b7|Queen's Indian Defense, Yates Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8e7b1c3|Queen's Indian Defense, Anti-Queen's Indian System
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8e7e1g1|Queen's Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8e7e1g1e8g8d4d5e6d5f3h4|Queen's Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8e7e1g1e8g8d4d5e6d5f3d4|Queen's Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8e7e1g1e8g8b2b3|Queen's Indian Defense, Euwe Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8e7e1g1e8g8f1e1|Queen's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8e7b1c3f6e4c1d2|Queen's Indian Defense, Opocensky Variation
 d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8e7|Queen's Indian Defense, Traditional Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8e7e1g1e8g8b1c3b8a6|Queen's Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8e7e1g1e8g8b1c3|Queen's Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6g1f3b7b6g2g3c8b7f1g2f8e7e1g1e8g8b1c3d7d5|Queen's Indian Defense, Classical Variation
 d2d4g8f6c2c4e7e6b1c3f8b4|Nimzo-Indian Defense
 d2d4g8f6c2c4e7e6b1c3f8b4e2e4|Nimzo-Indian Defense, Dilworth Gambit
 d2d4g8f6c2c4e7e6b1c3f8b4f2f3|Nimzo-Indian Defense, Kmoch Variation
 d2d4g8f6c2c4e7e6b1c3f8b4d1d3|Nimzo-Indian Defense, Mikenas Attack
 d2d4g8f6c2c4e7e6b1c3f8b4g2g3|Nimzo-Indian Defense, Romanishin Variation
+d2d4g8f6c2c4e7e6b1c3f8b4g1f3c7c5g2g3e8g8f1g2|Nimzo-Indian Defense, Romanishin Variation
+d2d4g8f6c2c4e7e6b1c3f8b4g1f3c7c5g2g3c5d4f3d4e8g8f1g2d7d5c4d5f6d5|Nimzo-Indian Defense, Romanishin Variation
 d2d4g8f6c2c4e7e6b1c3f8b4g1f3|Nimzo-Indian Defense, Three Knights Variation
 d2d4g8f6c2c4e7e6b1c3f8b4g1f3c7c5d4d5f6e4|Nimzo-Indian Defense, Three Knights Variation
 d2d4g8f6c2c4e7e6b1c3f8b4g1f3c7c5d4d5|Nimzo-Indian Defense, Three Knights Variation
 d2d4g8f6c2c4e7e6g1f3f8b4b1c3c7c5d4d5b7b5|Nimzo-Indian Defense, Three Knights Variation
 d2d4g8f6c2c4e7e6b1c3f8b4d1b3|Nimzo-Indian Defense, Spielmann Variation
+d2d4g8f6c2c4e7e6b1c3f8b4d1b3c7c5d4c5b8c6g1f3f6e4c1d2e4d2|Nimzo-Indian Defense, Spielmann Variation
 d2d4g8f6c2c4e7e6b1c3f8b4d1b3c7c5d4c5b8c6|Nimzo-Indian Defense, Spielmann Variation
+d2d4g8f6c2c4e7e6b1c3f8b4d1b3c7c5d4c5b8c6g1f3f6e4c1d2e4c5|Nimzo-Indian Defense, Spielmann Variation
 d2d4g8f6c2c4e7e6b1c3f8b4a2a3|Nimzo-Indian Defense, Sämisch Variation
+d2d4g8f6c2c4e7e6b1c3f8b4f2f3d7d5a2a3b4c3b2c3c7c5e2e3e8g8c4d5f6d5|Nimzo-Indian Defense, Sämisch Variation
+d2d4g8f6c2c4e7e6b1c3f8b4f2f3d7d5a2a3b4c3b2c3c7c5c4d5|Nimzo-Indian Defense, Sämisch Variation
+d2d4g8f6c2c4e7e6b1c3f8b4f2f3d7d5a2a3b4c3b2c3c7c5c4d5f6d5d4c5|Nimzo-Indian Defense, Sämisch Variation
+d2d4g8f6c2c4e7e6b1c3f8b4f2f3d7d5a2a3b4c3b2c3c7c5c4d5f6d5d4c5f7f5|Nimzo-Indian Defense, Sämisch Variation
+d2d4g8f6c2c4e7e6b1c3f8b4a2a3b4c3b2c3c7c5e2e3|Nimzo-Indian Defense, Sämisch Variation
+d2d4g8f6c2c4e7e6b1c3f8b4a2a3b4c3b2c3c7c5e2e3b7b6|Nimzo-Indian Defense, Sämisch Variation
 d2d4g8f6c2c4e7e6b1c3f8b4a2a3b4c3b2c3e8g8|Nimzo-Indian Defense, Sämisch Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8a2a3b4c3b2c3|Nimzo-Indian Defense, Sämisch Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3c7c5f1d3b8c6a2a3b4c3b2c3e8g8|Nimzo-Indian Defense, Sämisch Variation
 d2d4g8f6c2c4e7e6b1c3f8b4c1g5|Nimzo-Indian Defense, Leningrad Variation
+d2d4g8f6c2c4e7e6b1c3f8b4c1g5h7h6g5h4c7c5d4d5b7b5|Nimzo-Indian Defense, Leningrad Variation
+d2d4g8f6c2c4e7e6b1c3f8b4c1g5h7h6g5h4c7c5d4d5d7d6|Nimzo-Indian Defense, Leningrad Variation
 d2d4g8f6c2c4e7e6b1c3f8b4d1c2|Nimzo-Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6b1c3f8b4d1c2e8g8a2a3b4c3c2c3b7b6|Nimzo-Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6b1c3f8b4d1c2e8g8a2a3b4c3c2c3b7b5|Nimzo-Indian Defense, Classical Variation
 d2d4g8f6c2c4e7e6b1c3f8b4d1c2b8c6g1f3d7d6|Nimzo-Indian Defense, Classical Variation
 d2d4g8f6c2c4e7e6b1c3f8b4d1c2b8c6|Nimzo-Indian Defense, Classical Variation
 d2d4g8f6c2c4e7e6b1c3f8b4d1c2b8c6g1f3|Nimzo-Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6b1c3f8b4d1c2b8c6g1f3e8g8e2e3|Nimzo-Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6b1c3f8b4d1c2b8c6g1f3d7d6c1d2|Nimzo-Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6b1c3f8b4d1c2d7d5c4d5d8d5g1f3d5f5c2d1e6e5|Nimzo-Indian Defense, Classical Variation
 d2d4g8f6c2c4e7e6b1c3f8b4d1c2d7d5|Nimzo-Indian Defense, Classical Variation
 d2d4g8f6c2c4e7e6b1c3f8b4d1c2d7d5c4d5e6d5|Nimzo-Indian Defense, Classical Variation
 d2d4g8f6c2c4e7e6b1c3f8b4d1c2d7d5a2a3|Nimzo-Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6b1c3f8b4d1c2d7d5a2a3b4c3c2c3b8c6|Nimzo-Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6b1c3f8b4d1c2d7d5a2a3b4c3c2c3f6e4|Nimzo-Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6b1c3f8b4d1c2d7d5a2a3b4c3c2c3c7c5|Nimzo-Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6b1c3f8b4d1c2d7d5a2a3b4c3c2c3f6e4c3c2c7c5|Nimzo-Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6b1c3f8b4d1c2d7d5a2a3b4c3c2c3f6e4c3c2|Nimzo-Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6b1c3f8b4d1c2d7d5a2a3b4c3c2c3f6e4c3c2b8c6e2e3e6e5|Nimzo-Indian Defense, Classical Variation
 d2d4g8f6c2c4e7e6b1c3f8b4d1c2c7c5|Nimzo-Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6b1c3f8b4d1c2e8g8e2e3d7d5g1f3c7c5|Nimzo-Indian Defense, Classical Variation
 d2d4g8f6c2c4e7e6b1c3f8b4d1c2c7c5d4c5b4c3|Nimzo-Indian Defense, Classical Variation
+d2d4g8f6c2c4e7e6b1c3f8b4d1c2c7c5d4c5e8g8a2a3b4c5g1f3b7b6|Nimzo-Indian Defense, Classical Variation
 d2d4g8f6c2c4e7e6b1c3f8b4d1c2c7c5d4c5e8g8|Nimzo-Indian Defense, Classical Variation
 d2d4g8f6c2c4e7e6b1c3f8b4e2e3|Nimzo-Indian Defense, Rubinstein System
 d2d4g8f6c2c4e7e6b1c3f8b4e2e3b8c6|Nimzo-Indian Defense, Rubinstein System
 d2d4g8f6c2c4e7e6b1c3f8b4e2e3c7c5|Nimzo-Indian Defense, Rubinstein System
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3c7c5f1d3b8c6g1f3b4c3b2c3d7d6|Nimzo-Indian Defense, Rubinstein System
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3c7c5f1d3b8c6g1f3b4c3b2c3d7d6e1g1e8g8|Nimzo-Indian Defense, Rubinstein System
 d2d4g8f6c2c4e7e6b1c3f8b4e2e3c7c5g1e2|Nimzo-Indian Defense, Rubinstein System
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3c7c5g1e2c5d4e3d4e8g8a2a3|Nimzo-Indian Defense, Rubinstein System
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3c7c5g1e2c5d4e3d4e8g8c4c5|Nimzo-Indian Defense, Rubinstein System
 d2d4g8f6c2c4e7e6b1c3f8b4e2e3b7b6|Nimzo-Indian Defense, St. Petersburg Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3b7b6f1d3c8b7g1f3|Nimzo-Indian Defense, St. Petersburg Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3b7b6f1d3c8b7g1f3e8g8|Nimzo-Indian Defense, St. Petersburg Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3b7b6f1d3c8b7g1f3e8g8e1g1|Nimzo-Indian Defense, St. Petersburg Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3b7b6f1d3c8b7g1f3e8g8e1g1c7c5|Nimzo-Indian Defense, St. Petersburg Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3f6e4d1c2f7f5g1f3b7b6f1d3c8b7|Nimzo-Indian Defense, St. Petersburg Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8f1d3c7c5g1f3b7b6e1g1c8b7c3a4d8e7|Nimzo-Indian Defense, St. Petersburg Variation
+d2d4g8f6c2c4e7e6b1c3f8b4g1f3b4c3b2c3b7b6e2e3c8b7f1d3e8g8e1g1|Nimzo-Indian Defense, St. Petersburg Variation
+d2d4g8f6c2c4e7e6b1c3f8b4g1f3b7b6e2e3f6e4d1c2|Nimzo-Indian Defense, St. Petersburg Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3b7b6f1d3c8b7g1f3f6e4|Nimzo-Indian Defense, St. Petersburg Variation
 d2d4g8f6c2c4e7e6b1c3f8b4e2e3b7b6g1e2|Nimzo-Indian Defense, St. Petersburg Variation
 d2d4g8f6c2c4e7e6b1c3f8b4e2e3b7b6g1e2f6e4|Nimzo-Indian Defense, St. Petersburg Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3b7b6g1e2c7c5a2a3b4a5|Nimzo-Indian Defense, St. Petersburg Variation
 d2d4g8f6c2c4e7e6b1c3f8b4e2e3b7b6g1e2c8a6|Nimzo-Indian Defense, St. Petersburg Variation
 d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8|Nimzo-Indian Defense, Normal Variation
 d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8g1e2|Nimzo-Indian Defense, Reshevsky Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8g1e2d7d5a2a3b4d6|Nimzo-Indian Defense, Simagin Variation
 d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8f1d3|Nimzo-Indian Defense, Normal Variation
 d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8f1d3d7d5|Nimzo-Indian Defense, Normal Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8f1d3d7d5g1f3b8c6e1g1|Nimzo-Indian Defense, Ragozin Defense
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8f1d3d7d5a2a3b4c3b2c3|Nimzo-Indian Defense, Normal Variation
 d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8g1f3|Nimzo-Indian Defense
 d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8g1f3d7d5|Nimzo-Indian Defense, Normal Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8g1f3d7d5c1d2b8c6|Nimzo-Indian Defense, Normal Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8g1f3d7d5c1d2b8c6a2a3|Nimzo-Indian Defense, Normal Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8g1f3d7d5a2a3|Nimzo-Indian Defense, Normal Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8f1d3d7d5g1f3b8c6e1g1d5c4|Nimzo-Indian Defense, Ragozin Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8f1d3d7d5g1f3b7b6|Nimzo-Indian Defense, Normal Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3b7b6f1d3c8b7g1f3e8g8e1g1d7d5|Nimzo-Indian Defense, Normal Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8f1d3d7d5g1f3c7c5|Nimzo-Indian Defense, Normal Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8f1d3d7d5g1f3c7c5e1g1b8d7|Nimzo-Indian Defense, Normal Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8f1d3d7d5g1f3c7c5e1g1b7b6|Nimzo-Indian Defense, Normal Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8f1d3d7d5g1f3c7c5e1g1d5c4d3c4|Nimzo-Indian Defense, Normal Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8f1d3d7d5g1f3c7c5e1g1d5c4d3c4d8e7|Nimzo-Indian Defense, Normal Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8f1d3d7d5g1f3c7c5e1g1d5c4d3c4b8d7|Nimzo-Indian Defense, Normal Variation
+d2d4g8f6c2c4e7e6b1c3f8b4e2e3e8g8f1d3d7d5g1f3c7c5e1g1b8c6|Nimzo-Indian Defense, Normal Variation
 d2d4g8f6c2c4g7g6g2g3f8g7f1g2d7d5|Grünfeld Defense, Counterthrust Variation
 d2d4g8f6c2c4g7g6d4d5b7b5|Indian Defense, Anti-Grünfeld
 d2d4g8f6c2c4g7g6d4d5|Indian Defense, Anti-Grünfeld
@@ -2331,20 +3370,94 @@ d2d4g8f6c2c4g7g6g1f3f8g7g2g3|King's Indian Defense, Fianchetto Variation
 d2d4g8f6c2c4g7g6g2g3|King's Indian Defense, Fianchetto Variation
 d2d4g8f6g1f3g7g6c2c4|King's Indian Defense, Normal Variation
 d2d4g8f6c2c4g7g6g1f3f8g7b2b4|King's Indian Defense, Santasiere Variation
+d2d4g8f6c2c4g7g6b1c3f8g7g1f3e8g8e2e3d7d6f1e2c7c6|King's Indian Defense, Semi-Classical Variation
+d2d4g8f6g1f3g7g6c2c4f8g7b1c3e8g8e2e3d7d6f1e2b8c6|King's Indian Defense, Semi-Classical Variation
 d2d4g8f6c2c4g7g6d1c2|Queen's Pawn, Mengarini Attack
 d2d4g8f6c2c4g7g6b1c3|King's Indian Defense
+d2d4g8f6c2c4g7g6b1c3f8g7g1f3d7d6g2g3e8g8f1g2c7c6e1g1d8b6|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6b1c3f8g7g1f3e8g8e2e3d7d6f1e2|King's Indian Defense, Semi-Classical Variation
+d2d4g8f6c2c4g7g6b1c3f8g7g1f3e8g8e2e3d7d6f1e2b8d7e1g1e7e5d4e5d6e5|King's Indian Defense, Semi-Classical Variation
+d2d4g8f6c2c4g7g6b1c3f8g7g1f3e8g8e2e3d7d6f1e2b8d7e1g1e7e5b2b4|King's Indian Defense, Semi-Classical Variation
 d2d4g8f6c2c4g7g6b1c3f8g7g1f3d7d6c1g5|King's Indian Defense, Smyslov Variation
+d2d4g8f6c2c4g7g6g2g3f8g7f1g2e8g8b1c3d7d6g1f3b8c6|King's Indian Defense, Fianchetto Variation
 d2d4g8f6c2c4g7g6b1c3f8g7g1f3d7d6g2g3|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3e8g8f1g2d7d6e1g1c7c6b1c3d8a5|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6b1c3f8g7g1f3d7d6g2g3e8g8f1g2c7c6e1g1c8f5|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6g2g3f8g7f1g2e8g8b1c3d7d6g1f3b8c6e1g1c8f5|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6b1c3f8g7g1f3d7d6g2g3e8g8f1g2b8c6e1g1c8g4|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3e8g8f1g2d7d6e1g1b8c6b1c3e7e5|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3e8g8f1g2d7d6e1g1b8c6b1c3a7a6|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3d7d6f1g2e8g8e1g1b8d7b1c3e7e5b2b3|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3d7d6f1g2e8g8e1g1b8d7b1c3a7a6|King's Indian Defense, Fianchetto Variation
 d2d4g8f6c2c4g7g6g1f3f8g7g2g3c7c5f1g2d8a5|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3d7d6f1g2e8g8e1g1c7c5|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6g2g3f8g7f1g2e8g8b1c3d7d6g1f3c7c5|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3e8g8f1g2d7d6e1g1c7c5b1c3|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3e8g8f1g2d7d6e1g1c7c5b1c3b8c6d4c5d6c5|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3e8g8f1g2d7d6e1g1c7c5b1c3b8c6d4d5|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3e8g8f1g2d7d6e1g1b8d7b1c3e7e5|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6g2g3f8g7f1g2e8g8b1c3d7d6g1f3b8d7|King's Indian Defense, Fianchetto Variation
+d2d4g8f6c2c4g7g6g1f3f8g7g2g3e8g8f1g2d7d6e1g1b8d7b1c3e7e5e2e4|King's Indian Defense, Fianchetto Variation
 d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6c1g5|King's Indian Defense, Accelerated Averbakh Variation
 d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1e2|King's Indian Defense, Kramer Variation
 d2d4g8f6c2c4g7g6b1c3f8g7e2e4|King's Indian Defense, Normal Variation
 d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6|King's Indian Defense, Normal Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6h2h3e8g8c1e3|King's Indian Defense, Karpov System
 d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6h2h3|King's Indian Defense, Makogonov Variation
 d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g2g3|King's Indian Defense, Normal Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g2g3e8g8f1g2e7e5g1e2|King's Indian Defense, Pomar System
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f1e2e8g8c1g5|King's Indian Defense, Averbakh Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f1e2e8g8c1g5h7h6|King's Indian Defense, Averbakh Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f1e2e8g8c1g5b8d7|King's Indian Defense, Averbakh Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f1e2e8g8c1g5b8a6|King's Indian Defense, Averbakh Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f1e2e8g8c1g5b8a6d1d2c7c6|King's Indian Defense, Averbakh Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f1e2e8g8c1g5b8c6|King's Indian Defense, Averbakh Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f1e2e8g8c1g5a7a6|King's Indian Defense, Averbakh Variation
 d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f1e2|King's Indian Defense, Normal Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f1e2e8g8c1e3|King's Indian Defense, Semi-Averbakh System
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f1e2e8g8c1g5c7c5|King's Indian Defense, Averbakh Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f1e2e8g8c1g5c7c5d4d5|King's Indian Defense, Averbakh Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f1e2e8g8c1g5c7c5d4c5|King's Indian Defense, Averbakh Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f1e2e8g8c1g5c7c5d4d5e7e6|King's Indian Defense, Averbakh Variation
 d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f4|King's Indian Defense, Four Pawns Attack
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f4e8g8g1f3c7c5d4d5|King's Indian Defense, Four Pawns Attack
 d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f4b8a6|King's Indian Defense, Four Pawns Attack
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f1e2e8g8f2f4|King's Indian Defense, Four Pawns Attack
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f4e8g8g1f3c7c5d4d5e7e6f1e2|King's Indian Defense, Four Pawns Attack
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f4e8g8g1f3c7c5f1e2|King's Indian Defense, Four Pawns Attack
 d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3|King's Indian Defense, Sämisch Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8c1g5|King's Indian Defense, Steiner Attack
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8c1g5c7c5d4d5h7h6g5f4|King's Indian Defense, Steiner Attack
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8g1e2|King's Indian Defense, Sämisch Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8c1e3c7c6f1d3a7a6|King's Indian Defense, Sämisch Variation
 d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8|King's Indian Defense, Sämisch Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8c1e3c7c5|King's Indian Defense, Sämisch Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8c1e3b7b6|King's Indian Defense, Sämisch Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8c1e3b8c6g1e2a7a6|King's Indian Defense, Sämisch Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8c1e3b8c6g1e2a8b8|King's Indian Defense, Sämisch Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8c1e3b8c6|King's Indian Defense, Sämisch Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8c1e3b8c6g1e2a7a6d1d2a8b8|King's Indian Defense, Sämisch Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8c1e3e7e5|King's Indian Defense, Sämisch Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8c1e3e7e5g1e2c7c6|King's Indian Defense, Sämisch Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8c1e3e7e5d4d5|King's Indian Defense, Sämisch Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8c1e3e7e5d4d5c7c6|King's Indian Defense, Sämisch Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6f2f3e8g8c1e3e7e5g1e2c7c6d4d5c6d5|King's Indian Defense, Sämisch Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8c1e3|King's Indian Defense, Larsen Variation
 d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3|King's Indian Defense, Normal Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8c1g5|King's Indian Defense, Zinnowitz Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8f1e2b8a6|King's Indian Defense, Kazakh Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8f1e2|King's Indian Defense, Orthodox Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8f1e2e7e5d4e5|King's Indian Defense, Exchange Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8f1e2e7e5|King's Indian Defense, Orthodox Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8f1e2e7e5c1e3|King's Indian Defense, Orthodox Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8f1e2e7e5d4d5|King's Indian Defense, Petrosian Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8f1e2e7e5d4d5a7a5|King's Indian Defense, Petrosian Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8f1e2e7e5d4d5b8d7|King's Indian Defense, Petrosian Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8f1e2e7e5e1g1|King's Indian Defense, Orthodox Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8f1e2e7e5e1g1c7c6|King's Indian Defense, Orthodox Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8f1e2e7e5e1g1b8a6|King's Indian Defense, Orthodox Variation
+d2d4g8f6c2c4d7d6b1c3b8d7e2e4e7e5g1f3g7g6f1e2f8g7e1g1e8g8|King's Indian Defense, Orthodox Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8f1e2b8d7e1g1e7e5d4d5|King's Indian Defense, Orthodox Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8f1e2e7e5e1g1a7a5|King's Indian Defense, Orthodox Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8f1e2e7e5e1g1b8d7f1e1|King's Indian Defense, Orthodox Variation
+d2d4g8f6c2c4g7g6b1c3f8g7e2e4d7d6g1f3e8g8f1e2e7e5e1g1b8c6|King's Indian Defense, Orthodox Variation

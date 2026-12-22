@@ -1,7 +1,7 @@
 /* Playing a game: against a bot, against the coach, or two people on one device. */
 var Play = (function () {
   'use strict';
-  var g = null, hint = null, asking = null, thinking = false, looking = false, NAMES = ['', 'pawn', 'knight', 'bishop', 'rook', 'queen', 'king'];
+  var g = null, hint = null, asking = null, thinking = false, looking = false, clue = '', timers = [], NAMES = ['', 'pawn', 'knight', 'bishop', 'rook', 'queen', 'king'];
 
   function mine() { var d = g.data; return !d.how && (d.kind === 'two' || Game.now(g).turn === d.side); }
   function who() { return g.data.kind === 'coach' ? 'The coach' : 'Bot ' + g.data.level; }
@@ -16,14 +16,15 @@ var Play = (function () {
     go();
   }
 
-  function stop() { Bots.forget(); Lozza.forget(); hint = null; asking = null; thinking = looking = false; }
+  function stop() { Bots.forget(); Lozza.forget(); hint = null; asking = null; thinking = looking = false; quiet(); }
+  function quiet() { clue = ''; timers.forEach(clearTimeout); timers = []; }
 
   /* Draw the position, then let whoever is to move get on with it. */
   function go() {
     var d = g.data;
     draw();
     if (d.how) { Review.ended(g, draw); return; }
-    if (mine()) { if (d.kind !== 'two') { Review.ahead(g); } return; }
+    if (mine()) { if (d.kind === 'coach') { clues(); } if (d.kind !== 'two') { Review.ahead(g); } return; }
     thinking = true;
     draw();
     Bots.move(d, g.legal, function (m) {
@@ -33,6 +34,21 @@ var Play = (function () {
       save();
       go();
     });
+  }
+
+  /* When the person has thought for a while, the coach gives a clue, and later a plainer one. */
+  function clues() {
+    var n = g.data.moves.length;
+    quiet();
+    if (n < 2) { return; }
+    function give(second) {
+      Review.note(g, n, function (answer) {
+        if (!answer || !answer[1] || g.data.moves.length !== n || !timers.length || hint || asking || !Screen.onBoard()) { return; }
+        clue = Talk.clue(g, answer, second);
+        Screen.say(line());
+      });
+    }
+    timers = [setTimeout(function () { give(false); }, 6000), setTimeout(function () { give(true); }, 25000)];
   }
 
   function draw() {
@@ -61,7 +77,7 @@ var Play = (function () {
     if (thinking) { return Talk.waiting(g); }
     if (hint) { return 'Hint: ' + NAMES[Math.abs(p.b[hint.f])] + ' to ' + Rules.name(hint.t); }
     if (d.kind === 'two') { return check + (p.turn > 0 ? 'White' : 'Black') + ' to move'; }
-    return Talk.yours(g);
+    return clue ? Talk.deed(g) + ' ' + clue : Talk.yours(g);
   }
 
   function words() {
@@ -89,6 +105,7 @@ var Play = (function () {
 
   function move(m) {
     hint = null;
+    quiet();
     Lozza.forget();
     Game.play(g, m);
     save();

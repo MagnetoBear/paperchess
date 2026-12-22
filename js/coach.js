@@ -20,7 +20,7 @@ var Coach = (function () {
   function check(g, done) {
     var n = g.data.moves.length, side = g.data.side;
     Review.note(g, n - 1, function (before) {
-      if (!before || before[1] === g.data.moves[n - 1]) { done(null); return; }
+      if (!before || before[1] === g.data.moves[n - 1] || Talk.inBook(g.data, n)) { done(null); return; }
       Review.note(g, n, function (after) {
         var them = side > 0 ? 'Black' : 'White', lost = after ? (Review.chance(before[0]) - Review.chance(after[0])) * side : 0;
         done(lost < 20 ? null : { ask: question(g, n), why: why(g, n, them, 'It') });

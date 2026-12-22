@@ -24,12 +24,19 @@ var Talk = (function () {
   /* The opening's name if it is new: reached with the last move, or with one of the last two. */
   function opening(d, two) {
     var n = d.moves.length, name, k;
-    if (d.start || n > 11 || !n || !openings) { return ''; }
+    if (d.start || n > 17 || !n || !openings) { return ''; }
     name = nameAfter(d, n);
     if (!name && two) { name = nameAfter(d, --n); }
     for (k = n - 1; name && k > 0; k--) { if (nameAfter(d, k)) { return nameAfter(d, k) === name ? '' : name; } }
     return name;
   }
+
+  /* Is move n one that the opening books know? */
+  function inBook(d, n) {
+    return !d.start && n <= 16 && Boolean(openings) && openings.indexOf('\n' + d.moves.slice(0, n).join('')) >= 0;
+  }
+  /* The name the opening had by move n. */
+  function openingAt(d, n) { for (n = Math.min(n, 16); n > 0 && openings; n--) { if (nameAfter(d, n)) { return nameAfter(d, n); } } return ''; }
 
   /* What happened in move n, counting from 1. */
   function about(g, n) {
@@ -89,6 +96,30 @@ var Talk = (function () {
     return join([deed(a), onMove(g, a)]);
   }
 
+  /* A clue for a coach game once the person has thought for a while. It says what to look for, never the move.
+     answer: [score for White, best move] */
+  function clue(g, answer, second) {
+    var pos = Game.now(g), m = Rules.parse(answer[1]), kind = Math.abs(pos.b[m.f]), home = pos.turn > 0 ? 0 : 7, me = colour(pos.turn), risk;
+    var took = Math.abs(pos.b[m.t]), next = Rules.make(pos, m);
+    if (second) {
+      if (kind === 6) { return Math.abs(m.f - m.t) === 2 ? 'Castling is possible.' : 'The king itself has a good move.'; }
+      return (count(pos, kind) > 1 ? 'One of the ' + NAMES[kind] + 's' : 'The ' + NAMES[kind]) + ' has a good move.';
+    }
+    if (answer[0] * pos.turn > 20000) { return 'There is a forced checkmate here.'; }
+    if (Rules.inCheck(pos)) { return took ? 'The check can be answered by taking.' : kind === 6 ? 'The king is better off moving.' : 'The check can be blocked.'; }
+    if (took > 1 && (VALUE[took] > VALUE[kind] || !Rules.attacked(pos.b, m.t, -pos.turn))) { return 'Something of ' + colour(-pos.turn) + '\u2019s can be taken.'; }
+    if (Rules.inCheck(next)) { return 'One of the checks is worth a look.'; }
+    risk = loose(pos, pos.turn);
+    if (risk >= 0) { return 'The ' + NAMES[Math.abs(pos.b[risk])] + ' on ' + Rules.name(risk) + ' needs attention.'; }
+    if (took) { return 'One of the captures is worth a look.'; }
+    if (kind === 6 && Math.abs(m.f - m.t) === 2) { return 'The king could be safer.'; }
+    if (loose(next, -pos.turn) >= 0 && loose({ b: pos.b, turn: -pos.turn, cas: 0, ep: -1, half: 0, full: 1 }, -pos.turn) < 0) { return me + ' can make a threat.'; }
+    if ((kind === 2 || kind === 3) && (m.f >> 3) === home) { return 'A piece still at home could join the game.'; }
+    if (kind === 1) { return 'A pawn move fits here.'; }
+    return 'One piece could stand on a better square.';
+  }
+  function count(pos, kind) { return pos.b.filter(function (p) { return p === kind * pos.turn; }).length; }
+
   /* After the other side's move. */
   function yours(g) {
     var d = g.data, n = d.moves.length, a, name;
@@ -103,7 +134,7 @@ var Talk = (function () {
   function onMove(g, a) {
     var d = g.data, n = d.moves.length, loss = Review.loss(d, n), best = d.notes && d.notes[n - 1] && d.notes[n - 1][1] === d.moves[n - 1];
     var bot = colour(-a.side), piece = NAMES[a.kind], before = n > 2 ? Rules.parse(d.moves[n - 3]) : null, last = n > 1 ? Rules.parse(d.moves[n - 2]) : null;
-    if (loss !== null && loss >= 7) { return ['It gives ' + bot + ' a chance.', 'There was something better.', bot + ' may be glad to see it.'][(n >> 1) % 3]; }
+    if (loss !== null && loss >= 10) { return ['It gives ' + bot + ' a chance.', 'There was something better.', bot + ' may be glad to see it.'][(n >> 1) % 3]; }
     if (a.castled) { return 'The king is safer now, and the rook has joined the game.'; }
     if (a.took && last && last.t === a.m.t) { return 'The exchange is made.'; }
     if (a.took > 1 && !Rules.attacked(a.is.b, a.m.t, -a.side)) { return 'It stood unguarded.'; }
@@ -112,6 +143,7 @@ var Talk = (function () {
     if (n <= 16 && !a.took && before && before.t === a.m.f && a.kind > 1 && !Rules.attacked(a.was.b, a.m.f, -a.side)) { return 'The same ' + piece + ' again, while others wait at home.'; }
     if (n <= 20 && (a.kind === 2 || a.kind === 3) && (a.m.f >> 3) === (a.side > 0 ? 0 : 7)) { return best ? 'The ' + piece + ' finds its best square.' : 'Another piece joins the game.'; }
     if (n <= 4 && a.kind === 1 && (a.m.t & 7) > 1 && (a.m.t & 7) < 6) { return 'It claims space in the middle.'; }
+    if (inBook(d, n)) { return 'A well-known move.'; }
     if (best) { return 'The strongest move here.'; }
     return bot + ' is thinking.';
   }
@@ -151,5 +183,5 @@ var Talk = (function () {
     return me + ' to move.';
   }
 
-  return { waiting: waiting, yours: yours, loadOpenings: loadOpenings, material: material };
+  return { inBook: inBook, openingAt: openingAt, waiting: waiting, yours: yours, clue: clue, deed: function (g) { return deed(about(g, g.data.moves.length)); }, loadOpenings: loadOpenings, material: material };
 })();

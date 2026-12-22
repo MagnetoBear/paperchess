@@ -32,6 +32,7 @@ var Screen = (function () {
       if (it.id) { e.id = it.id; }
       list.appendChild(e);
     });
+    if (!play.hidden) { refresh(); }
     play.hidden = true;
     list.hidden = false;
     window.scrollTo(0, 0);
@@ -55,6 +56,7 @@ var Screen = (function () {
   }
 
   function board() {
+    if (play.hidden) { refresh(); }
     list.hidden = true;
     play.hidden = false;
     window.scrollTo(0, 0);
@@ -94,13 +96,14 @@ var Screen = (function () {
     });
   }
 
-  /* Clears what earlier pictures left behind on the screen: all black, then drawn afresh. */
+  /* Clears what earlier pictures left behind on the screen: white for a moment, then everything drawn again. */
   function refresh() {
-    var b = make('div');
+    var b = document.getElementById('blank');
+    if (b) { return; }
+    b = make('div');
     b.id = 'blank';
     document.body.appendChild(b);
-    setTimeout(function () { b.style.background = '#fff'; }, 350);
-    setTimeout(function () { document.body.removeChild(b); }, 700);
+    setTimeout(function () { document.body.removeChild(b); }, 200);
   }
 
   window.addEventListener('resize', function () { if (!play.hidden) { Board.fit(); } });

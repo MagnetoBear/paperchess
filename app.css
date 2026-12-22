@@ -23,35 +23,35 @@ main p.quiet { font-size: 17px; }
 
 /* The board */
 #play { margin: 0 auto; }
-#status { height: 50px; font-size: 19px; padding: 0 2px; display: flex; align-items: center; justify-content: space-between; line-height: 1.2; }
-#frame { border: 2px solid #000; }
+#status { height: 56px; font-size: 19px; padding: 0 2px 9px; display: flex; align-items: center; justify-content: space-between; line-height: 1.2; }
+/* As thin as the lines between menu rows. FRAME in board.js is its width, both sides together. */
+#frame { border: 1px solid #000; }
 #board { position: relative; }
 .sq { position: absolute; background: #fff; }
 .sq.dark { background: #bbb; }
 .sq i, .sq b { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
 .sq i { background-position: center; background-size: contain; background-repeat: no-repeat; }
 .sq.turned i { transform: rotate(180deg); }
-.sq.last { background: #ddd; }
-.sq.dark.last { background: #999; }
+/* Whole squares change shade: small marks such as dots leave traces on e-ink. */
+.sq.last, .sq.to { background: #ddd; }
+.sq.dark.last, .sq.dark.to { background: #999; }
 .sq.sel b { border: 5px solid #000; }
 .sq.hint b { border: 5px dashed #000; }
-.sq.dot b { left: 38%; right: 38%; top: 38%; bottom: 38%; border: 0; border-radius: 50%; background: #000; }
-.sq.take b { left: 3%; right: 3%; top: 3%; bottom: 3%; border: 4px solid #000; border-radius: 50%; }
 .sq u, .sq s { position: absolute; font: 14px/1 Arial, sans-serif; text-decoration: none; }
 .sq u { left: 3px; top: 3px; }
 .sq s { right: 3px; bottom: 3px; }
 
-#taken { height: 26px; padding: 3px 2px 0; display: flex; justify-content: space-between; }
+#taken { height: 24px; padding: 2px 2px 0; display: flex; justify-content: space-between; }
 #taken span { display: flex; align-items: center; }
 #taken i { width: 22px; height: 22px; margin-right: -9px; background-position: center; background-size: contain; background-repeat: no-repeat; }
 #taken i.next { margin-left: 9px; }
 #taken i:last-child { margin-right: 0; }
 #taken b { font: 16px/1 Arial, sans-serif; margin-left: 15px; }
-#words { display: flex; justify-content: space-between; height: 52px; }
+#words { display: flex; justify-content: space-between; height: 48px; }
 #words button { padding: 0 12px; min-width: 60px; text-align: center; }
 #words button:first-child { padding-left: 2px; text-align: left; }
 #words button:last-child { padding-right: 2px; text-align: right; }
-#words i { display: block; width: 50px; height: 50px; background-position: center; background-size: contain; background-repeat: no-repeat; }
-#blank { position: fixed; left: 0; top: 0; right: 0; bottom: 0; background: #000; z-index: 9; }
+#words i { display: block; width: 46px; height: 46px; background-position: center; background-size: contain; background-repeat: no-repeat; }
+#blank { position: fixed; left: 0; top: 0; right: 0; bottom: 0; background: #fff; z-index: 9; pointer-events: none; }
 #board svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
 #board path { fill: #000; stroke: #fff; stroke-width: .6; }

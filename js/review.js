@@ -55,11 +55,12 @@ var Review = (function () {
   /* White's chance of winning, in percent. */
   function chance(score) { return 100 / (1 + Math.exp(-0.00294 * Math.max(-3000, Math.min(3000, score)))); }
 
-  /* How much of the winning chance move n (counting from 1) gave away, or null if not known. */
+  /* How much of the winning chance move n (counting from 1) gave away, or null if not known.
+     Moves from the opening books give nothing away, whatever a quick look at them says. */
   function loss(d, n) {
     var a = d.notes && d.notes[n - 1], b = d.notes && d.notes[n], white = (n & 1) === 1;
     if (!a || !b) { return null; }
-    if (a[1] === d.moves[n - 1]) { return 0; }
+    if (a[1] === d.moves[n - 1] || Talk.inBook(d, n)) { return 0; }
     return Math.max(0, white ? chance(a[0]) - chance(b[0]) : chance(b[0]) - chance(a[0]));
   }
 
@@ -85,6 +86,7 @@ var Review = (function () {
       if (p !== shown && e) { shown = p; e.textContent = 'Looking through the game: ' + p + '%'; }
     }
     Lozza.forget();
+    Talk.loadOpenings();
     if (missing(d) >= 0) {
       Screen.page([{ title: 'Review' }, { text: 'Looking through the game: ' + left() + '%', id: 'done' },
         { row: 'Back to the board', go: function () { stopped = true; Play.open(d); } }, { row: 'Home', go: function () { stopped = true; App.home(); } }]);
@@ -118,23 +120,45 @@ var Review = (function () {
     return m ? Rules.san(p, m, legal) : '';
   }
 
+  /* What makes move n a key moment, as { text, better }, or null. text follows the move: '12. Nf3' + text. */
+  function key(g, n) {
+    var d = g.data, side = g.line[n - 1].turn, me = side > 0 ? 'White' : 'Black', them = side > 0 ? 'Black' : 'White';
+    var a = d.notes[n - 1], l = loss(d, n), before = loss(d, n - 1), was = side > 0 ? chance(a[0]) : 100 - chance(a[0]), is = was - l;
+    if (n === d.moves.length && d.how === 'checkmate') { return { text: ' is checkmate.' }; }
+    if (a[0] * side > 20000 && d.notes[n][0] * side < 20000) { return { text: ' misses checkmate in ' + (30000 - Math.abs(a[0])) + '.', better: true }; }
+    if (l >= 15) {
+      return {
+        better: true,
+        text: (was >= 80 && is < 65 ? ' lets the win slip.' : was >= 50 && is < 35 ? ' turns the game around.' : ' is a big mistake.') + reason(Coach.why(g, n, them, 'It'))
+      };
+    }
+    if (l >= 7) { return { text: ' is a mistake.', better: true }; }
+    if (a[1] === d.moves[n - 1] && before >= 15 && !recapture(d, n)) { return { text: ' is the right answer. ' + me + (is >= 65 ? ' takes over.' : ' is back in the game.') }; }
+    if (n > 1 && Talk.inBook(d, n - 1) && !Talk.inBook(d, n)) { return { text: ' leaves the books. The opening was the ' + Talk.openingAt(d, n - 1).replace(/^The /, '') + '.' }; }
+    return null;
+  }
+
+  /* Leaves out the reason that only repeats what a big mistake is. */
+  function reason(why) { return /better game/.test(why) ? '' : ' ' + why; }
+
+  function recapture(d, n) { return n > 1 && d.moves[n - 1].slice(2, 4) === d.moves[n - 2].slice(2, 4); }
+
   function walk(g, n) {
-    var d = g.data, last = d.moves.length, m = Rules.parse(d.moves[n - 1]), l = loss(d, n), better = d.notes[n - 1][1], marks = {}, text, b = null, was = g.line[n - 1].turn, next = n + 1;
+    var d = g.data, last = d.moves.length, m = Rules.parse(d.moves[n - 1]), l = loss(d, n), better = d.notes[n - 1][1], marks = {}, k = key(g, n), b = null, next = n + 1, text;
     marks[m.f] = marks[m.t] = 'last';
     text = Math.ceil(n / 2) + (n & 1 ? '. ' : '\u2026 ') + sanAt(g, n - 1, d.moves[n - 1]);
-    if (l >= 7 && better) {
-      text += l < 15 ? ' was a mistake.' : ' was a big mistake.' + (own(d, n) ? ' ' + Coach.why(g, n, was > 0 ? 'Black' : 'White', 'It') : '');
-      text += ' Better was ' + sanAt(g, n - 1, better) + '.';
-      b = Rules.parse(better);
-    } else { text += better === d.moves[n - 1] ? ', the best move.' : l < 3 ? ', a good move.' : ', a fair move.'; }
-    while (next <= last && !(own(d, next) && loss(d, next) >= 7)) { next++; }
+    if (k) {
+      text += k.text;
+      if (k.better && better) { text += ' Better was ' + sanAt(g, n - 1, better) + '.'; b = Rules.parse(better); }
+    } else { text += Talk.inBook(d, n) ? ', a book move.' : better === d.moves[n - 1] ? ', the best move.' : l < 3 ? ', a good move.' : ', a fair move.'; }
+    while (next <= last && !key(g, next)) { next++; }
     Hand.show({ pos: g.line[n], legal: [], black: d.side < 0, marks: marks, arrow: b && [b.f, b.t] });
     Screen.say(text);
     Screen.row([
       ['Menu', function () { summary(g); }],
       ['Back', function () { if (n > 1) { walk(g, n - 1); } }],
       ['Next', function () { if (n < last) { walk(g, n + 1); } }],
-      ['Next mistake', function () { if (next <= last) { walk(g, next); } else { Screen.say('No more mistakes of yours after this move.'); } }]
+      ['Next key move', function () { if (next <= last) { walk(g, next); } else { Screen.say('No more key moves after this one.'); } }]
     ]);
   }
 

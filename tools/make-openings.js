@@ -1,5 +1,5 @@
 // Makes js/openings.txt from https://github.com/lichess-org/chess-openings (CC0): one line for each
-// opening of at most 10 half-moves, as the moves followed by | and the name.
+// opening of at most 16 half-moves, as the moves followed by | and the name.
 // node tools/make-openings.js folder-with-the-tsv-files
 const fs = require('fs'), vm = require('vm'), c = {};
 vm.createContext(c);
@@ -8,7 +8,7 @@ const R = c.Rules, out = [];
 for (const f of 'abcde') {
   for (const l of fs.readFileSync(process.argv[2] + '/' + f + '.tsv', 'utf8').trim().split('\n').slice(1)) {
     const [, name, pgn] = l.split('\t'), sans = pgn.split(' ').filter(t => !/^\d+\./.test(t));
-    if (sans.length > 10) { continue; }
+    if (sans.length > 16) { continue; }
     let p = R.start();
     const moves = sans.map(s => {
       const legal = R.moves(p), m = legal.find(x => R.san(p, x, legal).replace(/[+#]/, '') === s.replace(/[+#]/, ''));

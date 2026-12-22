@@ -1,7 +1,7 @@
 /* Draws a board. Only squares that changed are touched, so an e-ink screen redraws nothing else. */
 var Board = (function () {
   'use strict';
-  var squares = [], shown = [], arrow = null, shownArrow = '', size = 0, tap = null, LETTER = ' PNBRQK';
+  var squares = [], shown = [], arrow = null, shownArrow = '', size = 0, tap = null, FRAME = 2, LETTER = ' PNBRQK';
   var box = document.getElementById('board');
 
   function picture(set, piece) { return 'url("data:image/svg+xml,' + encodeURIComponent(PIECES[set][piece]) + '")'; }
@@ -36,9 +36,9 @@ var Board = (function () {
   /* As wide as the page allows, with a little white around it. */
   function fit() {
     var w = document.documentElement.clientWidth, h = window.innerHeight, i, s;
-    size = Math.max(30, Math.floor((Math.min(w - 24, h - 128) - 4) / 8));
-    document.getElementById('play').style.width = size * 8 + 4 + 'px';
-    document.getElementById('play').style.paddingTop = Math.max(0, Math.floor((h - size * 8 - 132) / 3)) + 'px';
+    size = Math.max(30, Math.floor((Math.min(w - 24, h - 128) - FRAME) / 8));
+    document.getElementById('play').style.width = size * 8 + FRAME + 'px';
+    document.getElementById('play').style.paddingTop = Math.max(0, Math.floor((h - size * 8 - FRAME - 128) / 3)) + 'px';
     box.style.height = size * 8 + 'px';
     for (i = 0; i < 64; i++) {
       s = squares[i].style;
@@ -49,7 +49,7 @@ var Board = (function () {
   }
 
   /* view: { b: 64 pieces, black: seen from Black's side, turned: Black's pieces upside down,
-             letters: show a-h and 1-8, arrow: [from, to], marks: { square: 'sel' | 'last' | 'dot' | 'take' | 'hint' } } */
+             letters: show a-h and 1-8, arrow: [from, to], marks: { square: 'sel' | 'last' | 'to' | 'hint' } } */
   function draw(view) {
     var i, s, v, cls, key, row, col, u, l;
     for (i = 0; i < 64; i++) {

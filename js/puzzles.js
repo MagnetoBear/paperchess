@@ -36,6 +36,8 @@ var Puzzles = (function () {
     resume();
   }
 
+  function next() { Screen.refresh(); fresh(); }
+
   function resume() { Screen.board(); Screen.count(null, null); draw(); if (!now.over && now.at % 2 === 0) { reply(); } }
 
   function draw(choice) {
@@ -44,7 +46,7 @@ var Puzzles = (function () {
     if (now.hint) { marks[now.hint.f] = 'hint'; }
     Hand.show({ pos: now.pos, legal: mine ? Rules.moves(now.pos) : [], black: now.side < 0, marks: marks, move: move, promote: promote });
     Screen.say(choice ? 'Which piece should the pawn become?' : now.text || (now.side > 0 ? 'White' : 'Black') + ' to move. Find the best move.');
-    Screen.row(choice || [['Menu', menu], now.over ? ['Next', fresh] : now.hint ? ['Show', show] : ['Hint', hint], ['Refresh', Screen.refresh]]);
+    Screen.row(choice || [['Menu', menu], now.over ? ['Next', next] : now.hint ? ['Show', show] : ['Hint', hint], ['Refresh', Screen.refresh]]);
   }
 
   function play(s) { now.last = Rules.parse(s); now.pos = Rules.make(now.pos, now.last); now.at++; now.hint = null; }
