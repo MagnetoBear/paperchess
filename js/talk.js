@@ -114,28 +114,28 @@ var Talk = (function () {
     var pos = Game.now(g), m = Rules.parse(answer[1]), kind = Math.abs(pos.b[m.f]), home = pos.turn > 0 ? 0 : 7, me = colour(pos.turn), risk;
     var took = Math.abs(pos.b[m.t]), next = Rules.make(pos, m);
     if (second) {
-      if (kind === 6) { return Math.abs(m.f - m.t) === 2 ? 'Castling is possible.' : 'The king itself has a good move.'; }
+      if (kind === 6) { return Math.abs(m.f - m.t) === 2 ? 'Castling is possible.' : 'The king has a good move.'; }
       return (count(pos, kind) > 1 ? 'One of the ' + NAMES[kind] + 's' : 'The ' + NAMES[kind]) + ' has a good move.';
     }
     if (answer[0] * pos.turn > 20000) { return 'There is a forced checkmate here.'; }
-    if (Rules.inCheck(pos)) { return took ? 'The check can be answered by taking.' : kind === 6 ? 'The king is better off moving.' : 'The check can be blocked.'; }
-    if (took > 1 && (VALUE[took] > VALUE[kind] || !Rules.attacked(pos.b, m.t, -pos.turn))) { return 'Something of ' + colour(-pos.turn) + '\u2019s can be taken.'; }
-    if (Rules.inCheck(next)) { return 'One of the checks is worth a look.'; }
+    if (Rules.inCheck(pos)) { return took ? 'The check can be answered by taking.' : kind === 6 ? 'The king should move.' : 'The check can be blocked.'; }
+    if (took > 1 && (VALUE[took] > VALUE[kind] || !Rules.attacked(pos.b, m.t, -pos.turn))) { return colour(-pos.turn) + ' has left something to take.'; }
+    if (Rules.inCheck(next)) { return 'Look at the checks.'; }
     risk = loose(pos, pos.turn);
-    if (risk >= 0) { return 'The ' + NAMES[Math.abs(pos.b[risk])] + ' on ' + Rules.name(risk) + ' needs attention.'; }
-    if (took) { return 'One of the captures is worth a look.'; }
+    if (risk >= 0) { return 'The ' + NAMES[Math.abs(pos.b[risk])] + ' on ' + Rules.name(risk) + ' is in danger.'; }
+    if (took) { return 'Look at the captures.'; }
     if (kind === 6 && Math.abs(m.f - m.t) === 2) { return 'The king could be safer.'; }
     if (loose(next, -pos.turn) >= 0 && loose({ b: pos.b, turn: -pos.turn, cas: 0, ep: -1, half: 0, full: 1 }, -pos.turn) < 0) { return me + ' can make a threat.'; }
-    if ((kind === 2 || kind === 3) && (m.f >> 3) === home) { return 'A piece still at home could join the game.'; }
-    if (kind === 1) { return 'A pawn move fits here.'; }
-    return 'One piece could stand on a better square.';
+    if ((kind === 2 || kind === 3) && (m.f >> 3) === home) { return 'Another piece could come out.'; }
+    if (kind === 1) { return 'A pawn move is good here.'; }
+    return 'One piece has a better square.';
   }
   function count(pos, kind) { return pos.b.filter(function (p) { return p === kind * pos.turn; }).length; }
 
   /* After the other side's move. */
   function yours(g) {
     var d = g.data, n = d.moves.length, a, name;
-    if (!n) { return d.kind === 'coach' ? 'White begins. A pawn in the middle opens the way for the pieces behind it.' : 'White begins.'; }
+    if (!n) { return d.kind === 'coach' ? 'White begins. A centre pawn is a good start.' : 'White begins.'; }
     a = about(g, n);
     if (d.kind === 'coach') { return deed(a) + ' ' + onReply(g, a); }
     name = opening(d, true);
@@ -146,20 +146,20 @@ var Talk = (function () {
   function onMove(g, a) {
     var d = g.data, n = d.moves.length, loss = Review.loss(d, n), best = d.notes && d.notes[n - 1] && d.notes[n - 1][1] === d.moves[n - 1];
     var bot = colour(-a.side), piece = NAMES[a.kind], before = n > 2 ? Rules.parse(d.moves[n - 3]) : null, last = n > 1 ? Rules.parse(d.moves[n - 2]) : null;
-    if (Coach.retried(d) === 'found') { return 'The second look found a sounder move.'; }
-    if (Coach.retried(d) === 'better') { return 'Safer than before, though more was possible.'; }
+    if (Coach.retried(d) === 'found') { return 'A better move this time.'; }
+    if (Coach.retried(d) === 'better') { return 'Better than before, but not the best.'; }
     if (Review.grade(d, n) === 'mistake' || Review.grade(d, n) === 'big') { return 'A mistake. There was something better.'; }
-    if (Review.grade(d, n) === 'slight') { return 'A small inaccuracy. There was something better.'; }
-    if (a.castled) { return 'The king is safer now, and the rook has joined the game.'; }
-    if (a.took && last && last.t === a.m.t) { return 'The exchange is made.'; }
-    if (a.took > 1 && !Rules.attacked(a.is.b, a.m.t, -a.side)) { return 'It stood unguarded.'; }
-    if (a.check) { return best ? 'The king has to answer.' : 'The king has to answer, but what has the check gained?'; }
-    if (n <= 10 && a.kind === 5) { return 'An early queen can be chased while other pieces come out.'; }
-    if (n <= 16 && !a.took && before && before.t === a.m.f && a.kind > 1 && !Rules.attacked(a.was.b, a.m.f, -a.side)) { return 'The same ' + piece + ' again, while others wait at home.'; }
-    if (n <= 20 && (a.kind === 2 || a.kind === 3) && (a.m.f >> 3) === (a.side > 0 ? 0 : 7)) { return best ? 'The ' + piece + ' finds its best square.' : 'Another piece joins the game.'; }
-    if (n <= 4 && a.kind === 1 && (a.m.t & 7) > 1 && (a.m.t & 7) < 6) { return 'It claims space in the middle.'; }
-    if (inBook(d, n)) { return 'A well-known move.'; }
-    if (best) { return 'The strongest move here.'; }
+    if (Review.grade(d, n) === 'slight') { return 'An inaccuracy. There was something better.'; }
+    if (a.castled) { return 'The king is safer now.'; }
+    if (a.took && last && last.t === a.m.t) { return 'An exchange.'; }
+    if (a.took > 1 && !Rules.attacked(a.is.b, a.m.t, -a.side)) { return 'It was unguarded.'; }
+    if (a.check) { return best ? '' : 'What does the check gain?'; }
+    if (n <= 10 && a.kind === 5) { return 'An early queen is easy to chase.'; }
+    if (n <= 16 && !a.took && before && before.t === a.m.f && a.kind > 1 && !Rules.attacked(a.was.b, a.m.f, -a.side)) { return 'The same ' + piece + ' again. Others have not moved yet.'; }
+    if (n <= 20 && (a.kind === 2 || a.kind === 3) && (a.m.f >> 3) === (a.side > 0 ? 0 : 7)) { return best ? 'A good square for the ' + piece + '.' : 'Another piece is out.'; }
+    if (n <= 4 && a.kind === 1 && (a.m.t & 7) > 1 && (a.m.t & 7) < 6) { return 'It takes space in the centre.'; }
+    if (inBook(d, n)) { return 'A book move.'; }
+    if (best) { return 'The best move.'; }
     return bot + ' is thinking.';
   }
 
@@ -172,38 +172,38 @@ var Talk = (function () {
 
   /* Reminders about the kind of mistake that has cost this person most. */
   var FOCUS = {
-    loose: 'Is every piece of {me}\u2019s guarded?', missed: 'Is anything of {them}\u2019s standing unguarded?',
-    mate: 'Which squares around {me}\u2019s king can {them} reach?', plan: 'What would {them} like to play next?'
+    loose: 'Are all of {me}\u2019s pieces guarded?', missed: 'Has {them} left anything unguarded?',
+    mate: 'Is {me}\u2019s king safe?', plan: 'What does {them} want to do next?'
   };
 
   /* What to look at next: first what the last move did, then the plan. */
   function onReply(g, a) {
     var d = g.data, b = a.is.b, side = d.side, n = d.moves.length, me = colour(side), name = opening(d, true), own = side > 0 ? 0 : 56, home, s, lead, pieces = 0;
-    if (a.check) { return 'The king can move away, or the check can be blocked or taken.'; }
+    if (a.check) { return 'Move the king, block, or take.'; }
     if (a.took) {
-      return g.legal.some(function (m) { return m.t === a.m.t; }) ? 'Can ' + me + ' take back, and is it safe?' : 'It stood unguarded.';
+      return g.legal.some(function (m) { return m.t === a.m.t; }) ? 'Can ' + me + ' safely take back?' : 'It was unguarded.';
     }
-    if (loose(a.is, side) >= 0) { return once(d, 'risk') ? 'Something is under attack. What does ' + colour(-side) + ' want to take?' : 'What does it threaten?'; }
+    if (loose(a.is, side) >= 0) { return once(d, 'risk') ? 'Something of ' + me + '\u2019s is under attack.' : 'What does it threaten?'; }
     if (name) { return name + '.'; }
     if (n >= 8 && FOCUS[Coach.focus()] && (once(d, 'focus') || (n >= 20 && once(d, 'focus2')) || (n >= 34 && once(d, 'focus3')))) {
       return FOCUS[Coach.focus()].replace('{me}', me).replace('{them}', colour(-side));
     }
     for (s = 0; s < 64; s++) { if (b[s] && Math.abs(b[s]) > 1 && Math.abs(b[s]) < 6) { pieces++; } }
     lead = material(b, side);
-    if (n >= 14 && n < 40 && (a.is.cas & (side > 0 ? 3 : 12)) && once(d, 'castle')) { return me + '\u2019s king still stands in the middle. Castling would bring it to safety.'; }
+    if (n >= 14 && n < 40 && (a.is.cas & (side > 0 ? 3 : 12)) && once(d, 'castle')) { return me + ' has not castled yet.'; }
     if (n >= 14 && n < 40) {
       home = [1, 6, 2, 5].filter(function (f) { return b[own + f] === side * (f === 1 || f === 6 ? 2 : 3); })[0];
       if (home !== undefined && once(d, 'home')) { return 'The ' + NAMES[Math.abs(b[own + home])] + ' on ' + Rules.name(own + home) + ' has not moved yet.'; }
     }
     if (pieces <= 6) {
-      if (once(d, 'king')) { return 'Few pieces remain. The king can come out and help.'; }
-      if (once(d, 'pawns')) { return 'The pawns matter most now. Which of them can get through?'; }
+      if (once(d, 'king')) { return 'The king can join in now.'; }
+      if (once(d, 'pawns')) { return 'Which pawn can get through?'; }
     }
-    if (lead >= 3 && once(d, 'ahead')) { return me + ' is ahead, so every trade helps ' + me + '.'; }
-    if (lead <= -3 && once(d, 'behind')) { return me + ' is behind. Keeping pieces on the board keeps chances alive.'; }
-    if (n >= 12 && once(d, 'forcing')) { return 'Checks first, then captures, then threats.'; }
-    if (n >= 24 && once(d, 'worst')) { return 'Which of ' + me + '\u2019s pieces does the least?'; }
-    if (n >= 34 && once(d, 'answer')) { return 'Every move has an answer. What would this one be?'; }
+    if (lead >= 3 && once(d, 'ahead')) { return me + ' is ahead, so trades help.'; }
+    if (lead <= -3 && once(d, 'behind')) { return me + ' is behind. Better to avoid trades.'; }
+    if (n >= 12 && once(d, 'forcing')) { return 'Look for checks, captures and threats.'; }
+    if (n >= 24 && once(d, 'worst')) { return 'Which of ' + me + '\u2019s pieces is doing the least?'; }
+    if (n >= 34 && once(d, 'answer')) { return 'How will ' + colour(-side) + ' reply?'; }
     return me + ' to move.';
   }
 

@@ -73,7 +73,7 @@ var Play = (function () {
   function line() {
     var d = g.data, p = Game.now(g), check = Rules.inCheck(p) ? 'Check. ' : '';
     if (d.how) { return Game.verdict(g) + (d.kind === 'two' ? '' : ' ' + Elo.line(d)); }
-    if (looking) { return 'Looking at the move.'; }
+    if (looking) { return 'Checking the move.'; }
     if (thinking) { return Talk.waiting(g); }
     if (hint) { return 'Hint: ' + NAMES[Math.abs(p.b[hint.f])] + ' to ' + Rules.name(hint.t); }
     if (d.kind === 'two') { return check + (p.turn > 0 ? 'White' : 'Black') + ' to move'; }
@@ -98,7 +98,7 @@ var Play = (function () {
 
   function promote(found) {
     var c = Game.now(g).turn > 0 ? 'w' : 'b';
-    ask('Which piece should the pawn become?', found.map(function (m) {
+    ask('Promote to:', found.map(function (m) {
       return [{ piece: c + ' PNBRQK'.charAt(m.p), name: NAMES[m.p] }, function () { move(Rules.uci(m)); }];
     }));
   }
@@ -119,7 +119,7 @@ var Play = (function () {
     Coach.check(g, function (found) {
       looking = false;
       if (!found) { go(); return; }
-      var note = g.data.free ? '' : ' If the move is taken back, this game won\u2019t count towards your Elo.';
+      var note = g.data.free ? '' : ' If you take it back, this game won\u2019t count towards your Elo.';
       var back = ['Take it back', function () { g.data.free = true; Coach.undone(g, g.data.moves.length); Game.undo(g, 1); save(); go(); }], on = ['Play on', go];
       ask(found.ask + note, [back, ['Show why', function () { ask(found.why + note, [back, on]); }], on]);
     });
@@ -128,7 +128,7 @@ var Play = (function () {
   /* Undo and hints are fine, but then the game does not count. Say so once. */
   function allowed(then) {
     if (g.data.free || g.data.kind === 'two') { then(); return; }
-    ask('Use undo and hints? This game then won\u2019t count towards your Elo.', [['Yes', function () { g.data.free = true; save(); then(); }], ['No', null]]);
+    ask('Use undo and hints? This game won\u2019t count towards your Elo.', [['Yes', function () { g.data.free = true; save(); then(); }], ['No', null]]);
   }
 
   function undo() {
@@ -141,12 +141,12 @@ var Play = (function () {
     if (!mine()) { return; }
     allowed(function () {
       var at = g, n = g.data.moves.length;
-      Screen.say('Looking for a good move');
+      Screen.say('Looking for a hint');
       Review.best(g, function (m) {
         if (g !== at || g.data.moves.length !== n || !Screen.onBoard()) { return; }
         hint = m ? Rules.parse(m) : null;
         draw();
-        if (!m) { Screen.say('No hint this time'); } else if (g.data.kind !== 'two') { Review.ahead(g); }
+        if (!m) { Screen.say('No hint found'); } else if (g.data.kind !== 'two') { Review.ahead(g); }
       });
     });
   }
@@ -178,7 +178,7 @@ var Play = (function () {
         value: Store.settings.two, pick: function (v) { Store.choose('two', v); },
         choices: [{ name: 'Stays still', value: 'still' }, { name: 'Flips each move', value: 'flip' }, { name: 'Black\u2019s pieces turned', value: 'turn' }]
       } : null,
-      d.kind !== 'two' && !d.how ? { text: d.free ? 'You used undo or hints, so this game doesn\u2019t count towards your Elo.' : 'This game counts towards your Elo.', quiet: true } : null
+      d.kind !== 'two' && !d.how ? { text: d.free ? 'This game doesn\u2019t count towards your Elo.' : 'This game counts towards your Elo.', quiet: true } : null
     ].filter(Boolean));
   }
 

@@ -86,12 +86,12 @@ var Review = (function () {
     function left() { var n, c = 0; for (n = 0; n < all; n++) { if (d.notes && d.notes[n]) { c++; } } return Math.floor(10 * c / all) * 10; }
     function step() {
       var p = left(), e = document.getElementById('done');
-      if (p !== shown && e) { shown = p; e.textContent = 'Looking through the game: ' + p + '%'; }
+      if (p !== shown && e) { shown = p; e.textContent = 'Reviewing: ' + p + '%'; }
     }
     Lozza.forget();
     Talk.loadOpenings();
     if (missing(d) >= 0) {
-      Screen.page([{ title: 'Review' }, { text: 'Looking through the game: ' + left() + '%', id: 'done' },
+      Screen.page([{ title: 'Review' }, { text: 'Reviewing: ' + left() + '%', id: 'done' },
         { row: 'Back to the board', go: function () { stopped = true; Play.open(d); } }, { row: 'Home', go: function () { stopped = true; App.home(); } }]);
     }
     each(g, step, function () { if (!stopped) { Elo.record(d); Store.set(d.kind, d); summary(g); } });
@@ -151,9 +151,9 @@ var Review = (function () {
     if (!d.moves.length) { Play.open(d); return; }
     Screen.page([
       { title: 'Review' },
-      { text: Game.verdict(g) + (l.length >= 10 ? ' You played like about ' + Math.round(Elo.played(l) / 50) * 50 + '.' : '') + ' ' + Elo.line(d) },
+      { text: Game.verdict(g) + (l.length >= 10 ? ' You played at about ' + Math.round(Elo.played(l) / 50) * 50 + '.' : '') + ' ' + Elo.line(d) },
       { element: graph(g, wide, 120, through) },
-      { text: 'Above the middle line, White is ahead. Tap the graph to go to a move.', quiet: true },
+      { text: 'Above the line, White is ahead. Tap to see a move.', quiet: true },
       { element: table(d) },
       { row: 'Go through the moves', go: function () { through(1); } },
       { row: 'Back to the board', go: function () { Play.open(d); } },
@@ -178,14 +178,14 @@ var Review = (function () {
         text: (was >= 80 && is < 65 ? ' lets the win slip.' : was >= 50 && is < 35 ? ' turns the game around.' : gr === 'big' ? ' is a big mistake.' : ' is a mistake.') + reason(Coach.why(g, n, them, 'It'))
       };
     }
-    if (gr === 'slight' && own(d, n)) { return { text: ' is a small inaccuracy.', better: true }; }
+    if (gr === 'slight' && own(d, n)) { return { text: ' is an inaccuracy.', better: true }; }
     if (a[1] === d.moves[n - 1] && before >= 15 && !recapture(d, n)) { return { text: ' is the right answer. ' + me + (is >= 65 ? ' takes over.' : ' is back in the game.') }; }
-    if (n > 1 && Talk.inBook(d, n - 1) && !Talk.inBook(d, n) && !Talk.inBook(d, n + 2) && Talk.openingAt(d, n - 1)) { return { text: ' leaves the books. The opening was the ' + Talk.openingAt(d, n - 1).replace(/^The /, '') + '.' }; }
+    if (n > 1 && Talk.inBook(d, n - 1) && !Talk.inBook(d, n) && !Talk.inBook(d, n + 2) && Talk.openingAt(d, n - 1)) { return { text: ' leaves the opening book. Opening: ' + Talk.openingAt(d, n - 1) + '.' }; }
     return null;
   }
 
   /* Leaves out the reason that only repeats what a big mistake is. */
-  function reason(why) { return /better game/.test(why) ? '' : ' ' + why; }
+  function reason(why) { return /big advantage/.test(why) ? '' : ' ' + why; }
 
   function recapture(d, n) { return n > 1 && d.moves[n - 1].slice(2, 4) === d.moves[n - 2].slice(2, 4); }
 
@@ -199,7 +199,7 @@ var Review = (function () {
     if (k) {
       text += k.text;
       if (k.better && better) { text += ' Better was ' + sanAt(g, n - 1, better) + '.'; b = Rules.parse(better); }
-    } else { text += { book: ', a book move.', best: ', the best move.', good: ', a good move.', slight: ', a small inaccuracy.' }[grade(d, n)] || ', a fair move.'; }
+    } else { text += { book: ', a book move.', best: ', the best move.', good: ', a good move.', slight: ', an inaccuracy.' }[grade(d, n)] || ', a fair move.'; }
     while (next <= last && !key(g, next)) { next++; }
     Hand.show({ pos: g.line[n], legal: [], black: d.side < 0, marks: marks, arrow: b && [b.f, b.t] });
     Screen.say(text);
@@ -207,7 +207,7 @@ var Review = (function () {
       ['Menu', function () { summary(g); }],
       ['Back', function () { if (n > 1) { walk(g, n - 1); } }],
       ['Next', function () { if (n < last) { walk(g, n + 1); } }],
-      ['Next key move', function () { if (next <= last) { walk(g, next); } else { Screen.say('No more key moves after this one.'); } }]
+      ['Next key move', function () { if (next <= last) { walk(g, next); } else { Screen.say('No more key moves.'); } }]
     ]);
   }
 

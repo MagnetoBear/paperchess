@@ -49,8 +49,8 @@ var Game = (function () {
   }
 
   var HOW = {
-    checkmate: 'checkmate', resigned: 'resignation', stalemate: 'stalemate', material: 'too few pieces left',
-    repetition: 'the same position three times', fifty: 'fifty moves without progress'
+    checkmate: 'checkmate', resigned: 'resignation', stalemate: 'stalemate', material: 'insufficient material',
+    repetition: 'repetition', fifty: 'the fifty-move rule'
   };
   /* Such as "You won by checkmate." */
   function verdict(g) {

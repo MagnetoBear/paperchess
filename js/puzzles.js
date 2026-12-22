@@ -10,7 +10,7 @@ var Puzzles = (function () {
     x = new XMLHttpRequest();
     x.open('GET', 'puzzles/puzzles.txt');
     x.onload = function () { all = x.responseText.trim().split('\n'); then(); };
-    x.onerror = function () { Screen.page([{ title: 'Puzzles' }, { text: 'The puzzles could not be loaded. They need internet once, until PaperChess is saved on this device.' }, { row: 'Home', go: App.home }]); };
+    x.onerror = function () { Screen.page([{ title: 'Puzzles' }, { text: 'Could not load the puzzles. Connect to the internet and try again.' }, { row: 'Home', go: App.home }]); };
     x.send();
   }
 
@@ -45,7 +45,7 @@ var Puzzles = (function () {
     if (now.last) { marks[now.last.f] = marks[now.last.t] = 'last'; }
     if (now.hint) { marks[now.hint.f] = 'hint'; }
     Hand.show({ pos: now.pos, legal: mine ? Rules.moves(now.pos) : [], black: now.side < 0, marks: marks, move: move, promote: promote });
-    Screen.say(choice ? 'Which piece should the pawn become?' : now.text || (now.side > 0 ? 'White' : 'Black') + ' to move. Find the best move.');
+    Screen.say(choice ? 'Promote to:' : now.text || (now.side > 0 ? 'White' : 'Black') + ' to move. Find the best move.');
     Screen.row(choice || [['Menu', menu], now.over ? ['Next', next] : now.hint ? ['Show', show] : ['Hint', hint], ['Refresh', Screen.refresh]]);
   }
 
@@ -66,7 +66,7 @@ var Puzzles = (function () {
   function move(s) {
     if (s !== now.moves[now.at] && !mates(s)) { fail(); now.text = 'Not that one. Try again.'; draw(); return; }
     play(s);
-    now.text = 'Yes. Go on.';
+    now.text = 'Correct. Keep going.';
     if (now.at >= now.moves.length || (Rules.inCheck(now.pos) && !Rules.moves(now.pos).length)) { finish(); return; }
     draw();
     reply();
@@ -94,10 +94,10 @@ var Puzzles = (function () {
     Screen.page([
       { title: 'Puzzles' },
       { row: 'Back to the puzzle', go: resume },
-      now.over ? null : { row: 'Skip to another puzzle', go: function () { fail(); fresh(); } },
+      now.over ? null : { row: 'Skip this puzzle', go: function () { fail(); fresh(); } },
       { row: 'Settings', go: function () { App.settings(menu); } },
       { row: 'Home', go: App.home },
-      { text: 'Your puzzle rating: ' + Math.round(me.r) + '. Puzzles get harder as you solve them and easier when you don\u2019t. A hint counts as not solved.', quiet: true }
+      { text: 'Your puzzle rating: ' + Math.round(me.r) + '. Hints and skips lower it.', quiet: true }
     ].filter(Boolean));
   }
 

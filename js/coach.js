@@ -6,7 +6,7 @@ var Coach = (function () {
   var VALUE = [0, 1, 3, 3, 5, 9, 0], NAMES = ['', 'pawn', 'knight', 'bishop', 'rook', 'queen', 'king'];
   /* shift: added to the Elo to find the coach's level. kinds: how much each kind of mistake has cost lately. */
   var me = Store.get('coach', { shift: Store.get('coachShift', 0), kinds: { mate: 0, loose: 0, missed: 0, plan: 0 } });
-  var ABOUT = { mate: 'the safety of the king', loose: 'pieces left unguarded', missed: 'pieces that could be taken', plan: 'what the other side wants to do' };
+  var ABOUT = { mate: 'king safety', loose: 'unguarded pieces', missed: 'missed captures', plan: 'the other side\u2019s plans' };
 
   function level() {
     var aim = Elo.value() + 50 + me.shift, best = Bots.steps[0];
@@ -75,7 +75,7 @@ var Coach = (function () {
         if (lost < 20 || before[1] === d.moves[n - 1]) { retried(d); done(null); return; }
         again = retried(d) === 'again' && lastAt(d, n).kind === kind(g, n);
         slips(d).push({ n: n, kind: kind(g, n), then: '' });
-        done({ ask: (again ? 'The same question again. ' : '') + question(g, n), why: why(g, n, them, 'It') });
+        done({ ask: (again ? 'The same mistake again. ' : '') + question(g, n), why: why(g, n, them, 'It') });
       });
     });
   }
@@ -92,7 +92,7 @@ var Coach = (function () {
   /* A question first, so that the person can find it themselves. */
   function question(g, n) {
     var k = kind(g, n), them = g.line[n].turn > 0 ? 'White' : 'Black';
-    return k === 'mate' ? 'Is the king safe after this move?' : k === 'loose' ? 'What can ' + them + ' take now?' : 'What is ' + them + '\u2019s best answer to this move?';
+    return k === 'mate' ? 'Is the king safe after this move?' : k === 'loose' ? 'What can ' + them + ' take now?' : 'What is ' + them + '\u2019s best reply?';
   }
 
   /* What was wrong with move n. it: how to begin the sentence. */
@@ -101,11 +101,11 @@ var Coach = (function () {
     if (k === 'mate') { return it + ' lets ' + them + ' give checkmate' + (mate > 1 ? ' in ' + mate + ' moves.' : ' on the next move.'); }
     if (k === 'loose') { return it + ' lets ' + them + ' take the ' + NAMES[Math.abs(g.line[n].b[Rules.parse(after[1]).t])] + '.'; }
     if (k === 'missed') { return 'There was a ' + NAMES[Math.abs(g.line[n - 1].b[Rules.parse(g.data.notes[n - 1][1]).t])] + ' to take instead.'; }
-    return it + ' gives ' + them + ' a much better game.';
+    return it + ' gives ' + them + ' a big advantage.';
   }
 
   return {
     level: level, focus: focus, adjust: adjust, check: check, why: why, undone: undone, retried: retried,
-    about: function () { return focus() ? 'Lately the costliest mistakes were about ' + ABOUT[focus()] + '. The notes will come back to that.' : ''; }
+    about: function () { return focus() ? 'To work on: ' + ABOUT[focus()] + '.' : ''; }
   };
 })();

@@ -44,7 +44,7 @@ var Elo = (function () {
   }
 
   function text() {
-    return me.sd > 130 ? 'about ' + Math.round(me.r / 50) * 50 + ', still settling' : String(Math.round(me.r));
+    return me.sd > 130 ? 'about ' + Math.round(me.r / 50) * 50 : String(Math.round(me.r));
   }
 
   function line(d) {
