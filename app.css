@@ -30,7 +30,7 @@ main p.quiet { font-size: 17px; }
 .sq { position: absolute; background: #fff; }
 .sq.dark { background: #bbb; }
 .sq i, .sq b { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
-.sq i { z-index: 2; background-position: center; background-size: contain; background-repeat: no-repeat; }
+.sq i { background-position: center; background-size: contain; background-repeat: no-repeat; }
 .sq.turned i { transform: rotate(180deg); }
 /* Whole squares change shade: small marks such as dots leave traces on e-ink. */
 .sq.last, .sq.to { background: #ddd; }
@@ -55,8 +55,8 @@ main p.quiet { font-size: 17px; }
 #words button:last-child { padding-right: 2px; text-align: right; }
 #words i { display: block; width: 46px; height: 46px; background-position: center; background-size: contain; background-repeat: no-repeat; }
 #blank { position: fixed; left: 0; top: 0; right: 0; bottom: 0; background: #fff; z-index: 9; pointer-events: none; }
-#board svg { z-index: 1; position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
-#board path { fill: #555; }
+#board svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
+#board path { fill: #000; fill-opacity: .4; }
 .graph { display: block; }
 #taken .graph { margin: 0 -2px; }
 table { width: 100%; border-collapse: collapse; margin: 2px 0 12px; font-size: 18px; }

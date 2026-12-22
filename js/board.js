@@ -95,12 +95,12 @@ var Board = (function () {
   }
 
   /* The outline of an arrow, on a board 80 wide: a plain shaft from beside the piece to the middle of
-     its new square, or to the edge of a piece that stands there. A knight's arrow turns the corner as
-     the knight does. The pieces are drawn above it. */
+     its new square, or just short of it if a piece stands there. A knight's arrow turns the corner as
+     the knight does. It is see-through, so the pieces beneath it stay clear. */
   function point(from, to, black, taken) {
     var a = black ? from ^ 7 : from ^ 56, b = black ? to ^ 7 : to ^ 56;
     var x = (a & 7) * 10 + 5, y = (a >> 3) * 10 + 5, dx = (b & 7) * 10 + 5 - x, dy = (b >> 3) * 10 + 5 - y;
-    var n = Math.sqrt(dx * dx + dy * dy), ux = dx / n, uy = dy / n, vx = -uy, vy = ux, SHAFT = 0.8, HEAD = 2.6, LONG = 4.4, GAP = 3.6, END = taken ? 3 : 0, neck;
+    var n = Math.sqrt(dx * dx + dy * dy), ux = dx / n, uy = dy / n, vx = -uy, vy = ux, SHAFT = 0.8, HEAD = 2.6, LONG = 4.4, GAP = 3.6, END = taken ? 1.5 : 0, neck;
     function outline(list) {
       return 'M' + list.map(function (p) { return (x + ux * p[0] + vx * p[1]).toFixed(1) + ' ' + (y + uy * p[0] + vy * p[1]).toFixed(1); }).join('L') + 'Z';
     }

@@ -1,7 +1,7 @@
 /* The home page, settings, starting a game, and saving the app for use without internet. */
 var App = (function () {
   'use strict';
-  var VERSION = '7, 22 December 2026', offline = '', update = null, S = Store.settings, side = 0, level = Store.get('level', 1100), free = false;
+  var VERSION = '8, 22 December 2026', offline = '', update = null, S = Store.settings, side = 0, level = Store.get('level', 1100), free = false;
 
   function unfinished(kind) { var d = Store.get(kind, null); return d && !d.how && d.moves.length ? d : null; }
   function name(d) { return d.kind === 'two' ? 'Two players' : d.kind === 'coach' ? 'Coach' : 'Bot ' + d.level; }
