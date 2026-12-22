@@ -1,0 +1,162 @@
+/* Playing a game: against a bot, against the coach, or two people on one device. */
+var Play = (function () {
+  'use strict';
+  var g = null, hint = null, asking = null, thinking = false, NAMES = ['', 'pawn', 'knight', 'bishop', 'rook', 'queen', 'king'];
+
+  function mine() { var d = g.data; return !d.how && (d.kind === 'two' || Game.now(g).turn === d.side); }
+  function who() { return g.data.kind === 'coach' ? 'The coach' : 'Bot ' + g.data.level; }
+  function save() { Store.set(g.data.kind, g.data); Store.set('last', g.data.kind); }
+
+  function open(data) {
+    stop();
+    g = Game.open(data);
+    save();
+    Screen.board();
+    if (data.kind !== 'two') { Bots.warm(data.level); }
+    go();
+  }
+
+  function stop() { Bots.forget(); Lozza.forget(); hint = null; asking = null; thinking = false; }
+
+  /* Draw the position, then let whoever is to move get on with it. */
+  function go() {
+    var d = g.data;
+    draw();
+    if (d.how) { Review.ended(g, draw); return; }
+    if (mine()) { if (d.kind !== 'two') { Review.ahead(g); } return; }
+    thinking = true;
+    draw();
+    Bots.move(d, g.legal, function (m) {
+      thinking = false;
+      if (!m) { ask(who() + ' could not start.', [['Try again', go], ['Menu', menu]]); return; }
+      Game.play(g, m);
+      save();
+      go();
+    });
+  }
+
+  function draw() {
+    var d = g.data, p = Game.now(g), marks = {}, last = d.moves[d.moves.length - 1], m, two = Store.settings.two;
+    if (last) { m = Rules.parse(last); marks[m.f] = marks[m.t] = 'last'; }
+    if (hint) { marks[hint.f] = marks[hint.t] = 'hint'; }
+    Hand.show({
+      pos: p, legal: mine() && !asking ? g.legal : [], marks: marks,
+      black: d.kind === 'two' ? two === 'flip' && p.turn < 0 : d.side < 0,
+      turned: d.kind === 'two' && two === 'turn',
+      move: move, promote: promote
+    });
+    Screen.say(asking ? asking.text : line());
+    Screen.row(asking ? asking.words : words());
+  }
+
+  function line() {
+    var d = g.data, p = Game.now(g), check = Rules.inCheck(p) ? 'Check. ' : '';
+    if (d.how) { return Game.verdict(g) + (d.kind === 'two' ? '' : ' ' + Elo.line(d)); }
+    if (thinking) { return check + who() + ' is thinking'; }
+    if (hint) { return 'Hint: ' + NAMES[Math.abs(p.b[hint.f])] + ' to ' + Rules.name(hint.t); }
+    if (d.kind === 'two') { return check + (p.turn > 0 ? 'White' : 'Black') + ' to move'; }
+    return check + 'Your move';
+  }
+
+  function words() {
+    var d = g.data;
+    if (d.how) {
+      return [['Menu', menu], d.kind === 'two' ? ['Undo', undo] : ['Review', function () { Review.open(g); }], ['New game', function () { App.fresh(d.kind); }], ['Refresh', Screen.refresh]];
+    }
+    return [['Menu', menu], ['Undo', undo], ['Hint', getHint], ['Refresh', Screen.refresh]];
+  }
+
+  function ask(text, items) {
+    asking = {
+      text: text,
+      words: items.map(function (i) { return [i[0], function () { asking = null; draw(); if (i[1]) { i[1](); } }]; })
+    };
+    draw();
+  }
+
+  function promote(found) {
+    var c = Game.now(g).turn > 0 ? 'w' : 'b';
+    ask('Which piece should the pawn become?', found.map(function (m) {
+      return [{ piece: c + ' PNBRQK'.charAt(m.p), name: NAMES[m.p] }, function () { move(Rules.uci(m)); }];
+    }));
+  }
+
+  function move(m) {
+    hint = null;
+    Lozza.forget();
+    Game.play(g, m);
+    save();
+    if (g.data.kind === 'coach' && !g.data.how && Store.settings.stops) { check(); } else { go(); }
+  }
+
+  /* The coach looks at the move before answering it. */
+  function check() {
+    thinking = true;
+    draw();
+    Coach.check(g, function (warning) {
+      thinking = false;
+      if (!warning) { go(); return; }
+      ask(warning + (g.data.free ? '' : ' Taking it back means this game won\u2019t count towards your Elo.'),
+        [['Take it back', function () { g.data.free = true; Game.undo(g, 1); save(); go(); }], ['Play on', go]]);
+    });
+  }
+
+  /* Undo and hints are fine, but then the game does not count. Say so once. */
+  function allowed(then) {
+    if (g.data.free || g.data.kind === 'two') { then(); return; }
+    ask('Use undo and hints? This game then won\u2019t count towards your Elo.', [['Yes', function () { g.data.free = true; save(); then(); }], ['No', null]]);
+  }
+
+  function undo() {
+    var d = g.data, back = d.kind === 'two' || Game.now(g).turn !== d.side ? 1 : 2;
+    if (d.moves.length < back) { return; }
+    allowed(function () { stop(); Game.undo(g, back); save(); go(); });
+  }
+
+  function getHint() {
+    if (!mine()) { return; }
+    allowed(function () {
+      var at = g, n = g.data.moves.length;
+      Screen.say('Looking for a good move');
+      Review.best(g, function (m) {
+        if (g !== at || g.data.moves.length !== n || !Screen.onBoard()) { return; }
+        hint = m ? Rules.parse(m) : null;
+        draw();
+        if (!m) { Screen.say('No hint this time'); } else if (g.data.kind !== 'two') { Review.ahead(g); }
+      });
+    });
+  }
+
+  function resign() {
+    ask('Resign this game?', [['Yes', function () {
+      var side = g.data.kind === 'two' ? Game.now(g).turn : g.data.side;
+      stop();
+      Game.finish(g, 'resigned', -side);
+      save();
+      go();
+    }], ['No', go]]);
+  }
+
+  function back() { Screen.board(); go(); }
+
+  function menu() {
+    var d = g.data;
+    stop();
+    Screen.page([
+      { title: d.kind === 'two' ? 'Two players' : d.kind === 'coach' ? 'Coach' : 'Bot ' + d.level },
+      { row: 'Back to the game', go: back },
+      d.how ? null : { row: 'Resign', go: function () { Screen.board(); resign(); } },
+      { row: 'New game', go: function () { App.fresh(d.kind); } },
+      { row: 'Settings', go: function () { App.settings(menu); } },
+      { row: 'Home', go: App.home },
+      d.kind === 'two' ? { label: 'The board' } : null,
+      d.kind === 'two' ? {
+        value: Store.settings.two, pick: function (v) { Store.choose('two', v); },
+        choices: [{ name: 'Stays still', value: 'still' }, { name: 'Flips each move', value: 'flip' }, { name: 'Black\u2019s pieces turned', value: 'turn' }]
+      } : null,
+      d.kind !== 'two' && !d.how ? { text: d.free ? 'You used undo or hints, so this game doesn\u2019t count towards your Elo.' : 'This game counts towards your Elo.', quiet: true } : null
+    ].filter(Boolean));
+  }
+
+  return { open: open, stop: stop };
+})();
