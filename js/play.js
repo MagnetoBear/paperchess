@@ -119,22 +119,31 @@ var Play = (function () {
     Coach.check(g, function (found) {
       looking = false;
       if (!found) { go(); return; }
-      var note = g.data.free ? '' : ' If you take it back, this game won\u2019t count towards your Elo.';
-      var back = ['Take it back', function () { g.data.free = true; Coach.undone(g, g.data.moves.length); Game.undo(g, 1); save(); go(); }], on = ['Play on', go];
-      ask(found.ask + note, [back, ['Show why', function () { ask(found.why + note, [back, on]); }], on]);
+      var back = ['Take it back', function () { takeBack(1, how); }], on = ['Play on', go], how = 'warned';
+      ask(found.ask, [back, ['Show why', function () { how = 'told'; ask(found.why, [back, on]); }], on]);
     });
   }
 
-  /* Undo and hints are fine, but then the game does not count. Say so once. */
+  /* Against the coach a take-back counts, and tries.js keeps what was played first. */
+  function takeBack(count, how) {
+    stop();
+    Coach.undone(g, g.data.moves.length - count + 1);
+    if (g.data.kind === 'coach') { Tries.remember(g.data, count, how); }
+    Game.undo(g, count);
+    save();
+    go();
+  }
+
+  /* Hints are fine, and so is undo against a bot, but then the game does not count. Say so once. */
   function allowed(then) {
     if (g.data.free || g.data.kind === 'two') { then(); return; }
-    ask('Use undo and hints? This game won\u2019t count towards your Elo.', [['Yes', function () { g.data.free = true; save(); then(); }], ['No', null]]);
+    ask((g.data.kind === 'coach' ? 'Use hints?' : 'Use undo and hints?') + ' This game won\u2019t count towards your Elo.', [['Yes', function () { g.data.free = true; save(); then(); }], ['No', null]]);
   }
 
   function undo() {
     var d = g.data, back = d.kind === 'two' || Game.now(g).turn !== d.side ? 1 : 2;
     if (d.moves.length < back) { return; }
-    allowed(function () { stop(); Coach.undone(g, d.moves.length - back + 1); Game.undo(g, back); save(); go(); });
+    if (d.kind === 'coach') { takeBack(back, back === 1 ? 'self' : 'seen'); } else { allowed(function () { takeBack(back); }); }
   }
 
   function getHint() {

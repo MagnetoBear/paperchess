@@ -3,7 +3,7 @@ var Game = (function () {
   'use strict';
 
   /* data is what gets saved: { kind: 'bot' | 'coach' | 'two', level, side, moves, free, result, how }
-     free: undo and hints are allowed, so the game does not count. result: 1 White won, -1 Black, 0 draw. */
+     free: hints are allowed, and undo against a bot, so the game does not count. result: 1 White won, -1 Black, 0 draw. */
   function open(data) {
     var g = { data: data, line: [data.start ? Rules.fromFen(data.start) : Rules.start()], seen: {}, legal: [], taken: { '1': [], '-1': [] } };
     data.moves.forEach(function (s) { step(g, s); });

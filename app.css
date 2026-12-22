@@ -33,10 +33,12 @@ main p.quiet { font-size: 17px; }
 .sq i { background-position: center; background-size: contain; background-repeat: no-repeat; }
 .sq.turned i { transform: rotate(180deg); }
 /* Whole squares change shade: small marks such as dots leave traces on e-ink. */
-.sq.last, .sq.to { background: #ddd; }
-.sq.dark.last, .sq.dark.to { background: #999; }
+.sq.last { background: #ddd; }
+.sq.dark.last { background: #999; }
 .sq.clean, .sq.dark.clean { background: #fff; }
 .sq.clean * { visibility: hidden; }
+.sq.to b { left: 36%; top: 36%; right: 36%; bottom: 36%; border-radius: 50%; background: #666; }
+.sq.take b { left: 3%; top: 3%; right: 3%; bottom: 3%; border-radius: 50%; border: 5px solid #666; }
 .sq.sel b { border: 5px solid #000; }
 .sq.hint b { border: 5px dashed #000; }
 .sq u, .sq s { position: absolute; font: 14px/1 Arial, sans-serif; text-decoration: none; }

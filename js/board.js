@@ -49,9 +49,9 @@ var Board = (function () {
   }
 
   /* view: { b: 64 pieces, black: seen from Black's side, turned: Black's pieces upside down,
-             letters: show a-h and 1-8, arrow: [from, to], marks: { square: 'sel' | 'last' | 'to' | 'hint' } } */
+             letters: show a-h and 1-8, arrow: [from, to], marks: { square: 'sel' | 'last' | 'to' | 'take' | 'hint' } } */
   function draw(view) {
-    var i, s, v, cls, key, row, col, u, l;
+    var i, s, v, cls, key, row, col, u, l, gone = [];
     for (i = 0; i < 64; i++) {
       s = view.black ? i ^ 7 : i ^ 56;
       v = view.b[s];
@@ -62,12 +62,14 @@ var Board = (function () {
       l = view.letters && row === 7 ? 'abcdefgh'.charAt(s & 7) : '';
       key = cls + u + l;
       if (shown[i] !== key) {
+        if (/ (to|take)\b/.test(shown[i]) && !/ (to|take)\b/.test(key)) { gone.push(i); }
         shown[i] = key;
         squares[i].className = cls;
         squares[i].children[2].textContent = u;
         squares[i].children[3].textContent = l;
       }
     }
+    if (gone.length) { clean(gone); }
     key = view.arrow ? point(view.arrow[0], view.arrow[1], view.black, view.b[view.arrow[1]]) : '';
     if (shownArrow !== key) {
       if (shownArrow) { clean(under); }
@@ -88,7 +90,7 @@ var Board = (function () {
     return list;
   }
 
-  /* An arrow that goes would leave a trace on e-ink, so the squares it touched turn white for a moment. */
+  /* Arrows and dots would leave a trace on e-ink when they go, so the squares they touched turn white for a moment. */
   function clean(list) {
     list.forEach(function (i) { squares[i].classList.add('clean'); });
     setTimeout(function () { list.forEach(function (i) { squares[i].classList.remove('clean'); }); }, 200);

@@ -32,10 +32,11 @@ var Review = (function () {
     return -1;
   }
 
+  /* Moves that were taken back come first, because the Elo needs them. */
   function each(g, step, done) {
-    var n = missing(g.data);
-    if (n < 0) { done(); return; }
-    note(g, n, function (a) { if (a) { Store.set(g.data.kind, g.data); step(); each(g, step, done); } });
+    var next = Tries.unknown(g.data) || { g: g, n: missing(g.data) };
+    if (next.n < 0) { done(); return; }
+    note(next.g, next.n, function (a) { if (a) { Store.set(g.data.kind, g.data); step(); each(g, step, done); } });
   }
 
   /* While the person thinks, look at the game so far. */
@@ -68,13 +69,7 @@ var Review = (function () {
   }
 
   function own(d, n) { return ((n & 1) === 1) === (d.side > 0); }
-
-  /* The person's losses, leaving out the first moves, which say little. */
-  function losses(d) {
-    var out = [], n, l;
-    for (n = 9; n <= d.moves.length; n++) { if (own(d, n)) { l = loss(d, n); if (l !== null) { out.push(l); } } }
-    return out;
-  }
+  function complete(d) { return missing(d) < 0 && !Tries.unknown(d); }
 
   function best(g, done) {
     Lozza.ask({ start: g.data.start, moves: g.data.moves, ms: 2500, done: function (a) { done(a && a.move); } }, true);
@@ -90,7 +85,7 @@ var Review = (function () {
     }
     Lozza.forget();
     Talk.loadOpenings();
-    if (missing(d) >= 0) {
+    if (!complete(d)) {
       Screen.page([{ title: 'Review' }, { text: 'Reviewing: ' + left() + '%', id: 'done' },
         { row: 'Back to the board', go: function () { stopped = true; Play.open(d); } }, { row: 'Home', go: function () { stopped = true; App.home(); } }]);
     }
@@ -146,7 +141,7 @@ var Review = (function () {
   }
 
   function summary(g) {
-    var d = g.data, l = losses(d), wide = Math.min(document.documentElement.clientWidth, 640) - 56;
+    var d = g.data, l = Tries.losses(d), wide = Math.min(document.documentElement.clientWidth, 640) - 56;
     function through(n) { Screen.board(); walk(g, n, graph(g, document.getElementById('frame').offsetWidth, 22, function (m) { walk(g, m); })); }
     if (!d.moves.length) { Play.open(d); return; }
     Screen.page([
@@ -212,7 +207,6 @@ var Review = (function () {
   }
 
   return {
-    note: note, ahead: ahead, ended: ended, open: open, best: best, loss: loss, grade: grade, losses: losses, chance: chance,
-    complete: function (d) { return missing(d) < 0; }
+    note: note, ahead: ahead, ended: ended, open: open, best: best, loss: loss, grade: grade, chance: chance, complete: complete
   };
 })();

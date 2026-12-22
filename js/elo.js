@@ -34,8 +34,9 @@ var Elo = (function () {
     if (d.free || short(d)) { return; }
     if (d.counted && (!me.before || me.before.id !== d.id)) { return; }
     if (!d.counted) { d.counted = true; me.before = { r: me.r, sd: me.sd, id: d.id }; me.games++; }
-    m = afterResult(me.before, d.level, 80, (d.result * d.side + 1) / 2);
-    losses = Review.losses(d);
+    /* A result with take-backs in it counts for less, and only as far as it was the person's own. */
+    m = afterResult(me.before, d.level, 80 + 40 * Math.min(5, Tries.count(d)), (d.result * d.side + 1) / 2 * Tries.kept(d));
+    losses = Tries.losses(d);
     full = Review.complete(d);
     if (losses.length >= 10) { m = afterPlay(m, played(losses), full ? 440 : 600); }
     me.r = m.r;

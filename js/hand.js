@@ -9,10 +9,10 @@ var Hand = (function () {
 
   function draw() {
     var marks = v.marks;
-    /* While a piece is held, the shaded squares are where it can go. */
+    /* While a piece is held, dots show where it can go, and rings what it can take. */
     if (held >= 0) {
       marks = {};
-      if (Store.settings.dots) { v.legal.forEach(function (m) { if (m.f === held) { marks[m.t] = 'to'; } }); }
+      if (Store.settings.dots) { v.legal.forEach(function (m) { if (m.f === held) { marks[m.t] = v.pos.b[m.t] ? 'take' : 'to'; } }); }
       marks[held] = 'sel';
     }
     Board.draw({ b: v.pos.b, black: v.black, turned: v.turned, letters: Store.settings.letters, arrow: v.arrow, marks: marks });
