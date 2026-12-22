@@ -1,4 +1,5 @@
 /* The line of text above the board: what just happened, the opening's name, and the coach's notes.
+   Against a bot there are only musings on the person's turn, from musings.js.
    It reads like the notes printed beside a game in a chess book: nobody speaks, and nobody is praised or scolded.
    The coach's notes ask more than they tell, hold one idea each, and give general advice once a game. */
 var Talk = (function () {
@@ -81,22 +82,21 @@ var Talk = (function () {
 
   /* After the person's move, while the bot thinks. */
   function waiting(g) {
-    var d = g.data, n = d.moves.length, bot = colour(-d.side), a, name;
+    var d = g.data, n = d.moves.length, bot = colour(-d.side), a;
     if (!n) { return bot + ' begins.'; }
+    if (d.kind !== 'coach') { return bot + ' is thinking.'; }
     a = about(g, n);
-    if (d.kind === 'coach') { return join([deed(a), onMove(g, a)]) || bot + ' is thinking.'; }
-    name = opening(d);
-    return join([deed(a), name ? name + '.' : '', bot + ' is thinking.']);
+    return join([deed(a), onMove(g, a)]);
   }
 
   /* After the other side's move. */
   function yours(g) {
-    var d = g.data, n = d.moves.length, me = colour(d.side), a, name;
+    var d = g.data, n = d.moves.length, a, name;
     if (!n) { return d.kind === 'coach' ? 'White begins. A pawn in the middle opens the way for the pieces behind it.' : 'White begins.'; }
     a = about(g, n);
     if (d.kind === 'coach') { return deed(a) + ' ' + onReply(g, a); }
-    name = opening(d);
-    return join([deed(a), name ? name + '.' : '', me + ' to move.']);
+    name = opening(d, true);
+    return join([a.check ? 'Check.' : '', name ? name + '.' : Musings.line(g, a)]);
   }
 
   /* A note on the person's last move: what it did, never whether they were clever. */
