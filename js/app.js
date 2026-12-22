@@ -1,7 +1,10 @@
 /* The home page, settings, starting a game, and saving the app for use without internet. */
 var App = (function () {
   'use strict';
-  var VERSION = '9', offline = '', update = null, S = Store.settings, side = 0, level = Store.get('level', 1100), free = false;
+  /* While testing, a button on the home page loads a new version. With false there is no button, and a new
+     version that has been saved takes over the next time PaperChess is opened, never during a game. */
+  var UPDATE_BUTTON = true;
+  var VERSION = '10', offline = '', update = null, S = Store.settings, side = 0, level = Store.get('level', 1100), free = false;
 
   function unfinished(kind) { var d = Store.get(kind, null); return d && !d.how && d.moves.length ? d : null; }
   function name(d) { return d.kind === 'two' ? 'Two players' : d.kind === 'coach' ? 'Coach' : 'Bot ' + d.level; }
@@ -97,9 +100,13 @@ var App = (function () {
       if (e.data.total) { report(e.data.done < e.data.total ? 'Saving for offline use: ' + Math.floor(100 * e.data.done / e.data.total) + '%' : 'Saved for offline use.'); }
     });
     navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(function (r) {
-      function ready(w) { if (w && r.active && w !== r.active) { update = w; if (document.getElementById('offline')) { home(); } } }
+      function ready(w, opening) {
+        var atHome = document.getElementById('offline') && !Screen.onBoard();
+        if (!w || !r.active || w === r.active) { return; }
+        if (UPDATE_BUTTON) { update = w; if (atHome) { home(); } } else if (opening && atHome) { w.postMessage('go'); }
+      }
       if (r.active) { report('Saved for offline use.'); }
-      ready(r.waiting);
+      ready(r.waiting, true);
       r.addEventListener('updatefound', function () {
         var w = r.installing, first = !r.active;
         w.addEventListener('statechange', function () {

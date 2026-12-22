@@ -2,7 +2,7 @@
    Each file is stored under its fingerprint: a download that was cut short goes on where it stopped,
    and an update fetches only the files that changed. */
 var FILES = {
-  'index.html': ['266a792c418b', 1712],
+  'index.html': ['dc7427139710', 1712],
   'app.css': ['d411f0929ff6', 4002],
   'pieces/mpchess.js': ['f41582aa5591', 13065],
   'pieces/cburnett.js': ['cbbfd3d93b76', 8796],
@@ -24,7 +24,7 @@ var FILES = {
   'js/talk.js': ['74b6ba9a36d4', 11986],
   'js/puzzles.js': ['41a138cf072d', 4683],
   'js/play.js': ['03ac4063da63', 7578],
-  'js/app.js': ['93238bbb4064', 6696],
+  'js/app.js': ['1d05045c05f7', 7110],
   'js/openings.txt': ['a64bbe973ba0', 245631],
   'js/book.txt': ['b4b4edfe4b0b', 61867],
   'engine/maia.js': ['19a3c458d5df', 11965],
