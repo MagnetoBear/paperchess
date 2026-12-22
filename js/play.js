@@ -48,7 +48,7 @@ var Play = (function () {
         Screen.say(line());
       });
     }
-    timers = [setTimeout(function () { give(false); }, 6000), setTimeout(function () { give(true); }, 25000)];
+    timers = [setTimeout(function () { give(false); }, Coach.focus() && Talk.risky(g) ? 4000 : 6000), setTimeout(function () { give(true); }, 25000)];
   }
 
   function draw() {
@@ -120,7 +120,7 @@ var Play = (function () {
       looking = false;
       if (!found) { go(); return; }
       var note = g.data.free ? '' : ' If the move is taken back, this game won\u2019t count towards your Elo.';
-      var back = ['Take it back', function () { g.data.free = true; Game.undo(g, 1); save(); go(); }], on = ['Play on', go];
+      var back = ['Take it back', function () { g.data.free = true; Coach.undone(g, g.data.moves.length); Game.undo(g, 1); save(); go(); }], on = ['Play on', go];
       ask(found.ask + note, [back, ['Show why', function () { ask(found.why + note, [back, on]); }], on]);
     });
   }
@@ -134,7 +134,7 @@ var Play = (function () {
   function undo() {
     var d = g.data, back = d.kind === 'two' || Game.now(g).turn !== d.side ? 1 : 2;
     if (d.moves.length < back) { return; }
-    allowed(function () { stop(); Game.undo(g, back); save(); go(); });
+    allowed(function () { stop(); Coach.undone(g, d.moves.length - back + 1); Game.undo(g, back); save(); go(); });
   }
 
   function getHint() {

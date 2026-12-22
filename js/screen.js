@@ -12,7 +12,8 @@ var Screen = (function () {
     return e;
   }
 
-  /* items: { title } | { text, quiet } | { label } | { row, note, value, go } | { choices, value, pick } */
+  /* items: { title } | { text, quiet } | { label } | { row, note, value, go } | { choices, value, pick }
+     | { element } */
   function page(items) {
     list.innerHTML = '';
     items.forEach(function (it, n) {
@@ -29,6 +30,7 @@ var Screen = (function () {
         e.addEventListener('click', it.go);
       }
       if (it.choices) { e = choices(it); }
+      if (it.element) { e = it.element; }
       if (it.id) { e.id = it.id; }
       list.appendChild(e);
     });
@@ -96,6 +98,9 @@ var Screen = (function () {
     });
   }
 
+  /* Anything else in the place of the taken pieces, such as the review's graph. */
+  function strip(element) { shownTaken = ''; taken.innerHTML = ''; taken.appendChild(element); }
+
   /* Clears what earlier pictures left behind on the screen: white for a moment, then everything drawn again. */
   function refresh() {
     var b = document.getElementById('blank');
@@ -107,5 +112,5 @@ var Screen = (function () {
   }
 
   window.addEventListener('resize', function () { if (!play.hidden) { Board.fit(); } });
-  return { page: page, board: board, say: say, row: row, count: count, refresh: refresh, onBoard: function () { return !play.hidden; } };
+  return { page: page, board: board, say: say, row: row, count: count, strip: strip, refresh: refresh, onBoard: function () { return !play.hidden; } };
 })();

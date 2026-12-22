@@ -54,7 +54,7 @@ var Lozza = (function () {
     if (p[0] === 'info' && p.indexOf('pv') > 0) {
       at = p.indexOf('score');
       if (at > 0 && p.indexOf('upperbound') < 0 && p.indexOf('lowerbound') < 0) {
-        busy.found = { score: p[at + 1] === 'mate' ? mate(+p[at + 2]) : +p[at + 2], line: p.slice(p.indexOf('pv') + 1).filter(Boolean), depth: +p[p.indexOf('depth') + 1] };
+        busy.found = { score: score(+p[at + 2]), line: p.slice(p.indexOf('pv') + 1).filter(Boolean), depth: +p[p.indexOf('depth') + 1] };
       }
     }
     if (p[0] === 'bestmove') {
@@ -64,8 +64,12 @@ var Lozza = (function () {
     }
   }
 
-  /* Mate in n becomes a very large score, larger the sooner it comes. */
-  function mate(n) { return n > 0 ? 30000 - n : -30000 - n; }
+  /* Lozza writes checkmate as 20000 less the half-moves until then. Here it becomes 30000 less the moves,
+     far away from every other score. */
+  function score(s) {
+    var left = 20000 - Math.abs(s);
+    return left > 1000 ? s : (s > 0 ? 1 : -1) * (30000 - Math.ceil(left / 2));
+  }
 
   function next() {
     var q;

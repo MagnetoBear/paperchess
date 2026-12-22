@@ -15,6 +15,17 @@ var Bots = (function () {
     2100: { nodes: 150 },
     2300: { nodes: 1700 }
   };
+  /* Levels in between, for the coach, who moves up and down in smaller steps. */
+  var BETWEEN = {
+    600: { net: 1100, spread: 2.35, floor: 0.0015 },
+    800: { net: 1100, spread: 1.9, floor: 0.003 },
+    1000: { net: 1100, spread: 1.57, floor: 0.005 },
+    1200: { net: 1100, spread: 1.25, floor: 0.008 },
+    1400: { net: 1500, spread: 1.15, floor: 0.015 },
+    1600: { net: 1900, spread: 0.75, floor: 0.025 }
+  };
+  function settings(level) { return LEVELS[level] || BETWEEN[level]; }
+
   /* Lozza always plays the same moves, so its first few come from Maia instead. */
   var OPENING = { net: 1900, spread: 0.7, floor: 0.05 }, OPENING_MOVES = 8;
   var turn = 0;
@@ -24,7 +35,7 @@ var Bots = (function () {
 
   /* done gets the bot's move, or null if its engine could not run. */
   function move(data, legal, done) {
-    var mine = ++turn, from = Date.now(), L = LEVELS[data.level];
+    var mine = ++turn, from = Date.now(), L = settings(data.level);
     function answer(m) {
       if (mine !== turn) { return; }
       setTimeout(function () { if (mine === turn) { done(m); } }, m ? Math.max(0, pause(data.level) - (Date.now() - from)) : 0);
@@ -40,7 +51,8 @@ var Bots = (function () {
 
   return {
     levels: Object.keys(LEVELS).map(Number), move: move,
-    warm: function (level) { Maia.warm((LEVELS[level].net ? LEVELS[level] : OPENING).net); },
+    steps: Object.keys(LEVELS).concat(Object.keys(BETWEEN)).map(Number).sort(function (a, b) { return a - b; }),
+    warm: function (level) { Maia.warm((settings(level).net ? settings(level) : OPENING).net); },
     forget: function () { turn++; Maia.forget(); }
   };
 })();

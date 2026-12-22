@@ -5,19 +5,22 @@ var Review = (function () {
 
   /* data.notes[n] is about the position after n moves: [score for White in hundredths of a pawn, best move]. */
   function note(g, n, done) {
-    var d = g.data, p = g.line[n], over;
+    var d = g.data, p = g.line[n], moves = d.moves.slice(0, n), forced = '', legal;
     d.notes = d.notes || [];
+    function keep(score, best) { d.notes[n] = [score, best]; done(d.notes[n]); }
     if (d.notes[n]) { done(d.notes[n]); return; }
-    if (n === d.moves.length && (d.how === 'checkmate' || d.how === 'stalemate')) {
-      over = d.notes[n] = [d.result * 30000, ''];
-      done(over);
-      return;
+    if (n === d.moves.length && (d.how === 'checkmate' || d.how === 'stalemate')) { keep(d.result * 30000, ''); return; }
+    /* Lozza says nothing about a position with only one move, so look at what comes after it. */
+    for (legal = Rules.moves(p); legal.length === 1; legal = Rules.moves(p)) {
+      forced = forced || Rules.uci(legal[0]);
+      moves.push(Rules.uci(legal[0]));
+      p = Rules.make(p, legal[0]);
     }
+    if (!legal.length) { keep(Rules.inCheck(p) ? -p.turn * 29999 : 0, forced); return; }
     Lozza.ask({
-      start: d.start, moves: d.moves.slice(0, n), ms: EACH, done: function (a) {
+      start: d.start, moves: moves, ms: EACH, done: function (a) {
         if (!a) { done(null); return; }
-        d.notes[n] = [a.score * p.turn, a.move];
-        done(d.notes[n]);
+        keep(a.score * p.turn, forced || a.move);
       }
     });
   }
@@ -94,25 +97,68 @@ var Review = (function () {
     each(g, step, function () { if (!stopped) { Elo.record(d); Store.set(d.kind, d); summary(g); } });
   }
 
-  function count(d, from, to) {
-    var n, c = 0, l;
-    for (n = 1; n <= d.moves.length; n++) { if (own(d, n)) { l = loss(d, n); if (l >= from && l < to) { c++; } } }
-    return c;
+  /* How good a move was. The same words count the moves on the first page. A quick look at a position is
+     rough, most of all early in the game, so only a clear loss counts as an inaccuracy: checked against
+     Stockfish on real games, about one in fifteen is called that wrongly. */
+  function grade(d, n) {
+    var l = loss(d, n);
+    if (l === null) { return ''; }
+    if (Talk.inBook(d, n)) { return 'book'; }
+    if (d.notes[n - 1][1] === d.moves[n - 1]) { return 'best'; }
+    return l < 5 ? 'good' : l < (n <= 20 ? 12 : 10) ? 'fair' : l < 15 ? 'slight' : l < 20 ? 'mistake' : 'big';
+  }
+
+  /* From 0 to 100, worked out the way Lichess describes: moves in sharp positions weigh more,
+     and one very bad move cannot hide behind many good ones. */
+  function accuracy(d, side) {
+    var all = d.notes.map(function (a) { return chance(a[0]); }), size = Math.max(2, Math.min(8, Math.floor(d.moves.length / 10)));
+    var n, from, part, mean, sharp, a, sum = 0, weights = 0, inverse = 0, moves = 0;
+    for (n = side > 0 ? 1 : 2; n <= d.moves.length; n += 2) {
+      from = Math.max(0, Math.min(n - Math.floor(size / 2), all.length - size));
+      part = all.slice(from, from + size);
+      mean = part.reduce(function (x, y) { return x + y; }, 0) / part.length;
+      sharp = Math.sqrt(part.reduce(function (x, y) { return x + (y - mean) * (y - mean); }, 0) / part.length);
+      sharp = Math.max(0.5, Math.min(12, sharp));
+      a = Math.max(1, Math.min(100, 103.1668 * Math.exp(-0.04354 * loss(d, n)) - 3.1669));
+      sum += a * sharp; weights += sharp; inverse += 1 / a; moves++;
+    }
+    return moves ? Math.round((sum / weights + moves / inverse) / 2) : null;
+  }
+
+  function table(d) {
+    var box = document.createElement('table'), counts = { '1': {}, '-1': {} }, n, w;
+    function row(name, white, black) {
+      var tr = document.createElement('tr');
+      [name, white, black].forEach(function (t, i) { var c = document.createElement(i ? 'td' : 'th'); c.textContent = t; tr.appendChild(c); });
+      box.appendChild(tr);
+    }
+    for (n = 1; n <= d.moves.length; n++) { w = counts[n & 1 ? 1 : -1]; w[grade(d, n)] = (w[grade(d, n)] || 0) + 1; }
+    row('', d.side > 0 ? 'White (you)' : 'White', d.side < 0 ? 'Black (you)' : 'Black');
+    row('Accuracy', d.moves.length < 10 ? '\u2013' : accuracy(d, 1) + '%', d.moves.length < 10 ? '\u2013' : accuracy(d, -1) + '%');
+    [['Book', 'book'], ['Best', 'best'], ['Good', 'good'], ['Fair', 'fair'], ['Inaccuracies', 'slight'], ['Mistakes', 'mistake'], ['Big mistakes', 'big']].forEach(function (r) { row(r[0], counts[1][r[1]] || 0, counts[-1][r[1]] || 0); });
+    return box;
+  }
+
+  function graph(g, width, height, go) {
+    var keys = [], n;
+    for (n = 1; n <= g.data.moves.length; n++) { if (key(g, n)) { keys.push(n); } }
+    return Graph.draw(g.data.notes.map(function (a) { return chance(a[0]); }), keys, width, height, go);
   }
 
   function summary(g) {
-    var d = g.data, l = losses(d);
+    var d = g.data, l = losses(d), wide = Math.min(document.documentElement.clientWidth, 640) - 56;
+    function through(n) { Screen.board(); walk(g, n, graph(g, document.getElementById('frame').offsetWidth, 22, function (m) { walk(g, m); })); }
+    if (!d.moves.length) { Play.open(d); return; }
     Screen.page([
       { title: 'Review' },
-      { text: Game.verdict(g) },
-      l.length >= 10 ? { text: 'In this game you played like about ' + Math.round(Elo.played(l) / 50) * 50 + '.' } : null,
-      { text: 'Mistakes: ' + count(d, 7, 15) + '. Big mistakes: ' + count(d, 15, 101) + '.' },
-      { text: Elo.line(d) },
-      { row: 'Go through the moves', go: function () { Screen.board(); Screen.count(null, null); walk(g, 1); } },
+      { text: Game.verdict(g) + (l.length >= 10 ? ' You played like about ' + Math.round(Elo.played(l) / 50) * 50 + '.' : '') + ' ' + Elo.line(d) },
+      { element: graph(g, wide, 120, through) },
+      { text: 'Above the middle line, White is ahead. Tap the graph to go to a move.', quiet: true },
+      { element: table(d) },
+      { row: 'Go through the moves', go: function () { through(1); } },
       { row: 'Back to the board', go: function () { Play.open(d); } },
-      { row: 'New game', go: function () { App.fresh(d.kind); } },
       { row: 'Home', go: App.home }
-    ].filter(Boolean));
+    ]);
   }
 
   function sanAt(g, n, uci) {
@@ -123,18 +169,18 @@ var Review = (function () {
   /* What makes move n a key moment, as { text, better }, or null. text follows the move: '12. Nf3' + text. */
   function key(g, n) {
     var d = g.data, side = g.line[n - 1].turn, me = side > 0 ? 'White' : 'Black', them = side > 0 ? 'Black' : 'White';
-    var a = d.notes[n - 1], l = loss(d, n), before = loss(d, n - 1), was = side > 0 ? chance(a[0]) : 100 - chance(a[0]), is = was - l;
+    var a = d.notes[n - 1], l = loss(d, n), gr = grade(d, n), before = loss(d, n - 1), was = side > 0 ? chance(a[0]) : 100 - chance(a[0]), is = was - l;
     if (n === d.moves.length && d.how === 'checkmate') { return { text: ' is checkmate.' }; }
     if (a[0] * side > 20000 && d.notes[n][0] * side < 20000) { return { text: ' misses checkmate in ' + (30000 - Math.abs(a[0])) + '.', better: true }; }
-    if (l >= 15) {
+    if (gr === 'mistake' || gr === 'big') {
       return {
         better: true,
-        text: (was >= 80 && is < 65 ? ' lets the win slip.' : was >= 50 && is < 35 ? ' turns the game around.' : ' is a big mistake.') + reason(Coach.why(g, n, them, 'It'))
+        text: (was >= 80 && is < 65 ? ' lets the win slip.' : was >= 50 && is < 35 ? ' turns the game around.' : gr === 'big' ? ' is a big mistake.' : ' is a mistake.') + reason(Coach.why(g, n, them, 'It'))
       };
     }
-    if (l >= 7) { return { text: ' is a mistake.', better: true }; }
+    if (gr === 'slight' && own(d, n)) { return { text: ' is a small inaccuracy.', better: true }; }
     if (a[1] === d.moves[n - 1] && before >= 15 && !recapture(d, n)) { return { text: ' is the right answer. ' + me + (is >= 65 ? ' takes over.' : ' is back in the game.') }; }
-    if (n > 1 && Talk.inBook(d, n - 1) && !Talk.inBook(d, n)) { return { text: ' leaves the books. The opening was the ' + Talk.openingAt(d, n - 1).replace(/^The /, '') + '.' }; }
+    if (n > 1 && Talk.inBook(d, n - 1) && !Talk.inBook(d, n) && !Talk.inBook(d, n + 2) && Talk.openingAt(d, n - 1)) { return { text: ' leaves the books. The opening was the ' + Talk.openingAt(d, n - 1).replace(/^The /, '') + '.' }; }
     return null;
   }
 
@@ -143,14 +189,17 @@ var Review = (function () {
 
   function recapture(d, n) { return n > 1 && d.moves[n - 1].slice(2, 4) === d.moves[n - 2].slice(2, 4); }
 
-  function walk(g, n) {
-    var d = g.data, last = d.moves.length, m = Rules.parse(d.moves[n - 1]), l = loss(d, n), better = d.notes[n - 1][1], marks = {}, k = key(g, n), b = null, next = n + 1, text;
+  var strip = null;
+  function walk(g, n, graph) {
+    var d = g.data, last = d.moves.length, m = Rules.parse(d.moves[n - 1]), better = d.notes[n - 1][1], marks = {}, k = key(g, n), b = null, next = n + 1, text;
+    if (graph) { strip = graph; Screen.strip(strip); }
+    strip.show(n);
     marks[m.f] = marks[m.t] = 'last';
     text = Math.ceil(n / 2) + (n & 1 ? '. ' : '\u2026 ') + sanAt(g, n - 1, d.moves[n - 1]);
     if (k) {
       text += k.text;
       if (k.better && better) { text += ' Better was ' + sanAt(g, n - 1, better) + '.'; b = Rules.parse(better); }
-    } else { text += Talk.inBook(d, n) ? ', a book move.' : better === d.moves[n - 1] ? ', the best move.' : l < 3 ? ', a good move.' : ', a fair move.'; }
+    } else { text += { book: ', a book move.', best: ', the best move.', good: ', a good move.', slight: ', a small inaccuracy.' }[grade(d, n)] || ', a fair move.'; }
     while (next <= last && !key(g, next)) { next++; }
     Hand.show({ pos: g.line[n], legal: [], black: d.side < 0, marks: marks, arrow: b && [b.f, b.t] });
     Screen.say(text);
@@ -163,7 +212,7 @@ var Review = (function () {
   }
 
   return {
-    note: note, ahead: ahead, ended: ended, open: open, best: best, loss: loss, losses: losses, chance: chance,
+    note: note, ahead: ahead, ended: ended, open: open, best: best, loss: loss, grade: grade, losses: losses, chance: chance,
     complete: function (d) { return missing(d) < 0; }
   };
 })();

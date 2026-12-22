@@ -37,6 +37,7 @@ var Game = (function () {
 
   function undo(g, count) {
     g.data.moves.splice(Math.max(0, g.data.moves.length - count));
+    if (g.data.retry > g.data.moves.length + 1) { g.data.retry = 0; }
     g.data.how = ''; g.data.result = null;
     if (g.data.notes) { g.data.notes.length = Math.min(g.data.notes.length, g.data.moves.length + 1); }
     var again = open(g.data);

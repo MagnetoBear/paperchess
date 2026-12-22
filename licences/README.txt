@@ -6,6 +6,7 @@ engine/maia-*.bin  Networks of Maia (https://github.com/CSSLab/maia-chess), GPL-
 engine/lozza.*     Lozza 8 by Colin Jenkins (https://github.com/op12no2/lozza), see lozza.txt,
                    changed by tools/make-lozza.js.
 puzzles/           From the Lichess puzzle database (https://database.lichess.org), CC0.
+js/book.txt        Positions from those openings and from Lichess games, CC0.
 js/openings.txt    Opening names from https://github.com/lichess-org/chess-openings, CC0.
 
 Pieces, as distributed with Lichess (https://github.com/lichess-org/lila):

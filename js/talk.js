@@ -4,16 +4,19 @@
    The coach's notes ask more than they tell, hold one idea each, and give general advice once a game. */
 var Talk = (function () {
   'use strict';
-  var NAMES = ['', 'pawn', 'knight', 'bishop', 'rook', 'queen', 'king'], VALUE = [0, 1, 3, 3, 5, 9, 100], openings = null;
+  var NAMES = ['', 'pawn', 'knight', 'bishop', 'rook', 'queen', 'king'], VALUE = [0, 1, 3, 3, 5, 9, 100], openings = null, book = '', known = {};
 
+  function load(file, then) {
+    var x = new XMLHttpRequest();
+    x.open('GET', file);
+    x.onload = function () { then(x.responseText); };
+    x.send();
+  }
   function loadOpenings() {
-    var x;
     if (openings !== null) { return; }
     openings = '';
-    x = new XMLHttpRequest();
-    x.open('GET', 'js/openings.txt');
-    x.onload = function () { openings = x.responseText; };
-    x.send();
+    load('js/openings.txt', function (t) { openings = t; });
+    load('js/book.txt', function (t) { book = t; known = {}; });
   }
 
   function nameAfter(d, n) {
@@ -31,10 +34,19 @@ var Talk = (function () {
     return name;
   }
 
-  /* Is move n one that the opening books know? */
+  /* Does move n lead to a well-known position: from the opening books, or common in real games? */
   function inBook(d, n) {
-    return !d.start && n <= 16 && Boolean(openings) && openings.indexOf('\n' + d.moves.slice(0, n).join('')) >= 0;
+    var key, p, i;
+    if (d.start || n > 16 || n < 1 || !book) { return false; }
+    key = d.moves.slice(0, n).join('');
+    if (known[key] === undefined) {
+      p = Rules.start();
+      for (i = 0; i < n; i++) { p = Rules.make(p, Rules.parse(d.moves[i])); }
+      known[key] = book.indexOf('\n' + Rules.mark(p) + '\n') >= 0;
+    }
+    return known[key];
   }
+
   /* The name the opening had by move n. */
   function openingAt(d, n) { for (n = Math.min(n, 16); n > 0 && openings; n--) { if (nameAfter(d, n)) { return nameAfter(d, n); } } return ''; }
 
@@ -134,7 +146,10 @@ var Talk = (function () {
   function onMove(g, a) {
     var d = g.data, n = d.moves.length, loss = Review.loss(d, n), best = d.notes && d.notes[n - 1] && d.notes[n - 1][1] === d.moves[n - 1];
     var bot = colour(-a.side), piece = NAMES[a.kind], before = n > 2 ? Rules.parse(d.moves[n - 3]) : null, last = n > 1 ? Rules.parse(d.moves[n - 2]) : null;
-    if (loss !== null && loss >= 10) { return ['It gives ' + bot + ' a chance.', 'There was something better.', bot + ' may be glad to see it.'][(n >> 1) % 3]; }
+    if (Coach.retried(d) === 'found') { return 'The second look found a sounder move.'; }
+    if (Coach.retried(d) === 'better') { return 'Safer than before, though more was possible.'; }
+    if (Review.grade(d, n) === 'mistake' || Review.grade(d, n) === 'big') { return 'A mistake. There was something better.'; }
+    if (Review.grade(d, n) === 'slight') { return 'A small inaccuracy. There was something better.'; }
     if (a.castled) { return 'The king is safer now, and the rook has joined the game.'; }
     if (a.took && last && last.t === a.m.t) { return 'The exchange is made.'; }
     if (a.took > 1 && !Rules.attacked(a.is.b, a.m.t, -a.side)) { return 'It stood unguarded.'; }
@@ -155,6 +170,12 @@ var Talk = (function () {
     return d.said[key] === d.moves.length;
   }
 
+  /* Reminders about the kind of mistake that has cost this person most. */
+  var FOCUS = {
+    loose: 'Is every piece of {me}\u2019s guarded?', missed: 'Is anything of {them}\u2019s standing unguarded?',
+    mate: 'Which squares around {me}\u2019s king can {them} reach?', plan: 'What would {them} like to play next?'
+  };
+
   /* What to look at next: first what the last move did, then the plan. */
   function onReply(g, a) {
     var d = g.data, b = a.is.b, side = d.side, n = d.moves.length, me = colour(side), name = opening(d, true), own = side > 0 ? 0 : 56, home, s, lead, pieces = 0;
@@ -164,6 +185,9 @@ var Talk = (function () {
     }
     if (loose(a.is, side) >= 0) { return once(d, 'risk') ? 'Something is under attack. What does ' + colour(-side) + ' want to take?' : 'What does it threaten?'; }
     if (name) { return name + '.'; }
+    if (n >= 8 && FOCUS[Coach.focus()] && (once(d, 'focus') || (n >= 20 && once(d, 'focus2')) || (n >= 34 && once(d, 'focus3')))) {
+      return FOCUS[Coach.focus()].replace('{me}', me).replace('{them}', colour(-side));
+    }
     for (s = 0; s < 64; s++) { if (b[s] && Math.abs(b[s]) > 1 && Math.abs(b[s]) < 6) { pieces++; } }
     lead = material(b, side);
     if (n >= 14 && n < 40 && (a.is.cas & (side > 0 ? 3 : 12)) && once(d, 'castle')) { return me + '\u2019s king still stands in the middle. Castling would bring it to safety.'; }
@@ -183,5 +207,8 @@ var Talk = (function () {
     return me + ' to move.';
   }
 
-  return { inBook: inBook, openingAt: openingAt, waiting: waiting, yours: yours, clue: clue, deed: function (g) { return deed(about(g, g.data.moves.length)); }, loadOpenings: loadOpenings, material: material };
+  /* Is a piece of the person's in danger, for someone who often loses pieces that way? */
+  function risky(g) { return Coach.focus() === 'loose' && loose(Game.now(g), g.data.side) >= 0; }
+
+  return { risky: risky, inBook: inBook, openingAt: openingAt, waiting: waiting, yours: yours, clue: clue, deed: function (g) { return deed(about(g, g.data.moves.length)); }, loadOpenings: loadOpenings, material: material };
 })();

@@ -1,7 +1,7 @@
 /* The home page, settings, starting a game, and saving the app for use without internet. */
 var App = (function () {
   'use strict';
-  var offline = '', update = null, S = Store.settings, side = 0, level = Store.get('level', 1100), free = false;
+  var VERSION = '5, 22 December 2026', offline = '', update = null, S = Store.settings, side = 0, level = Store.get('level', 1100), free = false;
 
   function unfinished(kind) { var d = Store.get(kind, null); return d && !d.how && d.moves.length ? d : null; }
   function name(d) { return d.kind === 'two' ? 'Two players' : d.kind === 'coach' ? 'Coach' : 'Bot ' + d.level; }
@@ -32,7 +32,7 @@ var App = (function () {
     items = [{ title: kind === 'two' ? 'Two players' : kind === 'coach' ? 'Coach' : 'Play a bot' }];
     if (old) { items.push({ row: 'Continue your game', note: name(old) + ', move ' + (Math.floor(old.moves.length / 2) + 1), go: function () { Play.open(old); } }); }
     if (kind === 'coach') {
-      items.push({ text: 'The coach plays a little above your level and changes with you. Short notes follow the game, and after a big mistake you can take the move back.' });
+      items.push({ text: 'The coach plays a little above your level and changes with you. Short notes follow the game, and after a big mistake you can take the move back.' }, { text: 'It now plays at about ' + Coach.level() + '. ' + Coach.about(), quiet: true });
     }
     if (kind === 'bot') {
       items.push({ label: 'Level, as an approximate Elo' }, { value: level, pick: function (v) { level = v; Store.set('level', v); }, choices: Bots.levels.map(function (l) { return { name: String(l), value: l }; }) });
@@ -71,7 +71,8 @@ var App = (function () {
       { label: 'Review the game while you think' }, onOff('ahead'),
       { label: 'Coach stops you after a big mistake' }, onOff('stops'),
       { row: 'Back', go: back },
-      { row: 'About', go: function () { about(back); } }
+      { row: 'About', go: function () { about(back); } },
+      { text: 'Version ' + VERSION, quiet: true }
     ]);
   }
 

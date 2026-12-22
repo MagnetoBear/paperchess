@@ -188,5 +188,12 @@
     return s;
   }
 
-  root.Rules = { start: start, fromFen: fromFen, moves: moves, make: make, inCheck: inCheck, attacked: attacked, king: king, key: key, ending: ending, uci: uci, parse: parse, san: san, name: name };
+  /* A short fingerprint of what stands where and who is to move, for looking positions up in a list. */
+  function mark(pos) {
+    var h = pos.turn > 0 ? 7 : 11, i;
+    for (i = 0; i < 64; i++) { h = (h * 31 + pos.b[i] + 6) % 4294967291; }
+    return h.toString(36);
+  }
+
+  root.Rules = { start: start, fromFen: fromFen, moves: moves, make: make, inCheck: inCheck, attacked: attacked, king: king, key: key, ending: ending, uci: uci, parse: parse, san: san, name: name, mark: mark };
 })(typeof window !== 'undefined' ? window : this);
