@@ -21,7 +21,7 @@ var FILES = {
   'js/coach.js': ['ce1c03336b96', 2224],
   'js/puzzles.js': ['b39cbd134305', 4734],
   'js/play.js': ['14bc87c07566', 6284],
-  'js/app.js': ['ef938fdc304c', 6778],
+  'js/app.js': ['0bf70b5d6b79', 6906],
   'engine/maia.js': ['19a3c458d5df', 11965],
   'engine/maia-1100.bin': ['79209cd2e2ac', 2303136],
   'engine/lozza.js': ['868a149b5ec9', 120609],

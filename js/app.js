@@ -42,7 +42,10 @@ var App = (function () {
     }
     if (kind === 'bot') {
       free = false;
-      items.push({ label: 'Undo and hints' }, { value: false, pick: function (v) { free = v; }, choices: [{ name: 'Off', value: false }, { name: 'On, and the game won\u2019t count towards your Elo', value: true }] });
+      items.push({ label: 'Undo and hints' }, {
+        value: false, choices: [{ name: 'Off', value: false }, { name: 'On', value: true }],
+        pick: function (v) { free = v; document.getElementById('note').textContent = v ? 'This game won\u2019t count towards your Elo.' : '\u00a0'; }
+      }, { text: '\u00a0', quiet: true, id: 'note' });
     }
     items.push({
       row: 'Start', note: old ? 'This ends your unfinished game' : '', go: function () {
