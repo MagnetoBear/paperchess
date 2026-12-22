@@ -12,11 +12,21 @@ function grey(svg) {
   });
 }
 
+// The drawings fill their square differently. This brings the kings of all styles to the same height, about
+// 85% of the square, and with them the line the pieces stand on. A whole style changes evenly, around its centre.
+const SIZE = { mpchess: 1.07, cburnett: 1.09, merida: 1, celtic: 0.92 };
+function resize(svg, by) {
+  return svg.replace(/viewBox="([^"]+)"/, (all, box) => {
+    const [x, y, w, h] = box.split(/[ ,]+/).map(Number);
+    return by === 1 ? all : 'viewBox="' + [x + (w - w / by) / 2, y + (h - h / by) / 2, w / by, h / by].map(n => +n.toFixed(3)).join(' ') + '"';
+  });
+}
+
 ['mpchess', 'cburnett', 'merida', 'celtic'].forEach(set => {
   const out = {};
   for (const c of 'wb') {
     for (const p of 'PNBRQK') {
-      out[c + p] = grey(fs.readFileSync(process.argv[2] + '/' + set + '/' + c + p + '.svg', 'utf8')).replace(/\s+/g, ' ').trim();
+      out[c + p] = resize(grey(fs.readFileSync(process.argv[2] + '/' + set + '/' + c + p + '.svg', 'utf8')), SIZE[set]).replace(/\s+/g, ' ').trim();
     }
   }
   fs.writeFileSync(__dirname + '/../pieces/' + set + '.js', 'PIECES.' + set + ' = ' + JSON.stringify(out, null, 1) + ';\n');
