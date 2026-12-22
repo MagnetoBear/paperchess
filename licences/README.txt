@@ -10,6 +10,7 @@ js/book.txt        Positions from those openings and from Lichess games, CC0.
 js/openings.txt    Opening names from https://github.com/lichess-org/chess-openings, CC0.
 
 Pieces, as distributed with Lichess (https://github.com/lichess-org/lila):
+Changed for PaperChess on 22 December 2026: colours turned into neutral greys (tools/make-pieces.js).
 mpchess            Maxime Chupin, GPL-3.0 or later
 cburnett           Colin M.L. Burnett, GPL-2.0 or later
 merida             Armando Hernandez Marroquin, GPL-2.0 or later
