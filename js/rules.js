@@ -36,6 +36,23 @@
     };
   }
 
+  /* The en passant square is only written when a pawn can really take there. */
+  function toFen(pos) {
+    var out = '', r, f, p, gap, ep = moves(pos).some(function (m) { return m.t === pos.ep && Math.abs(pos.b[m.f]) === 1; });
+    for (r = 7; r >= 0; r--) {
+      gap = 0;
+      for (f = 0; f < 8; f++) {
+        p = pos.b[r * 8 + f];
+        if (!p) { gap++; continue; }
+        out += (gap || '') + (p > 0 ? LETTERS.charAt(p) : LETTERS.charAt(-p).toLowerCase());
+        gap = 0;
+      }
+      out += (gap || '') + (r ? '/' : '');
+    }
+    return [out, pos.turn > 0 ? 'w' : 'b', (pos.cas & 1 ? 'K' : '') + (pos.cas & 2 ? 'Q' : '') + (pos.cas & 4 ? 'k' : '') + (pos.cas & 8 ? 'q' : '') || '-',
+      ep ? name(pos.ep) : '-', pos.half, pos.full].join(' ');
+  }
+
   function sq(s) { return (s.charCodeAt(1) - 49) * 8 + s.charCodeAt(0) - 97; }
   function name(s) { return String.fromCharCode(97 + (s & 7)) + ((s >> 3) + 1); }
 
@@ -195,5 +212,5 @@
     return h.toString(36);
   }
 
-  root.Rules = { start: start, fromFen: fromFen, moves: moves, make: make, inCheck: inCheck, attacked: attacked, king: king, key: key, ending: ending, uci: uci, parse: parse, san: san, name: name, mark: mark };
+  root.Rules = { start: start, fromFen: fromFen, toFen: toFen, moves: moves, make: make, inCheck: inCheck, attacked: attacked, king: king, key: key, ending: ending, uci: uci, parse: parse, san: san, name: name, mark: mark };
 })(typeof window !== 'undefined' ? window : this);

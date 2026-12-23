@@ -4,7 +4,7 @@ var App = (function () {
   /* While testing, a button on the home page loads a new version. With false there is no button, and a new
      version that has been saved takes over the next time PaperChess is opened, never during a game. */
   var UPDATE_BUTTON = true;
-  var VERSION = '13', offline = '', update = null, S = Store.settings, side = 0, level = Store.get('level', 1100), free = false;
+  var VERSION = '14', offline = '', update = null, S = Store.settings, side = 0, level = Store.get('level', 1100), free = false;
 
   function unfinished(kind) { var d = Store.get(kind, null); return d && !d.how && d.moves.length ? d : null; }
   function name(d) { return d.kind === 'two' ? 'Two players' : d.kind === 'coach' ? 'Coach' : 'Bot ' + d.level; }

@@ -140,7 +140,8 @@ var Review = (function () {
     return Graph.draw(g.data.notes.map(function (a) { return chance(a[0]); }), keys, width, height, go);
   }
 
-  function summary(g) {
+  /* n: the move that was on the board, if the person comes from there. */
+  function summary(g, n) {
     var d = g.data, l = Tries.losses(d), wide = Math.min(document.documentElement.clientWidth, 640) - 56;
     function through(n) { Screen.board(); walk(g, n, graph(g, document.getElementById('frame').offsetWidth, 22, function (m) { walk(g, m); })); }
     if (!d.moves.length) { Play.open(d); return; }
@@ -151,6 +152,7 @@ var Review = (function () {
       { text: 'Above the line, White is ahead. Tap to see a move.', quiet: true },
       { element: table(d) },
       { row: 'Go through the moves', go: function () { through(1); } },
+      { row: 'FEN and PGN', go: function () { Share.open(g.line[n || d.moves.length], g, function () { summary(g, n); }); } },
       { row: 'Back to the board', go: function () { Play.open(d); } },
       { row: 'Home', go: App.home }
     ]);
@@ -199,7 +201,7 @@ var Review = (function () {
     Hand.show({ pos: g.line[n], legal: [], black: d.side < 0, marks: marks, arrow: b && [b.f, b.t] });
     Screen.say(text);
     Screen.row([
-      ['Menu', function () { summary(g); }],
+      ['Menu', function () { summary(g, n); }],
       ['Back', function () { if (n > 1) { walk(g, n - 1); } }],
       ['Next', function () { if (n < last) { walk(g, n + 1); } }],
       ['Next key move', function () { if (next <= last) { walk(g, next); } else { Screen.say('No more key moves.'); } }]

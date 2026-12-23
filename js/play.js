@@ -180,6 +180,7 @@ var Play = (function () {
       { row: 'Back to the game', go: back },
       d.how ? null : { row: 'Resign', go: function () { Screen.board(); resign(); } },
       { row: 'New game', go: function () { App.fresh(d.kind); } },
+      { row: 'FEN and PGN', go: function () { Share.open(Game.now(g), g, menu); } },
       { row: 'Settings', go: function () { App.settings(menu); } },
       { row: 'Home', go: App.home },
       d.kind === 'two' ? { label: 'The board' } : null,

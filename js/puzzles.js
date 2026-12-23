@@ -96,6 +96,7 @@ var Puzzles = (function () {
       { title: 'Puzzles' },
       { row: 'Back to the puzzle', go: resume },
       now.over ? null : { row: 'Skip this puzzle', go: function () { fail(); fresh(); } },
+      { row: 'FEN', go: function () { Share.open(now.pos, null, menu); } },
       { row: 'Settings', go: function () { App.settings(menu); } },
       { row: 'Home', go: App.home },
       { text: 'Your puzzle rating: ' + Math.round(me.r) + '. Hints and skips lower it.', quiet: true }
