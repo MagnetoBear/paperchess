@@ -1,7 +1,7 @@
 /* Draws a board. Only squares that changed are touched, so an e-ink screen redraws nothing else. */
 var Board = (function () {
   'use strict';
-  var squares = [], shown = [], arrow = null, shownArrow = '', under = [], size = 0, tap = null, FRAME = 2, LETTER = ' PNBRQK';
+  var squares = [], shown = [], arrow = null, shownArrow = '', size = 0, tap = null, FRAME = 2, LETTER = ' PNBRQK';
   var box = document.getElementById('board');
 
   function picture(set, piece) { return 'url("data:image/svg+xml,' + encodeURIComponent(PIECES[set][piece]) + '")'; }
@@ -51,7 +51,7 @@ var Board = (function () {
   /* view: { b: 64 pieces, black: seen from Black's side, turned: Black's pieces upside down,
              letters: show a-h and 1-8, arrow: [from, to], marks: { square: 'sel' | 'last' | 'to' | 'take' | 'hint' } } */
   function draw(view) {
-    var i, s, v, cls, key, row, col, u, l, gone = [];
+    var i, s, v, cls, key, row, col, u, l;
     for (i = 0; i < 64; i++) {
       s = view.black ? i ^ 7 : i ^ 56;
       v = view.b[s];
@@ -62,38 +62,17 @@ var Board = (function () {
       l = view.letters && row === 7 ? 'abcdefgh'.charAt(s & 7) : '';
       key = cls + u + l;
       if (shown[i] !== key) {
-        if (/ (to|take)\b/.test(shown[i]) && !/ (to|take)\b/.test(key)) { gone.push(i); }
         shown[i] = key;
         squares[i].className = cls;
         squares[i].children[2].textContent = u;
         squares[i].children[3].textContent = l;
       }
     }
-    if (gone.length) { clean(gone); }
     key = view.arrow ? point(view.arrow[0], view.arrow[1], view.black, view.b[view.arrow[1]]) : '';
     if (shownArrow !== key) {
-      if (shownArrow) { clean(under); }
       shownArrow = key;
-      under = view.arrow ? crossed(view.arrow[0], view.arrow[1], view.black) : [];
       arrow.innerHTML = key && '<path d="' + key + '"/>';
     }
-  }
-
-  /* The squares an arrow touches, as places on the screen. */
-  function crossed(from, to, black) {
-    var a = black ? from ^ 7 : from ^ 56, b = black ? to ^ 7 : to ^ 56, x = a & 7, y = a >> 3, dx = (b & 7) - x, dy = (b >> 3) - y;
-    var n = Math.max(Math.abs(dx), Math.abs(dy)), list = [], i;
-    if (Math.abs(dx * dy) === 2) {
-      return Math.abs(dx) === 2 ? [a, a + dx / 2, a + dx, b] : [a, a + dy * 4, a + dy * 8, b];
-    }
-    for (i = 0; i <= n; i++) { list.push((y + dy / n * i) * 8 + x + dx / n * i); }
-    return list;
-  }
-
-  /* Arrows and dots would leave a trace on e-ink when they go, so the squares they touched turn white for a moment. */
-  function clean(list) {
-    list.forEach(function (i) { squares[i].classList.add('clean'); });
-    setTimeout(function () { list.forEach(function (i) { squares[i].classList.remove('clean'); }); }, 200);
   }
 
   /* The outline of an arrow, on a board 80 wide: a plain shaft from beside the piece to the middle of

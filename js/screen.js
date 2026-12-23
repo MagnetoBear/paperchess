@@ -34,7 +34,6 @@ var Screen = (function () {
       if (it.id) { e.id = it.id; }
       list.appendChild(e);
     });
-    if (!play.hidden) { refresh(); }
     play.hidden = true;
     list.hidden = false;
     window.scrollTo(0, 0);
@@ -58,7 +57,6 @@ var Screen = (function () {
   }
 
   function board() {
-    if (play.hidden) { refresh(); }
     list.hidden = true;
     play.hidden = false;
     window.scrollTo(0, 0);

@@ -73,7 +73,7 @@ var Play = (function () {
   function line() {
     var d = g.data, p = Game.now(g), check = Rules.inCheck(p) ? 'Check. ' : '';
     if (d.how) { return Game.verdict(g) + (d.kind === 'two' ? '' : ' ' + Elo.line(d)); }
-    if (looking) { return 'Checking the move.'; }
+    if (looking) { return Talk.deed(g); }
     if (thinking) { return Talk.waiting(g); }
     if (hint) { return 'Hint: ' + NAMES[Math.abs(p.b[hint.f])] + ' to ' + Rules.name(hint.t); }
     if (d.kind === 'two') { return check + (p.turn > 0 ? 'White' : 'Black') + ' to move'; }

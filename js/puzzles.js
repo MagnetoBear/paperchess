@@ -1,7 +1,7 @@
 /* Puzzles near the person's own puzzle rating, from the Lichess puzzle database. */
 var Puzzles = (function () {
   'use strict';
-  var all = null, me = Store.get('puzzles', { r: 1000, sd: 300, done: 0, recent: [] }), now = null;
+  var all = null, me = Store.get('puzzles', { r: 1000, sd: 300, done: 0, recent: [] }), now = null, since = 0;
 
   /* Each line: position, moves (the first is the opponent's), rating. Sorted by rating. */
   function load(then) {
@@ -36,7 +36,8 @@ var Puzzles = (function () {
     resume();
   }
 
-  function next() { Screen.refresh(); fresh(); }
+  /* The only flash that comes by itself: after every fourth puzzle, to clear what e-ink has kept of the earlier ones. */
+  function next() { fresh(); if (++since === 4) { since = 0; Screen.refresh(); } }
 
   function resume() { Screen.board(); Screen.count(null, null); draw(); if (!now.over && now.at % 2 === 0) { reply(); } }
 
