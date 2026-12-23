@@ -4,7 +4,7 @@ var App = (function () {
   /* While testing, a button on the home page loads a new version. With false there is no button, and a new
      version that has been saved takes over the next time PaperChess is opened, never during a game. */
   var UPDATE_BUTTON = true;
-  var VERSION = '14', offline = '', update = null, S = Store.settings, side = 0, level = Store.get('level', 1100), free = false;
+  var VERSION = '15', offline = '', update = null, S = Store.settings, side = 0, level = Store.get('level', 1100), free = false;
 
   function unfinished(kind) { var d = Store.get(kind, null); return d && !d.how && d.moves.length ? d : null; }
   function name(d) { return d.kind === 'two' ? 'Two players' : d.kind === 'coach' ? 'Coach' : 'Bot ' + d.level; }
@@ -59,7 +59,7 @@ var App = (function () {
     Screen.page(items);
   }
 
-  function onOff(key) { return { value: S[key], pick: function (v) { Store.choose(key, v); }, choices: [{ name: 'On', value: true }, { name: 'Off', value: false }] }; }
+  function onOff(key, name) { return { beside: name, value: S[key], pick: function (v) { Store.choose(key, v); }, choices: [{ name: 'On', value: true }, { name: 'Off', value: false }] }; }
 
   function settings(back) {
     Screen.page([
@@ -69,10 +69,10 @@ var App = (function () {
         value: S.pieces, pick: function (v) { Store.choose('pieces', v); Board.usePieces(v); },
         choices: [['MP Chess', 'mpchess'], ['Cburnett', 'cburnett'], ['Merida', 'merida'], ['Celtic', 'celtic']].map(function (p) { return { name: p[0], value: p[1], piece: 'wN' }; })
       },
-      { label: 'Board letters and numbers' }, onOff('letters'),
-      { label: 'Show legal moves' }, onOff('dots'),
-      { label: 'Start the review during the game' }, onOff('ahead'),
-      { label: 'Coach warns about big mistakes' }, onOff('stops'),
+      onOff('letters', 'Board letters and numbers'),
+      onOff('dots', 'Show legal moves'),
+      onOff('ahead', 'Start the review during the game'),
+      onOff('stops', 'Coach warns about big mistakes'),
       { row: 'Back', go: back },
       { row: 'About', go: function () { about(back); } },
       { text: 'Version ' + VERSION, quiet: true }

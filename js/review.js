@@ -148,7 +148,7 @@ var Review = (function () {
     Screen.page([
       { title: 'Review' },
       { text: Game.verdict(g) + (l.length >= 10 ? ' You played at about ' + Math.round(Elo.played(l) / 50) * 50 + '.' : '') + ' ' + Elo.line(d) },
-      { element: graph(g, wide, 120, through) },
+      { element: graph(g, wide, Math.max(50, Math.min(120, window.innerHeight - 640)), through) },
       { text: 'Above the line, White is ahead. Tap to see a move.', quiet: true },
       { element: table(d) },
       { row: 'Go through the moves', go: function () { through(1); } },

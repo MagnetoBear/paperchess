@@ -25,11 +25,10 @@ var Share = (function () {
     return 'https://lichess.org/analysis/' + (what === 'fen' ? 'standard/' + Rules.toFen(pos).replace(/ /g, '_') : 'pgn/' + sans(g).join('_').replace(/[+#]/g, ''));
   }
 
-  /* Drawn in whole screen dots, so that the edges stay sharp. */
-  function picture(code) {
-    var c = document.createElement('canvas'), dots = window.devicePixelRatio || 1, wide = Math.min(document.documentElement.clientWidth - 56, 430);
+  /* Drawn on c in whole screen dots, so that the edges stay sharp, and at most room wide. */
+  function draw(c, code, room) {
+    var dots = window.devicePixelRatio || 1, wide = Math.min(document.documentElement.clientWidth - 56, room, 480);
     var all = code.size + 8, each = Math.max(1, Math.floor(wide * dots / all)), pen, r, col;
-    c.className = 'code';
     c.width = c.height = all * each;
     c.style.width = c.style.height = all * each / dots + 'px';
     pen = c.getContext('2d');
@@ -37,28 +36,32 @@ var Share = (function () {
     pen.fillRect(0, 0, c.width, c.height);
     pen.fillStyle = '#000';
     for (r = 0; r < code.size; r++) { for (col = 0; col < code.size; col++) { if (code.dark[r * code.size + col]) { pen.fillRect((col + 4) * each, (r + 4) * each, each, each); } } }
-    return c;
   }
 
   /* pos: the position on the board. g: the game, or null for a puzzle. back: where the person came from. */
   function open(pos, g, back) {
-    var text, code, words;
+    var text, code, words = null, canvas = document.createElement('canvas');
     if (!g || !g.data.moves.length) { what = 'fen'; }
     text = what === 'fen' ? Rules.toFen(pos) : pgn(g);
     code = QR.make(how === 'text' ? text : link(pos, g));
-    words = document.createElement('p');
-    words.className = 'long';
-    words.textContent = text;
+    canvas.className = 'code';
+    canvas.height = 0;
+    /* A game is too long to print beside a code that can still be scanned, all on one screen. */
+    if (what === 'fen') {
+      words = document.createElement('p');
+      words.className = 'long';
+      words.textContent = text;
+    }
     function choose(value, list, set) { return { value: value, choices: list, pick: function (v) { set(v); open(pos, g, back); } }; }
     Screen.page([
       { title: g ? 'FEN and PGN' : 'FEN' },
       g && g.data.moves.length ? choose(what, [{ name: 'Position (FEN)', value: 'fen' }, { name: 'Game (PGN)', value: 'pgn' }], function (v) { what = v; }) : null,
-      { label: 'QR code' },
-      choose(how, [{ name: 'Text', value: 'text' }, { name: 'Lichess link', value: 'link' }], function (v) { how = v; }),
-      code ? { element: picture(code) } : { text: 'This game is too long for a QR code.' },
-      { element: words },
+      choose(how, [{ name: 'Plain text', value: 'text' }, { name: 'Lichess link', value: 'link' }], function (v) { how = v; }),
+      code ? { element: canvas } : { text: 'This game is too long for a QR code.' },
+      words ? { element: words } : null,
       { row: 'Back', go: back }
     ]);
+    if (code) { draw(canvas, code, Screen.left()); }
   }
 
   return { open: open, pgn: pgn };

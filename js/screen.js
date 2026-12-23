@@ -12,8 +12,8 @@ var Screen = (function () {
     return e;
   }
 
-  /* items: { title } | { text, quiet } | { label } | { row, note, value, go } | { choices, value, pick }
-     | { element } */
+  /* items: { title } | { text, quiet } | { label } | { row, note, value, go } | { choices, value, pick, beside }
+     | { element }. beside: words to the left of the choices, on the same line. */
   function page(items) {
     list.innerHTML = '';
     items.forEach(function (it, n) {
@@ -37,10 +37,19 @@ var Screen = (function () {
     play.hidden = true;
     list.hidden = false;
     window.scrollTo(0, 0);
+    settle();
+  }
+
+  /* Pages should not scroll. One that is a little too tall gets tighter, and only one that still
+     does not fit, on a small screen, can be scrolled. */
+  function settle() {
+    list.className = '';
+    if (left() < 0) { list.className = 'tight'; }
+    document.documentElement.style.overflow = !play.hidden || left() >= 0 ? 'hidden' : '';
   }
 
   function choices(it) {
-    var e = make('div', 'choices');
+    var e = make('div', 'choices'), line;
     it.choices.forEach(function (c) {
       var b = make('button');
       if (c.piece) { b.appendChild(make('i')).style.backgroundImage = Board.picture(c.value, c.piece); }
@@ -53,14 +62,19 @@ var Screen = (function () {
       });
       e.appendChild(b);
     });
+    if (it.beside) { line = make('div', 'beside'); line.appendChild(make('span', '', it.beside)); line.appendChild(e); return line; }
     return e;
   }
+
+  /* What is left of the screen's height below everything on the page. */
+  function left() { return window.innerHeight - Math.ceil(list.getBoundingClientRect().bottom + window.pageYOffset); }
 
   function board() {
     list.hidden = true;
     play.hidden = false;
     window.scrollTo(0, 0);
     Board.fit();
+    settle();
   }
 
   function say(text) { if (status.textContent !== text) { status.textContent = text; } }
@@ -109,6 +123,6 @@ var Screen = (function () {
     setTimeout(function () { document.body.removeChild(b); }, 200);
   }
 
-  window.addEventListener('resize', function () { if (!play.hidden) { Board.fit(); } });
-  return { page: page, board: board, say: say, row: row, count: count, strip: strip, refresh: refresh, onBoard: function () { return !play.hidden; } };
+  window.addEventListener('resize', function () { if (!play.hidden) { Board.fit(); } settle(); });
+  return { page: page, board: board, say: say, row: row, count: count, strip: strip, left: left, refresh: refresh, onBoard: function () { return !play.hidden; } };
 })();
