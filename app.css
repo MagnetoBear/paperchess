@@ -42,8 +42,12 @@ main p.quiet { font-size: 17px; }
 /* Whole squares change shade: small marks such as dots leave traces on e-ink. */
 .sq.last { background: #ddd; }
 .sq.dark.last { background: #999; }
+.sq.dark.pale { background: #fff; }
 .sq.to b, .sq b.to { left: 38%; top: 38%; right: 38%; bottom: 38%; border-radius: 50%; background: #888; }
 .sq.take b, .sq b.take { left: 3%; top: 3%; right: 3%; bottom: 3%; border-radius: 50%; border: 4px solid #888; }
+/* Dots and rings would vanish on a dark highlight. */
+.sq.dark.last.to b { background: #444; }
+.sq.dark.last.take b { border-color: #444; }
 .sq.sel b, .sq b.sel { border: 5px solid #000; }
 .sq.hint b, .sq b.hint { border: 5px dashed #000; }
 /* Pieces, marks and arrows on their way off a square: see before in board.js. */

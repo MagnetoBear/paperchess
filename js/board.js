@@ -4,10 +4,12 @@ var Board = (function () {
   var squares = [], shown = [], arrow = null, shownArrow = '', size = 0, tap = null, FRAME = 2, BRIEF = 450, LETTER = ' PNBRQK';
   var box = document.getElementById('board');
   /* On e-ink a shade depends a little on the one before it: a change lands about a fourteenth of its size past the
-     shade it was meant to reach (fitted to shade tests on a Kindle Paperwhite). So where a piece, dot or arrow was, a grey
-     square would show a mark. Before a grey, the place therefore first takes the shade the rest of its square came
-     from, for a moment; then both arrive alike. Anything earlier no longer shows. gone[i] is the drawing that last did so on square i, gone[64] for the arrow. */
-  var gone = [], drawing = 0, hidden = true;
+     shade it was meant to reach (fitted to shade tests on a Kindle Paperwhite). Where a piece, dot, arrow or highlight was,
+     a grey square would show a mark. So every change takes two steps. First pieces and marks go, each place taking the
+     shade the rest of its square had before its own. A moment later the squares take their shades, all from the same start.
+     busy[i]: the drawing that has square i between its steps, 0 if none. busy[64]: the same for the arrow.
+     next: a view that came while a square it changes was busy, drawn once that square is done. */
+  var busy = [], final = [], next = null, drawing = 0, hidden = true;
 
   function picture(set, piece) { return 'url("data:image/svg+xml,' + encodeURIComponent(PIECES[set][piece]) + '")'; }
 
@@ -28,6 +30,8 @@ var Board = (function () {
       box.appendChild(d);
       squares.push(d);
       shown.push('');
+      final.push('');
+      busy.push(0);
     }
     arrow = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
     arrow.setAttribute('viewBox', '0 0 80 80');
@@ -55,10 +59,11 @@ var Board = (function () {
   }
 
   /* view: { b: 64 pieces, black: seen from Black's side, turned: Black's pieces upside down,
-             letters: show a-h and 1-8, arrow: [from, to], marks: { square: 'sel' | 'last' | 'to' | 'take' | 'hint' } } */
+             letters: show a-h and 1-8, arrow: [from, to], marks: { square: 'last', 'sel', 'to', 'take', 'hint', or 'last' and one of the others } } */
   function draw(view) {
-    var i, s, v, cls, key, row, col, u, l, plain = hidden, left = [], paler = { white: '', grey: '' }, tone;
+    var i, s, v, cls, key, row, col, u, l, n, plain = hidden, left = [], paler = { white: '', grey: '' }, tone;
     hidden = false;
+    next = null;
     drawing++;
     for (i = 0; i < 64; i++) {
       s = view.black ? i ^ 7 : i ^ 56;
@@ -69,14 +74,15 @@ var Board = (function () {
       u = view.letters && col === 0 ? String((s >> 3) + 1) : '';
       l = view.letters && row === 7 ? 'abcdefgh'.charAt(s & 7) : '';
       key = cls + u + l;
-      if (shown[i] !== key) {
+      if (busy[i] && !plain && shown[i] !== key) { next = view; continue; }
+      if (busy[i] && plain || shown[i] !== key) {
         shown[i] = key;
-        if (leave(i, squares[i].className, cls, plain)) { left.push(i); }
-        squares[i].className = cls;
+        busy[i] = 0;
+        if (first(i, cls, plain)) { left.push(i); }
         squares[i].children[3].textContent = u;
         squares[i].children[4].textContent = l;
       }
-      tone = v ? '' : before(cls);
+      tone = v || squares[i].className !== cls ? '' : before(cls);
       if (tone) { paler[tone] += 'M' + col * 10 + ' ' + row * 10 + 'h10v10h-10z'; }
     }
     key = view.arrow ? point(view.arrow[0], view.arrow[1], view.black, view.b[view.arrow[1]]) : '';
@@ -86,8 +92,10 @@ var Board = (function () {
       shownArrow = key;
     }
     if (left.length) {
-      left.forEach(function (n) { gone[n] = drawing; });
-      setTimeout(settle, BRIEF, left, drawing);
+      left.forEach(function (n) { busy[n] = drawing; });
+      n = drawing;
+      /* Counted from when the first step is on the screen, or a slow moment would swallow it. */
+      requestAnimationFrame(function () { requestAnimationFrame(function () { setTimeout(second, BRIEF, left, n); }); });
     }
   }
 
@@ -97,16 +105,23 @@ var Board = (function () {
     return dark && last ? 'grey' : dark || last ? 'white' : '';
   }
 
-  /* Leaves the piece and the mark that go from a square in the shade before the square's own. */
-  function leave(i, was, cls, plain) {
-    var e = squares[i].children, tone = plain ? '' : before(cls), piece = /[wb][PNBRQK]/, mark = / (to|take|sel|hint)/;
-    var p = piece.exec(was), m = mark.exec(was), now = piece.exec(cls);
-    p = tone && p && (!now || now[0] !== p[0]) ? p[0] : '';
-    m = tone && m && !mark.test(cls) && !(now && m[1] === 'to') ? m[1] : '';
-    e[0].className = p && p + ' ' + tone + (/ turned/.test(was) ? ' turned' : '');
-    e[2].className = m && m + ' ' + tone;
-    gone[i] = 0;
-    return p || m;
+  /* The first step of a square's change to cls. Says whether it needs a second. */
+  function first(i, cls, plain) {
+    var e = squares[i].children, was = final[i], piece = /[wb][PNBRQK]/, mark = / (to|take|sel|hint)/, last = / last/, tone, step = cls;
+    var p = piece.exec(was), m = mark.exec(was), now = piece.exec(cls), gone = p && (!now || now[0] !== p[0]);
+    final[i] = cls;
+    e[0].className = e[2].className = '';
+    if (!plain && last.test(cls) && !last.test(was) && (gone || m || String(now) !== String(p))) {
+      step = cls.replace(last, '');
+    } else if (!plain && last.test(was) && !last.test(cls) && / dark/.test(cls)) {
+      step = cls + ' pale';
+    } else if (!plain) {
+      tone = before(cls);
+      if (tone && gone) { e[0].className = p[0] + ' ' + tone + (/ turned/.test(was) ? ' turned' : ''); }
+      if (tone && m && !mark.test(cls) && !(now && m[1] === 'to')) { e[2].className = m[1] + ' ' + tone; }
+    }
+    squares[i].className = step;
+    return step !== cls || e[0].className || e[2].className;
   }
 
   /* The same for an arrow, but only where the squares under it are empty. */
@@ -116,12 +131,15 @@ var Board = (function () {
     }).join('');
   }
 
-  function settle(list, when) {
+  function second(list, when) {
     list.forEach(function (n) {
-      if (gone[n] !== when) { return; }
+      if (busy[n] !== when) { return; }
+      busy[n] = 0;
       if (n === 64) { arrow.innerHTML = shownArrow && '<path d="' + shownArrow + '"/>'; return; }
+      squares[n].className = final[n];
       squares[n].children[0].className = squares[n].children[2].className = '';
     });
+    if (next) { draw(next); }
   }
 
   /* The outline of an arrow, on a board 80 wide: a plain shaft from beside the piece to the middle of
