@@ -34,18 +34,26 @@ main p.quiet { font-size: 17px; }
 /* As thin as the lines between menu rows. FRAME in board.js is its width, both sides together. */
 #frame { border: 1px solid #000; }
 #board { position: relative; }
-.sq { position: absolute; background: #fff; }
+.sq { position: absolute; z-index: 0; background: #fff; }
 .sq.dark { background: #bbb; }
-.sq i, .sq b { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
-.sq i { background-position: center; background-size: contain; background-repeat: no-repeat; }
-.sq.turned i { transform: rotate(180deg); }
+.sq em, .sq i, .sq b { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.sq em, .sq i { background-position: center; background-size: contain; background-repeat: no-repeat; }
+.sq.turned i, .sq em.turned { transform: rotate(180deg); }
 /* Whole squares change shade: small marks such as dots leave traces on e-ink. */
 .sq.last { background: #ddd; }
 .sq.dark.last { background: #999; }
-.sq.to b { left: 38%; top: 38%; right: 38%; bottom: 38%; border-radius: 50%; background: #888; }
-.sq.take b { left: 3%; top: 3%; right: 3%; bottom: 3%; border-radius: 50%; border: 4px solid #888; }
-.sq.sel b { border: 5px solid #000; }
-.sq.hint b { border: 5px dashed #000; }
+.sq.to b, .sq b.to { left: 38%; top: 38%; right: 38%; bottom: 38%; border-radius: 50%; background: #888; }
+.sq.take b, .sq b.take { left: 3%; top: 3%; right: 3%; bottom: 3%; border-radius: 50%; border: 4px solid #888; }
+.sq.sel b, .sq b.sel { border: 5px solid #000; }
+.sq.hint b, .sq b.hint { border: 5px dashed #000; }
+/* Pieces, marks and arrows on their way off a square: see before in board.js. */
+.sq em.white { filter: brightness(0) invert(1); }
+.sq em.grey { filter: brightness(0) invert(.7333); }
+.sq b.white, .sq b.grey { z-index: -1; }
+.sq b.white { border-color: #fff; }
+.sq b.grey { border-color: #bbb; }
+.sq b.to.white { background: #fff; }
+.sq b.to.grey { background: #bbb; }
 .sq u, .sq s { position: absolute; font: 14px/1 Arial, sans-serif; text-decoration: none; }
 .sq u { left: 3px; top: 3px; }
 .sq s { right: 3px; bottom: 3px; }
@@ -64,6 +72,8 @@ main p.quiet { font-size: 17px; }
 #blank { position: fixed; left: 0; top: 0; right: 0; bottom: 0; background: #fff; z-index: 9; pointer-events: none; }
 #board svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
 #board path { fill: #000; fill-opacity: .4; }
+#board path.white { fill: #fff; fill-opacity: 1; }
+#board path.grey { fill: #bbb; fill-opacity: 1; }
 .graph { display: block; }
 .code { display: block; margin: 0 auto; }
 .long { font: 15px/1.4 monospace; word-wrap: break-word; white-space: pre-wrap; -webkit-user-select: text; user-select: text; }
