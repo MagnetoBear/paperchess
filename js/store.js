@@ -15,7 +15,7 @@ var Store = (function () {
     try { localStorage.setItem('paperchess.' + name, s); } catch (e) { /* full or not allowed */ }
   }
 
-  var settings = { pieces: 'mpchess', letters: false, dots: true, ahead: true, stops: true, two: 'still' }, saved = get('settings', {}), k;
+  var settings = { pieces: 'mpchess', squares: 'dots', letters: false, dots: true, ahead: true, stops: true, two: 'still' }, saved = get('settings', {}), k;
   for (k in saved) { settings[k] = saved[k]; }
   function choose(name, value) { settings[name] = value; set('settings', settings); }
   return { get: get, set: set, settings: settings, choose: choose };
