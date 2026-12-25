@@ -8,13 +8,12 @@ var Hand = (function () {
   function show(view) { v = view; held = -1; draw(); }
 
   function draw() {
-    var marks = {}, s;
-    for (s in v.marks) { marks[s] = v.marks[s]; }
-    function add(s, mark) { marks[s] = (marks[s] === 'last' ? 'last ' : '') + mark; }
+    var marks = v.marks;
     /* While a piece is held, dots show where it can go, and rings what it can take. */
     if (held >= 0) {
-      if (Store.settings.dots) { v.legal.forEach(function (m) { if (m.f === held) { add(m.t, v.pos.b[m.t] ? 'take' : 'to'); } }); }
-      add(held, 'sel');
+      marks = {};
+      if (Store.settings.dots) { v.legal.forEach(function (m) { if (m.f === held) { marks[m.t] = v.pos.b[m.t] ? 'take' : 'to'; } }); }
+      marks[held] = 'sel';
     }
     Board.draw({ b: v.pos.b, black: v.black, turned: v.turned, letters: Store.settings.letters, arrow: v.arrow, marks: marks });
   }

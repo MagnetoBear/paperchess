@@ -3,7 +3,7 @@ var Screen = (function () {
   'use strict';
   var list = document.getElementById('list'), play = document.getElementById('play');
   var status = document.getElementById('status'), words = document.getElementById('words'), shownWords = '';
-  var taken = document.getElementById('taken'), shownTaken = '', open = '';
+  var taken = document.getElementById('taken'), shownTaken = '';
 
   function make(tag, cls, text) {
     var e = document.createElement(tag);
@@ -15,8 +15,6 @@ var Screen = (function () {
   /* items: { title } | { text, quiet } | { label } | { row, note, value, go } | { choices, value, pick, beside }
      | { element }. beside: words to the left of the choices, on the same line. */
   function page(items) {
-    var key = items.map(function (it) { return it && (it.title || it.id) || ''; }).join('');
-    if (key !== open) { open = key; refresh(); }
     list.innerHTML = '';
     items.forEach(function (it, n) {
       var e, next = items[n + 1];
@@ -72,7 +70,6 @@ var Screen = (function () {
   function left() { return window.innerHeight - Math.ceil(list.getBoundingClientRect().bottom + window.pageYOffset); }
 
   function board() {
-    if (open !== 'board') { open = 'board'; refresh(); }
     list.hidden = true;
     play.hidden = false;
     window.scrollTo(0, 0);
@@ -116,8 +113,7 @@ var Screen = (function () {
   /* Anything else in the place of the taken pieces, such as the review's graph. */
   function strip(element) { shownTaken = ''; taken.innerHTML = ''; taken.appendChild(element); }
 
-  /* Clears what earlier pictures left behind on the screen: white for a moment, then everything drawn again.
-     Every new page does this. */
+  /* Clears what earlier pictures left behind on the screen: white for a moment, then everything drawn again. */
   function refresh() {
     var b = document.getElementById('blank');
     if (b) { return; }
