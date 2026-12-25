@@ -1,15 +1,15 @@
 /* Draws a board. Only squares that changed are touched, so an e-ink screen redraws nothing else. */
 var Board = (function () {
   'use strict';
-  var squares = [], shown = [], arrow = null, shownArrow = '', size = 0, tap = null, FRAME = 2, BRIEF = 450, LETTER = ' PNBRQK';
+  var squares = [], shown = [], arrow = null, shownArrow = '', size = 0, tap = null, FRAME = 2, BRIEF = 600, LETTER = ' PNBRQK';
   var box = document.getElementById('board');
-  /* On e-ink a shade depends a little on the one before it: a change lands about a fourteenth of its size past the
-     shade it was meant to reach (fitted to shade tests on a Kindle Paperwhite). Where a piece, dot, arrow or highlight was,
-     a grey square would show a mark. So every change takes two steps. First pieces and marks go, each place taking the
-     shade the rest of its square had before its own. A moment later the squares take their shades, all from the same start.
+  /* E-ink keeps a little of a shade it had before, and shows it best on grey. It also takes a grey by way of black, so a
+     whole square that changes its grey blinks. So squares never change shade: moves, dots, rings and frames are drawn in
+     white on the dark squares, and white goes back to grey without a mark. Only black pieces and lines and arrows leave one, so
+     on a dark square their place turns white first, and grey a moment later.
      busy[i]: the drawing that has square i between its steps, 0 if none. busy[64]: the same for the arrow.
      next: a view that came while a square it changes was busy, drawn once that square is done. */
-  var busy = [], final = [], next = null, drawing = 0, hidden = true;
+  var busy = [], next = null, drawing = 0, hidden = true;
 
   function picture(set, piece) { return 'url("data:image/svg+xml,' + encodeURIComponent(PIECES[set][piece]) + '")'; }
 
@@ -30,7 +30,6 @@ var Board = (function () {
       box.appendChild(d);
       squares.push(d);
       shown.push('');
-      final.push('');
       busy.push(0);
     }
     arrow = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
@@ -61,7 +60,7 @@ var Board = (function () {
   /* view: { b: 64 pieces, black: seen from Black's side, turned: Black's pieces upside down,
              letters: show a-h and 1-8, arrow: [from, to], marks: { square: 'last', 'sel', 'to', 'take', 'hint', or 'last' and one of the others } } */
   function draw(view) {
-    var i, s, v, cls, key, row, col, u, l, n, plain = hidden, left = [], paler = { white: '', grey: '' }, tone;
+    var i, s, v, cls, key, row, col, u, l, n, plain = hidden, left = [], empty = '';
     hidden = false;
     next = null;
     drawing++;
@@ -82,12 +81,11 @@ var Board = (function () {
         squares[i].children[3].textContent = u;
         squares[i].children[4].textContent = l;
       }
-      tone = v || squares[i].className !== cls ? '' : before(cls);
-      if (tone) { paler[tone] += 'M' + col * 10 + ' ' + row * 10 + 'h10v10h-10z'; }
+      if (!v && / dark/.test(cls)) { empty += 'M' + col * 10 + ' ' + row * 10 + 'h10v10h-10z'; }
     }
     key = view.arrow ? point(view.arrow[0], view.arrow[1], view.black, view.b[view.arrow[1]]) : '';
     if (shownArrow !== key) {
-      arrow.innerHTML = (shownArrow && !plain ? fading(shownArrow, paler) : '') + (key && '<path d="' + key + '"/>');
+      arrow.innerHTML = (shownArrow && !plain ? fading(shownArrow, empty) : '') + (key && '<path d="' + key + '"/>');
       if (shownArrow && !plain) { left.push(64); }
       shownArrow = key;
     }
@@ -99,45 +97,24 @@ var Board = (function () {
     }
   }
 
-  /* The shade a square had before its own: white, or grey for a highlight on a dark square. None for white squares, whose marks are faint. */
-  function before(cls) {
-    var dark = / dark/.test(cls), last = / last/.test(cls);
-    return dark && last ? 'grey' : dark || last ? 'white' : '';
-  }
-
   /* The first step of a square's change to cls. Says whether it needs a second. */
   function first(i, cls, plain) {
-    var e = squares[i].children, was = final[i], piece = /[wb][PNBRQK]/, mark = / (to|take|sel|hint)/, last = / last/, tone, step = cls;
-    var p = piece.exec(was), m = mark.exec(was), now = piece.exec(cls), gone = p && (!now || now[0] !== p[0]);
-    final[i] = cls;
-    e[0].className = e[2].className = '';
-    if (!plain && last.test(cls) && !last.test(was) && (gone || m || String(now) !== String(p))) {
-      step = cls.replace(last, '');
-    } else if (!plain && last.test(was) && !last.test(cls) && / dark/.test(cls)) {
-      step = cls + ' pale';
-    } else if (!plain) {
-      tone = before(cls);
-      if (tone && gone) { e[0].className = p[0] + ' ' + tone + (/ turned/.test(was) ? ' turned' : ''); }
-      if (tone && m && !mark.test(cls) && !(now && m[1] === 'to')) { e[2].className = m[1] + ' ' + tone; }
-    }
-    squares[i].className = step;
-    return step !== cls || e[0].className || e[2].className;
+    var e = squares[i].children, was = squares[i].className, piece = /[wb][PNBRQK]/, p = piece.exec(was), now = piece.exec(cls);
+    p = !plain && / dark/.test(cls) && p && (!now || now[0] !== p[0]) ? p[0] : '';
+    e[0].className = p && p + (/ turned/.test(was) ? ' turned' : '');
+    squares[i].className = cls;
+    return p;
   }
 
-  /* The same for an arrow, but only where the squares under it are empty. */
-  function fading(path, squaresOf) {
-    return Object.keys(squaresOf).map(function (tone) {
-      return squaresOf[tone] && '<clipPath id="on-' + tone + '"><path d="' + squaresOf[tone] + '"/></clipPath><path class="' + tone + '" clip-path="url(#on-' + tone + ')" d="' + path + '"/>';
-    }).join('');
-  }
+  /* The way out for an arrow: white where it crossed empty dark squares. */
+  function fading(path, empty) { return '<clipPath id="on"><path d="' + empty + '"/></clipPath><path class="white" clip-path="url(#on)" d="' + path + '"/>'; }
 
   function second(list, when) {
     list.forEach(function (n) {
       if (busy[n] !== when) { return; }
       busy[n] = 0;
       if (n === 64) { arrow.innerHTML = shownArrow && '<path d="' + shownArrow + '"/>'; return; }
-      squares[n].className = final[n];
-      squares[n].children[0].className = squares[n].children[2].className = '';
+      squares[n].children[0].className = '';
     });
     if (next) { draw(next); }
   }

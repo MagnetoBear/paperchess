@@ -36,7 +36,7 @@ var Puzzles = (function () {
     resume();
   }
 
-  /* The only flash that comes by itself: after every fourth puzzle, to clear what e-ink has kept of the earlier ones. */
+  /* The only flash during play: after every fourth puzzle, to clear what e-ink has kept of the earlier ones. */
   function next() { fresh(); if (++since === 4) { since = 0; Screen.refresh(); } }
 
   function resume() { Screen.board(); Screen.count(null, null); draw(); if (!now.over && now.at % 2 === 0) { reply(); } }
@@ -54,7 +54,7 @@ var Puzzles = (function () {
 
   function reply() {
     var mine = now;
-    setTimeout(function () { if (mine !== now || !Screen.onBoard() || now.at % 2) { return; } play(now.moves[now.at]); draw(); }, 900);
+    setTimeout(function () { if (mine !== now || !Screen.onBoard() || now.at % 2) { return; } play(now.moves[now.at]); draw(); }, now.at ? 900 : 1800); /* the first one once the new position is on the screen */
   }
 
   function promote(found) {
