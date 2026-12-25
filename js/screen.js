@@ -3,7 +3,7 @@ var Screen = (function () {
   'use strict';
   var list = document.getElementById('list'), play = document.getElementById('play');
   var status = document.getElementById('status'), words = document.getElementById('words'), shownWords = '';
-  var taken = document.getElementById('taken'), shownTaken = '', open = '', clearing = 0;
+  var taken = document.getElementById('taken'), shownTaken = '', open = '';
 
   function make(tag, cls, text) {
     var e = document.createElement(tag);
@@ -116,16 +116,15 @@ var Screen = (function () {
   /* Anything else in the place of the taken pieces, such as the review's graph. */
   function strip(element) { shownTaken = ''; taken.innerHTML = ''; taken.appendChild(element); }
 
-  /* Clears what earlier pictures left behind on the screen: all black, then all white, then what is there now.
-     Every new page does this. Each step counts from when it is on the screen. */
+  /* Clears what earlier pictures left behind on the screen: white for a moment, then everything drawn again.
+     Every new page does this. */
   function refresh() {
-    var b = document.getElementById('blank'), mine = ++clearing;
-    function after(f) {
-      requestAnimationFrame(function () { requestAnimationFrame(function () { setTimeout(function () { if (mine === clearing) { f(); } }, 350); }); });
-    }
-    if (!b) { b = make('div'); b.id = 'blank'; document.body.appendChild(b); }
-    b.className = '';
-    after(function () { b.className = 'white'; after(function () { document.body.removeChild(b); }); });
+    var b = document.getElementById('blank');
+    if (b) { return; }
+    b = make('div');
+    b.id = 'blank';
+    document.body.appendChild(b);
+    setTimeout(function () { document.body.removeChild(b); }, 200);
   }
 
   window.addEventListener('resize', function () { if (!play.hidden) { Board.fit(); } settle(); });

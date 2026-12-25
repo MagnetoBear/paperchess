@@ -64,8 +64,7 @@ main p.quiet { font-size: 17px; }
 #words button:first-child { padding-left: 2px; text-align: left; }
 #words button:last-child { padding-right: 2px; text-align: right; }
 #words i { display: block; width: 46px; height: 46px; background-position: center; background-size: contain; background-repeat: no-repeat; }
-#blank { position: fixed; left: 0; top: 0; right: 0; bottom: 0; background: #000; z-index: 9; }
-#blank.white { background: #fff; }
+#blank { position: fixed; left: 0; top: 0; right: 0; bottom: 0; background: #fff; z-index: 9; pointer-events: none; }
 #board svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
 #board path { fill: #000; fill-opacity: .4; }
 #board path.white { fill: #fff; fill-opacity: 1; }

@@ -54,7 +54,7 @@ var Puzzles = (function () {
 
   function reply() {
     var mine = now;
-    setTimeout(function () { if (mine !== now || !Screen.onBoard() || now.at % 2) { return; } play(now.moves[now.at]); draw(); }, now.at ? 900 : 1800); /* the first one once the new position is on the screen */
+    setTimeout(function () { if (mine !== now || !Screen.onBoard() || now.at % 2) { return; } play(now.moves[now.at]); draw(); }, 900);
   }
 
   function promote(found) {
